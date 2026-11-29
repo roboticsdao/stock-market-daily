@@ -1,14 +1,14 @@
 {
   "kind": "market",
-  "updated_at": "2026-11-29T12:32:54.647991+09:00",
+  "updated_at": "2026-11-30T04:40:11.068644+09:00",
   "status": {
     "state": "ok",
-    "checked_at": "2026-11-29T12:32:54.647991+09:00",
-    "latest_article_at": "2026-11-29T08:00:37+09:00",
-    "articles": 21,
+    "checked_at": "2026-11-30T04:40:11.068644+09:00",
+    "latest_article_at": "2026-11-30T04:01:09+09:00",
+    "articles": 23,
     "sections": {
       "美国股市 / US Market": 8,
-      "日本株式市場 / Japan Market": 6,
+      "日本株式市場 / Japan Market": 8,
       "宏观经济与投资 / Macro & Investment": 7
     },
     "shortfalls": {},
@@ -16,103 +16,158 @@
   },
   "articles": [
     {
-      "date": "2026.11.29",
-      "published_at": "2026-11-29T03:20:02+09:00",
-      "headline": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
-      "source": "AOL.com",
-      "url": "https://www.aol.com/articles/2-stocks-buy-ai-chip-182002000.html",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Semiconductor companies like Broadcom and AMD face market volatility due to investor fears of plateauing AI growth, recent scandals surrounding Nvidia CEO Jensen Huang, and political shifts from the U. S. midterm elections. Despite headwinds, Broadcom reported soaring third-quarter fiscal 2026 revenue of $29.6 billion, up 86% year over year, with AI semiconductor revenue surging 221% to $16.7 billion. Broadcom has long-term agreements through 2029 or later, including a multi-year non-cancellable contract with Anthropic worth $161.2 billion, and guides for $115 billion in AI semiconductor revenue for fiscal year 2027 and $230 billion for fiscal year 2028. Meanwhile, AMD posted third-quarter revenue of $13.4 billion, a 45% increase year over year, driven by data center revenue rising 97% to $8.5 billion and strong demand for CPUs powered by the agentic AI revolution, with management estimating its server CPU total addressable market will reach $220 billion by 2030.",
-      "summary_zh": "由于投资者担心人工智能行业增长放缓、Nvidia首席执行官Jensen Huang卷入丑闻以及美国中期选举带来的政治变化，Broadcom和AMD等半导体公司近期遭遇市场波动。 尽管面临逆境，Broadcom公布的2026财年第三季度营收同比增长86%至$29.6 billion，其中人工智能半导体营收同比大增221%至$16.7 billion。 Broadcom拥有延续至2029年或更久的长期协议，包括与Anthropic签订的大规模多年期不可取消合同，金额达$161.2 billion，并预计2027财年人工智能半导体营收将达到$115 billion，2028财年将达到$230 billion。 与此同时，AMD第三季度营收同比增长45%至$13.4 billion，其中数据中心营收同比增长97%至$8.5 billion，主要受代理式人工智能革命推动下的CPU需求增长驱动，管理层预计其服务器CPU总可寻址市场到2030年将达到$220 billion。"
-    },
-    {
-      "date": "2026.11.29",
-      "published_at": "2026-11-29T02:29:43+09:00",
-      "headline": "Jensen Is Back: These 10 AI Stocks Are Riding Nvidia’s Rebound",
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T02:06:56+09:00",
+      "headline": "Venture (SGX:V03) Stock Looks Reasonably Priced On Current Earnings",
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-back-10-ai-stocks-172943500.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/venture-sgx-v03-stock-looks-170656067.html",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Jensen Huang's return as chief executive, president, and director of Nvidia triggered a relief rally for the AI trade on November 23, 2026. Nvidia's shares rose 31.48%, while the S&P 500 gained 4.7%. The rebound lifted suppliers and data center partners, including optical component maker Lumentum Holdings Inc. , which gained 18.20% on November 23. Lumentum is closely tied to Nvidia's AI system plans following a March 2, 2026, announcement in which Nvidia invested $2 billion in Lumentum alongside a multibillion-dollar purchase commitment, rights to future advanced laser component capacity, and support for a new U. S. manufacturing facility. Insider Monkey database records show Lumentum had 122 hedge fund holders in the third quarter of 2026.",
-      "summary_zh": "Jensen Huang回归担任Nvidia的首席执行官、总裁兼董事，在2026年11月23日引发了人工智能板块的绝地反弹。 Nvidia股价上涨31.48%，标普500指数上涨4.7%。 此次反弹提振了供应链及数据中心合作伙伴，其中包括光器件制造商Lumentum Holdings Inc. ，其股价在11月23日上涨18.20%。 由于Nvidia在2026年3月2日宣布向Lumentum投资$2 billion，并伴随数十亿美元的采购承诺、未来先进激光组件产能权益及对美国新制造工厂的支持，Lumentum与Nvidia的人工智能系统计划紧密相连。 Insider Monkey数据库记录显示，2026年第三季度持有Lumentum的对冲基金数量为122家。"
+      "summary": "Venture has delivered a 28.4% return over the past 3 years, with its share price recently closing at S$14.13. Investors are examining whether this price move is properly supported by its earnings power. The stock trades on a P/E ratio of about 17.4x earnings, which is lower than the industry average of 21.8x and a broader peer group of 33.1x. The Fair Ratio model points to a P/E level close to where Venture trades today, keeping the share price broadly in line with its fundamentals.",
+      "summary_zh": "Venture在过去3年内取得了28.4%的回报率，其股价最近收于S$14.13。 投资者正在审视这一价格走势是否得到了其盈利能力的适当支撑。 该股票的市盈率约为17.4倍，低于约21.8倍的行业平均水平以及约33.1倍的更广泛同行群体。 公平比率模型指出，市盈率水平非常接近Venture目前的交易价，这使得股价大致与其基本面所暗示的情况相符。"
+    },
+    {
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T01:25:00+09:00",
+      "headline": "Tesla (NASDAQ: TSLA) Has Already Traded Above $475 - Here Is What It Takes To Get Back There",
+      "source": "Foreign Policy Journal",
+      "url": "https://www.foreignpolicyjournal.com/2026/11/29/tesla-nasdaq-tsla-has-already-traded-above-475-here-is-what-it-takes-to-get-back-there/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Tesla shares have dropped nearly a fifth this year to $363.95, far closer to its 52-week low of $297.38 than its high of $498.83. Wall Street consensus anticipates a 15% upside to $419.05, while reaching the debated 2027 target of $475 would require gains about twice the average analyst forecast. Active FSD subscriptions surged to 1.74 million, and Robotaxi expansion could become noticeable in Q2 and a big deal by Q3 or Q4 of next year, according to Musk. Q3 operating income fell 55.79% and capital expenditure guidance stands at roughly $20 billion, supported by a $45.447 billion cash position.",
+      "summary_zh": "特斯拉股价今年已下跌近五分之一至$363.95，相比于$498.83的高点，离$297.38的52周低点更近。 华尔街共识预期股价有15%的上涨空间至$419.05，而要达到被讨论的2027年目标价$475，则需要实现约为分析师平均预期两倍的涨幅。 活跃的FSD订阅量激增至1.74百万，根据马斯克的说法，Robotaxi的扩展可能在第二季度变得引人注目，并在明年的第三或第四季度成为一件大事。 第三季度营业收入下降了55.79%，资本支出指引约为$20 billion，并由$45.447 billion的现金储备提供支持。"
+    },
+    {
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T00:52:00+09:00",
+      "headline": "RBC Forecasts 16.5% S&P 500 Upside Despite Interest Rate and Technology Sector Concerns",
+      "source": "Yahoo Finance UK",
+      "url": "https://uk.finance.yahoo.com/news/rbc-forecasts-16-5-p-155200793.html",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "RBC Capital Markets has established a 12-month price target of 8,050 for the S&P 500, implying a 16.5% increase from Friday's close. RBC strategist Lori Calvasina expects supportive economic fundamentals, strong corporate earnings and pessimistic investor positioning to drive a recovery despite recent market losses. The brokerage expects the S&P 500's trailing price-to-earnings multiple to fall to 18.8 times by the fourth quarter of 2027. RBC considers the outlook for US interest rates and Federal Reserve monetary policy the largest source of risk to its forecast.",
+      "summary_zh": "加拿大皇家银行资本市场（RBC Capital Markets）为标普500指数设定了8,050的12个月目标价，这意味着较周五收盘价有16.5%的涨幅。 RBC策略师Lori Calvasina预计，尽管最近市场出现亏损，但支撑性的经济基本面、强劲的企业盈利以及悲观的投资者仓位将推动市场复苏。 该经纪公司预计，到2027年第四季度，标普500指数的滚动市盈率将降至18.8倍。 RBC认为美国利率和美联储货币政策的前景对其预测构成最大的风险来源。"
+    },
+    {
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T00:27:18+09:00",
+      "headline": "AI Chip Stocks Rally as Broadcom Expands Growth Outlook",
+      "source": "Limapagi",
+      "url": "https://www.limapagi.id/en/ai-chip-stocks-broadcom-growth-outlook",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Broadcom reported record third-quarter fiscal 2026 revenue of $29.6 billion, operating income of $16.0 billion, and free cash flow of $13.7 billion, with adjusted earnings per share climbing 96% to $3.32. AI semiconductor revenue reached $16.7 billion, representing 221% annual growth. CEO Hock Tan expects Anthropic to become the company's largest XPU customer in 2027, following Anthropic's disclosed five-year chip-leasing agreement valued at $161.2 billion. Management projected fourth-quarter AI revenue of $21.7 billion and full-year fiscal 2026 revenue of $58 billion.",
+      "summary_zh": "博通（Broadcom）公布2026财年第三季度创纪录的营收为$29.6 billion，营业收入为$16.0 billion，自由现金流为$13.7 billion，调整后每股收益攀升96%至$3.32。 人工智能半导体营收达到$16.7 billion，实现221%的年增长率。 在Anthropic披露了一项价值$161.2 billion的五年期芯片租赁协议后，首席执行官Hock Tan预计Anthropic将在2027年成为该公司最大的XPU客户。 管理层预计第四季度人工智能营收为$21.7 billion，2026财年全年营收为$58 billion。"
+    },
+    {
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T00:05:20+09:00",
+      "headline": "AI Chip Stocks Rebound as Investors Assess 2027 Demand",
+      "source": "cwibc.co.id",
+      "url": "https://cwibc.co.id/en/ai-chip-stocks-2027-demand",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Broadcom has emerged as an alternative to conventional GPU manufacturers by developing custom AI processors known as XPUs alongside networking equipment, serving customers including Google, OpenAI, and Anthropic. In its third quarter of fiscal 2026, Broadcom reported record revenue of $29.6 billion, operating income of $16.0 billion, and free cash flow of $13.7 billion, with adjusted earnings per share climbing to $3.32. Meanwhile, Nvidia experienced a stock rebound following Jensen Huang's reinstatement as chief executive on November 23, driving gains across supply chain partners like Lumentum Holdings.",
+      "summary_zh": "博通通过开发被称为XPU的定制AI处理器以及网络设备，已成为传统GPU制造商的替代者，其客户包括谷歌、OpenAI和Anthropic。 在2026财年第三季度，博通报告了创纪录的$29.6 billion营收、$16.0 billion营业收入以及$13.7 billion自由现金流，调整后每股收益攀升至$3.32。 与此同时，在黄仁勋于11月23日复任首席执行官后，英伟达迎来了股价反弹，并推动了Lumentum Holdings等供应链合作伙伴的上涨。"
+    },
+    {
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T00:04:52+09:00",
+      "headline": "Broadcom Leads AI Chip Growth as Semiconductor Stocks Retreat",
+      "source": "Demokratis.co.id",
+      "url": "https://demokratis.co.id/en/broadcom-ai-chip-growth-semiconductor-retreat",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Broadcom reported fiscal third-quarter 2026 revenue of $29.6 billion, an 86% increase year over year, with operating income of $16.0 billion, free cash flow of $13.7 billion, and adjusted earnings per share up 96% to $3.32. AI semiconductor revenue climbed 221% to $16.7 billion, driven by custom XPUs supplied to Google, OpenAI, and Anthropic. Broadcom projected $21.7 billion in AI revenue for the fourth quarter and $58 billion for the full fiscal year, with management expecting $115 billion in fiscal 2027 and $230 billion in fiscal 2028. Meanwhile, semiconductor stocks faced broader market weakness, with the PHLX Semiconductor Index falling 24% over three months through November 25, alongside leadership volatility at Nvidia, which saw Jensen Huang resign and then be reinstated as CEO on November 23. Equipment and memory suppliers like Lam Research, ASML, Micron Technology, and Taiwan Semiconductor also reported high manufacturing demand.",
+      "summary_zh": "博通公布2026财年第三季度营收达到$29.6 billion，较去年同期增长86%，营业收入为$16.0 billion，自由现金流达到$13.7 billion，调整后每股收益增长96%至3.32美元。 人工智能半导体营收在该季度攀升221%至$16.7 billion。 博通预计第四季度人工智能营收为$21.7 billion，全年人工智能营收为$58 billion，并预计2027财年和2028财年的人工智能营收将分别达到$115 billion和$230 billion。 与此同时，半导体股票遭遇市场疲软，费城半导体指数在截至11月25日的三个月内下跌了24%。 此外，英伟达经历了管理层波动，詹森·黄于11月12日辞去首席执行官职务，随后又于11月23日被宣布复职。 包括泛林集团、阿斯麦、美光科技和台积电在内的设备与存储器供应商也报告了强劲的制造需求。"
+    },
+    {
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T00:00:00+09:00",
+      "headline": "SOL Co-Founder Anatoly Yakovenko Wants a World Index Fund on Solana, but With Nine Stocks",
+      "source": "CryptoDaily",
+      "url": "https://cryptodaily.co.uk/2026/11/sol-co-founder-anatoly-yakovenko-wants-a-world-index-fund-on-solana-but-with-nine-stocks",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Solana co-founder Anatoly Yakovenko pitched a global on-chain index fund run by smart contracts during the Breakpoint conference in London on November 26, after first floating the idea on November 18, 2026. The proposed sample basket holds nine stocks, including the Magnificent Seven alongside SpaceX and Unitree. Trading near $71.56, SOL remains below its 50-day moving average near $85 and its 200-day moving average near $93, with a monthly decline of about 25%. Momentum gauges show an RSI of 35, while the MACD has crossed above its signal line, indicating easing selling pressure. The nearest downside floor sits near $65.75, with prediction markets giving a 48% chance of touching $60 before December 31, while first upside resistance is located near $78.50.",
+      "summary_zh": "Solana联合创始人阿纳托利·雅科温科在11月26日于伦敦举行的Breakpoint会议上，再次推介了一个由智能合约运行的全球链上指数基金构想，他最初于2026年11月18日提出了这一想法。 拟议的样本篮子包含9只股票，其中包括七大科技巨头以及SpaceX和宇树科技。 Sol报收于71.56美元附近，仍低于近85美元的50日移动平均线和近93.5美元的200日移动平均线，月跌幅约为25%。 动量指标显示RSI为35，而MACD已越过其信号线，表明抛售压力有所缓解。 最近的下行支撑位在65.75美元附近，预测市场认为该代币在12月31日之前触及60美元的几率为48%，而上方首个阻力位在78.50美元附近。"
     },
     {
       "date": "2026.11.29",
-      "published_at": "2026-11-29T00:08:34+09:00",
-      "headline": "Tesla (TSLA) Stock Looks Priced At A Premium As Its 67% Run Continues",
-      "source": "Simply Wall St",
-      "url": "https://simplywall.st/stocks/us/automobiles/nasdaq-tsla/tesla/news/tesla-tsla-stock-looks-priced-at-a-premium-as-its-67-run-con",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Tesla shares have gained 67.5% over the past three years, shifting market narratives toward robotaxis, software, and upcoming factories like the planned €3b German Gigafactory expansion for Cybercabs. The stock trades at a price-to-sales multiple of 15.3x, significantly higher than the auto industry average of 0.4x and peer group average of 1.0x. Community investors and valuation metrics highlight a division in market perspective: bulls view Tesla as an emerging physical AI platform centered around Optimus and software, while others point to modest profit margins of roughly 4%, share dilution, and increasing competition.",
-      "summary_zh": "Tesla股价在过去三年中上涨了67.5%，其市场叙事已转向自动驾驶出租车、软件以及计划中的德国超级工厂扩展（用于生产Cybercabs，投资额达€3b）。 该股票的市销率为15.3x，显著高于汽车行业平均水平0.4x和同行平均水平1.0x。 社区投资者和估值指标凸显了市场看法的分歧：多头将Tesla视为以Optimus和软件为核心的新兴物理人工智能平台，而其他人则指出其约4%的温和利润率、股份稀释以及日益激烈的竞争。"
-    },
-    {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T23:37:02+09:00",
-      "headline": "The 3 Best Quantum Computing Stocks to Buy in the Tech Sell-Off",
+      "published_at": "2026-11-29T23:23:02+09:00",
+      "headline": "AI Sell-Off: Here Are the 4 Best Stocks to Buy With $10,000 Right Now",
       "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/11/28/the-3-best-quantum-computing-stocks-to-buy-in-the-tech-sell-off/",
+      "url": "https://www.fool.com/investing/2026/11/29/ai-sell-off-here-are-the-4-best-stocks-to-buy-with-10000-right-now/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Quantum computing stocks have experienced declines during the recent tech sell-off, presenting a potential buying opportunity across leading companies in their infancy. IonQ leverages a trapped-ion approach with microwave antennas embedded in its chips to achieve a sector-leading two-qubit gate fidelity of 99.99%, while actively acquiring businesses across quantum foundry, security, networking, and sensing to control the entire ecosystem. Quantinuum also uses a trapped-ion approach, excels in quantum error correction, and plans to introduce its 100-qubit Sol system in the second half of 2027 targeting 99.999% logical fidelity, alongside its cloud-based Nexus platform and TKET software development kit. Infleqtion utilizes a promising neutral-atom approach that uses uncharged atoms for higher qubit density and easier scaling, having reached 30 entangled logical qubits and securing contracts with U. S. government agencies including the Navy and NASA.",
-      "summary_zh": "量子计算股票在近期科技股抛售中出现下跌，为买入处于发展初期的行业领头羊提供了潜在机会。 IonQ利用芯片中嵌入微波天线的囚禁离子方法，实现了99.99%的行业领先双量子比特门保真度，同时积极收购量子代工厂、安全、网络和传感等领域的企业以控制整个生态系统。 Quantinuum同样采用囚禁离子方法，在量子纠错方面表现卓越，计划于2027年下半年推出100量子比特的Sol系统以实现99.999%的逻辑保真度，并拥有基于云的Nexus平台和TKET软件开发套件。 Infleqtion则采用有前景的中性原子方法，利用不带电的原子实现更高的量子比特密度和更轻松的扩展，目前已达成30个纠缠逻辑量子比特，并获得了包括美国海军和NASA在内的美国政府机构的合同。"
+      "summary": "In recent artificial intelligence stock sell-offs, several major chipmakers and infrastructure providers reached historically low forward earnings multiples despite maintaining strong long-term spending plans. Nvidia forecasts approximately 75% revenue growth for fiscal 2028, while Broadcom expects its AI semiconductor revenue to double in 2027 and again in 2028, driven by custom XPUs that compete with Nvidia's GPUs. Taiwan Semiconductor and Micron Technology are operating at maximum capacity to supply chip designers with logic and memory chips. Based on forward earnings projections, Micron trades at 3.4 times fiscal 2027 earnings, and Nvidia trades at 7.5 times next fiscal year's earnings.",
+      "summary_zh": "在近期人工智能股票遭到抛售的背景下，尽管各大公司维持了强劲的长期支出计划，几家主要的芯片制造商和基础设施供应商的远期市盈率仍降至历史低位。 英伟达预测2028财年的营收将增长约75%，而博通则预计其人工智能半导体营收将在2027年和2028年实现翻倍，这得益于其与英伟达GPU竞争的定制XPU。 台积电和美光科技目前正以最大产能为芯片设计商供应逻辑芯片和存储芯片。 根据远期盈利预测，美光科技的交易价格为2027财年盈利的3.4倍，而英伟达的交易价格为下一财年盈利的7.5倍。"
     },
     {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T22:56:15+09:00",
-      "headline": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/11/28/jefferies-says-this-dip-is-a-rare-tech-buying-opportunity-5-stocks-to-pick-up-now-.html",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Jefferies views the recent technology sector sell-off and subsequent correction in the S&P 500 as a buying opportunity, citing compressed valuations and strong sector fundamentals. Jefferies maintains a buy rating and a $500 price target on e-commerce marketing and analytics company AppLovin, which closed at $399.21 after rising more than 5%. Sailpoint, an Austin, Texas-based identity-security company valued at a $13-billion market cap, is highlighted by analyst Joe Gallo for AI momentum driven by the increasing need to secure human and non-human identities. ServiceNow is noted for delivering roughly 18% organic growth at a scale exceeding $15.5 billion alongside accelerating adoption of AI stock keeping units. Snowflake carries a buy rating and a $430 price target, with shares closing at $276.29, supported by enterprise data protection capabilities that are increasingly vital as AI agents proliferate. Pattern Group, a consumer tech platform helping companies scale brands on e-commerce platforms, holds a buy rating and a $27 price target, closing Friday at $19.52.",
-      "summary_zh": "Jefferies认为近期科技板块遭抛售及随后标普500指数的调整构成了买入机会，理由是估值被压缩且板块基本面强劲。 Jefferies维持对电子商务营销与分析公司AppLovin的买入评级和$500的目标价，该公司股价上涨超5%后收于$399.21。 总部位于德克萨斯州奥斯汀、市值达$13 billion的身份安全公司Sailpoint受到分析师Joe Gallo的关注，其人工智能势头受到保护人类和非人类身份需求不断增长的推动。 ServiceNow在规模超过$15.5 billion的情况下实现了约18%的内生增长，且人工智能库存单位的采用正在加速。 Snowflake获得买入评级和$430的目标价，股价收于$276.29，这得益于随着人工智能代理激增而变得日益关键的企业数据保护能力。 帮助公司在电商平台上拓展品牌的消费科技平台Pattern Group持有买入评级和$27的目标价，周五收盘价为$19.52。"
-    },
-    {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T22:46:06+09:00",
-      "headline": "GOOGL Stock Tops Retail Pick Over AMZN, META, MSFT For Next 12 Months – But META Leads Wall Street Upside",
-      "source": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/googl-stock-tops-retail-sentiment-amzn-meta-msft-12-months/cZoq7QnRJhY",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Alphabet (GOOGL) captured 36% of the vote in a Stocktwits poll asking traders which hyperscaler they are most bullish on over the next 12 months, placing it ahead of Microsoft at 22%, while Amazon and Meta tied at 21%. The poll coincides with high investor attention on AI infrastructure spending, with Alphabet, Microsoft, Amazon, and Meta collectively expected to spend nearly $700 billion on capital expenditures in 2026. Alphabet projects 2026 capital expenditures of roughly $195 billion to $205 billion, up from an estimated $91 billion to $93 billion in 2025. Amazon is expected to spend around $200 billion in 2026, Microsoft roughly $190 billion, and Meta between $130 billion and $145 billion. Critics like Michael Burry and Martin Shkreli have questioned whether returns can justify these investments. Meanwhile, Meta leads the group in implied upside with an average analyst price target of $754.14, implying roughly 30% upside, despite posting the weakest trailing one-year stock performance among the four with shares down over 26%. Alphabet ranks second with an average price target of $428.04 implying about 24.6% upside, and delivered the strongest one-year return by gaining nearly 69%.",
-      "summary_zh": "在Stocktwits的一项民意调查中，谷歌母公司Alphabet（GOOGL）以36%的得票率成为交易员在未来12个月中最看好的超大规模云厂商，领先于得票率为22%的微软（MSFT），而亚马逊（AMZN）和Meta（META）则各占21%。 此次民调正值投资者高度关注人工智能基础设施建设规模之际，预计Alphabet、微软、亚马逊和Meta在2026年的资本支出总额将接近700 billion美元。 Alphabet预计其2026年资本支出约为195 billion至205 billion美元，高于2025年估计的91 billion至93 billion美元。 亚马逊2026年预计支出约200 billion美元，微软约为190 billion美元，Meta预计在130 billion至145 billion美元之间。 迈克尔·伯里和马丁·什克雷利等批评人士对行业能否产生足够回报以证明投资规模的合理性提出了质疑。 与此同时，根据Koyfin汇总的分析师平均目标价，Meta在该组合中具有最高的隐含上涨空间，平均目标价为754.14美元，隐含约30%的涨幅，尽管其过去一年的股价表现是四家中最弱的，跌幅超过26%。 Alphabet以428.04美元的平均目标价排名第二，隐含约24.6%的上涨空间，并实现了近69%的组合中最强的一年期回报。"
-    },
-    {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T22:05:07+09:00",
-      "headline": "NVDA Stock Hovers Near The Bottom Of Mag 7 After Huang Turmoil — But Burry Spots A ‘Mechanical Bid’ Keeping Sellers At Bay",
-      "source": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-mechanical-bid-nvda-stock-questions-nvidia-succession-plan-asia-sales/cNbbpPXR9O1",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Nvidia (NVDA) shares fell 4% and are outperforming only Tesla among the Magnificent Seven so far this year following Jensen Huang's departure as CEO, even as investor Michael Burry noted that automatic buying, or a 'mechanical bid', kept sellers at bay during Thursday's market open. Nvidia fell to a yearly decline of about 11%, ahead of only Tesla’s 12% drop, while Apple led with a 31% gain. Burry defined the mechanical bid as buying driven by incoming money, retirement contributions, index-fund inflows, company buybacks, and calm-market strategies that support stocks through bad news. Retail investors bought about $111 million of Nvidia shares in the first 30 minutes of trading on Thursday. Nvidia named CFO Colette Kress as interim CEO following Huang's resignation. Burry expressed confidence in Kress's integrity while questioning the board's inability to promote someone with broader operating experience internally. Additionally, Burry questioned Nvidia's Asia disclosures after a report by Will DePue linked Chinese AI models from DeepSeek, Moonshot AI, MiniMax, and Ant Group to numerical fingerprints matching Blackwell hardware. When asked about cash holdings, Burry stated he would keep 30% to 40% in cash equivalents as a defensive holding until more stocks offer attractive values.",
-      "summary_zh": "在詹森·黄卸任首席执行官之后，英伟达（NVDA）股价下跌4%，今年以来的表现仅好于特斯拉，在“七巨头”中垫底。 尽管如此，“大空头”投资者迈克尔·伯里指出，自动买入机制（即“机械性买盘”）在周四开盘时压制了卖方。 英伟达年内跌幅扩大至约11%，仅优于特斯拉12%的跌幅，而苹果则以31%的涨幅领跑。 伯里将“机械性买盘”定义为由流入资金、退休金缴款、指数基金流入、公司回购以及平静市场策略驱动的买入行为，这些买盘能在负面消息下支撑股价。 散户投资者在周四交易的前30分钟内购买了约111 million美元的英伟达股票。 在黄卸任后，英伟达任命首席财务官科莱特·克雷斯为临时首席执行官。 伯里对克雷斯的诚信表示信任，但同时质疑董事会未能从内部提拔具有更广泛运营经验的人选。 此外，在Will DePue的一份报告将DeepSeek、月之暗面、MiniMax和蚂蚁集团的中国AI模型与Blackwell硬件的数字“指纹”联系起来之后，伯里对英伟达的亚洲信息披露提出了质疑。 当被问及现金持有时，伯里表示他会保留30%至40%的现金等价物作为防御性持仓，直到市场上出现更多具备吸引力的估值。"
-    },
-    {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T21:23:45+09:00",
-      "headline": "WCG Wealth Advisors LLC Purchases 3,774 Shares of Tesla, Inc. $TSLA",
-      "source": "MarketBeat",
-      "url": "https://www.marketbeat.com/instant-alerts/filing-wcg-wealth-advisors-llc-purchases-3774-shares-of-tesla-inc-tsla-2026-11-28/",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "WCG Wealth Advisors LLC increased its stake in Tesla, Inc. (TSLA) by 5.6% in the third quarter, owning 70,658 shares valued at $25,070,000 according to a Form 13F filing with the SEC. Other institutional investors also bought or sold shares, including Security National Bank of Sioux City Iowa IA, Harborfront Financial Group LLC, Montgomery Financial Services LLC, Timbuktu Capital Management LLC, and Navigoe LLC. Institutional investors own 66.20% of Tesla's stock. Wall Street analysts provided varied ratings: Wall Street Zen lowered Tesla to a sell rating, Piper Sandler set an overweight rating and a $475.00 price target, TD Cowen issued a hold rating, BMO Capital Markets assumed an outperform rating, and Cantor Fitzgerald reiterated an overweight rating with a $485.00 target price. The company holds a consensus Moderate Buy rating and an average price target of $420.98. In insider transactions, CFO Vaibhav Taneja sold 2,606 shares on September 8th at an average price of $360.13 for a total value of $938,498.78 to cover tax withholding obligations. Corporate insiders own 20.00% of the stock. In recent news, a filing with Germany’s antitrust regulator indicated Tesla is seeking to acquire EMAG to support Optimus production, while the ARK Autonomous Technology & Robotics ETF sold Tesla shares.",
-      "summary_zh": "根据向美国证券交易委员会提交的13F表格，WCG Wealth Advisors LLC在第三季度将其在特斯拉（TSLA）的持股比例提高了5.6%，持有70,658股该电动汽车生产商的股票，价值25,070,000美元。 其他机构投资者也买卖了该公司股份，包括苏城爱荷华IA安全国民银行、Harborfront Financial Group LLC、Montgomery Financial Services LLC、Timbuktu Capital Management LLC和Navigoe LLC。 机构投资者持有该公司66.20%的股票。 华尔街分析师给出了不同的评级：Wall Street Zen将特斯拉下调至卖出评级，派杰投资维持增持评级并将目标价设为475.00美元，TD Cowen给予持有评级，蒙特利尔银行资本市场给予跑赢大盘评级，坎托·菲茨杰拉德重申增持评级并给出485.00美元的目标价。 该公司目前获得“中度买入”的平均评级，平均目标价为420.98美元。 在内部交易方面，首席财务官韦布哈夫·塔内哈于9月8日以360.13美元的平均价格售出2,606股股票，总价值938,498.78美元，以支付股票解禁相关的税泉扣缴义务。 公司内部人士持有该公司20.00%的股票。 近期消息显示，德国反垄断监管机构的一份文件表明特斯拉正寻求收购EMAG以支持擎天柱机器人的生产，同时ARK自动技术与机器人ETF出售了部分特斯拉股票。"
-    },
-    {
-      "date": "2026.11.29",
-      "published_at": "2026-11-29T08:00:37+09:00",
-      "headline": "信用残ランキング【買い残減少】 ソニーＦＧ、ＮＴＴ、ＳＢＧ(株探ニュース)",
-      "source": "Yahoo!ファイナンス",
-      "url": "https://finance.yahoo.co.jp/news/detail/4e032657b131c73016e20e3b97f16890c1fcce1b",
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T01:06:18+09:00",
+      "headline": "【日本株】“TOPIX除外”対策で｢増配｣が見込める実力派の2銘柄！ 14期連続増配を計画する｢S FOODS｣、大幅増配で利回り5％前後に上昇の｢住友精化｣に注目！",
+      "source": "ダイヤモンド・オンライン",
+      "url": "https://diamond.jp/zai/articles/-/1076032",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "11月26日時点の東証プライムにおける信用買い残の減少ランキングが発表された。 前週比で最も減少したのはソニーＦＧで4,893千株減の71,952千株となり、２位はＮＴＴで3,173千株減の72,163千株、３位はＳＢＧで2,990千株減の40,364千株となった。 以下、キオクシアや楽天グループ、三菱ＵＦＪなどが上位に並び、合計50銘柄の減少数が公表されている。",
-      "summary_zh": "公布了截至11月26日的东京证券交易所主板信用买仓减少排行榜。 按周相比减少最多的是索尼FG，减少4,893千股至71,952千股；第二位是NTT，减少3,173千股至72,163千股；第三位是SBG，减少2,990千股至40,364千股。 随后铠侠、乐天集团、三菱UFJ等位居前列，共公布了50只股票的减少数量。"
+      "summary": "TOPIX改革に伴う構成銘柄数の縮減と入れ替えで浮動株時価総額の基準未達により「移行措置銘柄」に指定された銘柄が、TOPIX残留を目指して株価上昇や増配を行う動きが注目されている。 ダイヤモンド・ザイ2027年1月号の特集から、浮動株時価総額が400億円近辺に位置し連続増配や配当還元強化を進める「S FOODS」と「住友精化」の2銘柄が紹介されている。 S FOODSは主力の食肉事業が堅調な一方で株価は割安であり、500株以上保有の株主優待拡充など積極的な株主還元を行っている。 住友精化は今期の設備投資により営業減益計画であるものの、製品値上げの進展による業績回復が期待され、今期からDOE4.5%の基準採用や配当予想の大幅増額を実施している。",
+      "summary_zh": "随着TOPIX改革推进指数构成缩减与更换，因浮动股市值未达标准而被指定为“过渡措施铭柄”的企业正着手通过提高股价或增派股息来争取留在TOPIX中。 根据《Diamond Zai》2027年1月号的专题报道，浮动股市值接近400亿日元且持续推进增配与股东回报强化的“S FOODS”和“住友精化”两只股票备受关注。 S FOODS的主营肉类制造与批发业务稳健，但股价相对偏低，且推出了针对500股以上持有者的扩充版股东优待。 住友精化虽然本财年因设备投资计划出现营业减益，但由于产品涨价进展顺利而预期业绩将有所恢复，并从本财年起采用4.5%的DOE标准大幅上调了股息预期。"
+    },
+    {
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T01:05:00+09:00",
+      "headline": "LVMH、ルイ・ヴィトン中国責任者の交代を検討 売上減で株価38%下落",
+      "source": "BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/b2bafe27-dca1-45f6-9a4c-e539b5e21896",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "LVMHモエ ヘネシー・ルイ ヴィトンSEは、中国本土におけるルイ・ヴィトンのトップ幹部であるダニエル・ディチッコ氏を就任から2年足らずで交代させる準備を進めている。 この背景には、同ブランドの地域業績に対するグループの不満やディチッコ氏自身の希望があり、LVMHは家族が暮らす日本での役職の可能性も検討している。 上海を拠点とするディチッコ氏は、2025年4月にアップルの世界小売部門から着任していた。 中国の需要低迷により日本を除くアジア太平洋地域の第3四半期売上高は5%減となり、中国の飲料チェーンMolly Teaをめぐる勝訴後の民族主義的な反発なども影響した。 消費者嗜好の変化や経済減速、株価低迷、中国政府の課税強化が高級品支出を圧迫し、LVMHの株価は10月に10年以上ぶりの低いバリュエーションに落ち込み、年初来で約38%下落している。",
+      "summary_zh": "LVMH莫伊·轩尼诗-路易·威登集团正准备撤换路易·威登中国大陆最高高管丹尼尔·迪奇科（Daniel DiCicco），此时距离其上任尚不足两年。 此次计划中的离职源于集团对该旗舰品牌区域业绩的不满以及迪奇科本人的意愿，LVMH正在考虑为其在日本（其家人居住地）安排职位。 常驻上海的迪奇科于2025年4月从苹果公司全球零售部门加入路易·威登。 由于中国市场需求低迷，日本以外的亚太地区第三季度销售额下降了5%，而路易·威登因起诉当地饮品连锁Molly Tea胜诉后引发的民族主义反弹也使情况进一步恶化。 消费者偏好变化、经济放缓、股价低迷以及中国政府税收政策的收紧均对奢侈品支出了压力，导致LVMH股价在10月份跌至十多年来的最低估值水平，今年以来已下跌约38%。"
+    },
+    {
+      "date": "2026.11.29",
+      "published_at": "2026-11-29T17:05:31+09:00",
+      "headline": "プロ野球:ソフトバンク、広島からFAの森下暢仁獲得へ 通算60勝",
+      "source": "日本経済新聞",
+      "url": "https://www.nikkei.com/article/DGXZQODH291AK0Z21C26A1000000/",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "ソフトバンクが広島東洋カープから国内フリーエージェント（FA）権を行使した森下暢仁投手（29）を獲得することが、29日の球界関係者への取材で分かった。 近日中に発表される見込みである。 大分県出身の森下投手は、大分商高から明治大学を経て、2020年のドラフト1位で広島に入団し、1年目から10勝を挙げて最優秀新人に選ばれた実績を持つ。 今季は23試合に先発して7勝11敗の成績を残し、6月13日の東北楽天ゴールデンイーグルス戦では2年ぶりの完封勝利を記録した。 プロ通算成績は157試合に登板し60勝59敗、防御率2.84となっている。 ソフトバンクは今季4人の投手が2桁勝利を挙げるなど先発陣に一定の台頭が見られたものの、三笠杉彦ゼネラルマネジャー（GM）がFAでの補強ポイントとして挙げていた。",
+      "summary_zh": "据棒球界相关人士于29日透露，软银将签下行使国内自由球员（FA）权力的效力于广岛的森下畅仁投手（29岁）。 该消息预计将于近日正式公布。 出生于大分县的森下曾就读于大分商高和明治大学，在2020年以选秀第一指名加入广岛，第一年便取得10场胜利并被选为最优秀新人。 本赛季他作为首发出场23场比赛，取得7胜11败的成绩，并在6月13日对阵乐天的比赛中时隔两年达成完封胜利。 其职业生涯总成绩为登场157场比赛，取得60胜59败，防御率为2.84。 软银本赛季虽然有4名投手达成双位数胜场，先发投手阵容展现出一定实力，但总经理三笠杉彦此前已将其列为自由球员市场上的补强重点。"
+    },
+    {
+      "date": "2026.11.29",
+      "published_at": "2026-11-29T17:00:35+09:00",
+      "headline": "株価指数先物 【週間展望】―AI・半導体関連のバリュエーション改善を意識した押し目狙いのロング対応(株探ニュース)",
+      "source": "Yahoo!ファイナンス",
+      "url": "https://finance.yahoo.co.jp/news/detail/1a55045077a3d73e5884a087bb9e95ff4806c486",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "今週の日経225先物は、足元でリバウンドの動きを見せてきたAI・半導体関連株を意識した相場展開が予想される。 前週は祝日取引で一時5万4400円まで売られた場面があったものの、エヌビディアのジェンスン・フアンCEO復帰などを契機に急伸し、祝日を挟んだ24日には一時5万9320円まで買われた。 その後は反動安や海外投資家の商いの細りがあったものの、米国市場で感謝祭明けに主要株価指数が上昇し、AI・半導体関連株の買い戻しが強まった。 週末のNYダウなどの上昇やマイクロン・テクノロジー等の大幅上昇により、フィラデルフィア半導体株指数（SOX）は4％を超える上昇率を記録した。 米国では個人消費の底堅さを示す年末商戦のオンライン売上高が前年同期比11％増となった一方、金融引き締め長期化観測や12月の重要経済指標の発表が控えており、AI・半導体関連株のバリュエーション改善を意識した押し目狙いのロング対応が基本とみられている。",
+      "summary_zh": "本周日经225期货预计将围绕近期呈现反弹走势的人工智能及半导体相关股票展开行情。 上周在节假日交易中曾一度跌至54400日元，但由于黄仁勋重任英伟达CEO等消息成为契机，市场迅速走高，在节日期间的24日一度买入至59320日元。 此后虽经历回调及海外投资者交易清淡，但在美国市场感恩节过后，主要股价指数上涨，半导体相关股票的买回动作增强。 随着周末纽约道指等上涨以及美光科技等大幅走高，费城半导体指数（SOX）涨幅超过4%。 在美国，显示个人消费坚挺的年末商战在线销售额较去年同期增长11%，与此同时，由于市场对货币紧缩长期化的预期以及12月份重要经济指标即将发布，基本策略被认为是以人工智能及半导体相关股票估值改善为导向的逢低做多应对。"
+    },
+    {
+      "date": "2026.11.29",
+      "published_at": "2026-11-29T16:00:08+09:00",
+      "headline": "中国で「日本車離れ」が止まらない。広州モーターショーで見えたトヨタ・日産・ホンダの次の一手（浦上早苗） - エキスパート",
+      "source": "Yahoo!ニュース",
+      "url": "https://news.yahoo.co.jp/expert/articles/4fc38658ea7b9d643c22da5e99d89e8e2a742cca",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "中国市場においてトヨタ、日産、ホンダの日本メーカー3社がそろって販売減に苦しんでおり、新エネルギー車（NEV）の投入急増と中国拠点の役割見直しを進めている。 11月27日に開幕した広州モーターショーでも、中国市場のニーズに合わせた新型電動車が相次いで発表された。 トヨタは2021年の約194万4000台から2025年は約178万台へ減少し、2026年4〜9月は前年同期比25.1％減となったほか、初のレンジエクステンダーEV（EREV）となる「ハイランダー9X」の開発計画を発表した。 日産は2018年の約156万4000台から2025年は約65万3000台へ縮小し、2026年10月は前年同月比67.1％減となった一方、新型PHEVのSUV「NX7」を発売し、中国からの輸出拡大を目指している。 ホンダは2020年の約162万7000台から2025年は約64万5000台へ減少し、次世代ハイブリッドシステムを搭載する新型アヴァンシアを公開するなど、中国市場および世界市場での競争力強化を図っている。",
+      "summary_zh": "在中国市场，丰田、日产和本田这三家日本汽车制造商均陷入销量下滑的困境，正加速投放新能源汽车（NEV）并重新审视中国基地的定位。 在11月27日开幕的广州车展上，各方相继发布了顺应中国市场需求的新型电动车。 丰田的销量从2021年的约194.4万辆降至2025年的约178万辆，2026年4至9月同比减少25.1%，并公布了其首款采用增程式电动汽车（EREV）技术的“汉兰达9X”开发计划。 日产的销量从2018年的约156.4万辆缩减至2025年的约65.3万辆，2026年10月同比大幅减少67.1%，但推出了全新PHEV SUV“NX7”，并力求扩大自中国的出口。 本田的销量从2020年的约162.7万辆降至2025年的约64.5万辆，通过发布搭载下一代混合动力系统的新款冠道等车型，努力增强在中国及全球市场上的竞争力。"
+    },
+    {
+      "date": "2026.11.29",
+      "published_at": "2026-11-29T14:35:00+09:00",
+      "headline": "世界半導体トップ10の第3四半期決算が出揃う：Nvidiaは単四半期で初の1000億ドル突破、メモリー4強は大幅増益の裏で警報も",
+      "source": "BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/c14f6fa4-9951-4d7b-beea-8426a2eeab33",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "2026年第3四半期、世界の半導体時価総額上位10社の決算が出そろい、Nvidiaの四半期売上高が前年同期比103％増の1,158億ドル（約18.5兆円）と史上初めて1,000億ドルを突破した。 中国のCXMTが新たに上位10社に入り、AI関連事業が全社の共通の成長エンジンとなった。 Samsung Electronicsでは半導体部門が大幅な利益を上げた一方、端末部門が営業赤字となり、上流と下流の温度差が広がっている。 メモリー大手4社は増収となったものの、ゴールドマン・サックスやTrendForceは2028年のメモリー価格の下落や供給過剰を予測している。 一方、各社はAIエージェントを次の成長の柱に据えており、IntelやAMD、Nvidiaが関連製品を発表している。 TSMCは2026年の設備投資計画を維持し、ASMLも純利益が前年同期の2倍超に増加した。 しかし投資家の間では、現在の需要が将来の投資を支えられるか懸念され、株価は下落した。",
+      "summary_zh": "2026年第三季度，全球半导体市值前十强企业的财报全部出炉，其中Nvidia的季度营收同比大增103%至115.8亿美元（约18.5万亿日元），历史上首次突破1,000亿美元大关。 中国的长鑫科技（CXMT）新进入全球前十，AI相关业务成为所有企业的共同增长引擎。 三星电子的半导体部门实现巨额利润，但终端部门出现营业亏损，上下游温差进一步扩大。 四家内存巨头虽然营收实现增长，但高盛与TrendForce预测2028年内存价格将下跌且可能出现供应过剩。 与此同时，各大企业纷纷将AI代理视为下一个增长支柱，Intel、AMD与Nvidia均发布了相关产品。 台积电维持2026年的资本支出计划不变，ASML的净利润也较去年同期增长超过一倍。 然而，投资者担忧当前需求是否能够支撑未来的进一步投资，导致相关股价在财报发布后下跌。"
     },
     {
       "date": "2026.11.29",
@@ -122,8 +177,8 @@
       "url": "https://www.moneypost.jp/1470530",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "投資情報会社フィスコが11月24日～27日の市場を振り返り、11月30日～12月4日の相場見通しを解説した。 先週の日経平均は前週末比2274.46円高（＋4.0％）の58711.11円で取引を終えた。 週前半は米エヌビディアCEOの復帰やAI・半導体関連株の急反発から上昇したが、翌日は一転して急落し不透明感が再燃した。 週後半はキオクシアHD株の上昇が牽引して持ち直し、週末まで買い優勢の動きが続いた。 ヘッジファンドの決算月により買い持ちポジションがほぼ解消されているとみられる中、今後はAI・半導体関連株を中心に売られ過ぎた銘柄の修正を狙うべき局面とされている。",
-      "summary_zh": "投资信息公司Fisco回顾了11月24日至27日的市场走势，并对11月30日至12月4日的行情进行了展望。 上周日经平均指数较前周末上涨2274.46日元（＋4.0％），收于58711.11日元。 前半周受美伟达CEO复职及AI、半导体相关股票急剧反弹带动而上涨，但次日急剧下跌，不确定性再次重燃。 后半周在铠侠HD股票上涨的引领下回稳，周末维持买盘优势。 由于对冲基金的结算月使得持仓头寸基本解除，在AI及半导体相关股票的引领下，目前或是狙击超卖股票修正的时机。"
+      "summary": "11月24日～27日の週、日経平均株価は前週末比2,274.46円高（＋4.0％）の58,711.11円で取引を終えた。 週初は米エヌビディアのフアンCEO復帰の発表を受けた前日の米国市場の急反発の流れが波及して大幅上昇したものの、翌日は一転して急落した。 週後半には米国市場の感謝祭を挟んで持ち直し、キオクシアHD株が株主還元強化への期待やエヌビディアとの連携発表などを背景にストップ高まで買い進まれて市場を主導した。 ヘッジファンドの決算月である11月を迎え、買い持ちポジションのほぼ解消や短期的な売られ過ぎ感が意識される中、AI・半導体関連銘柄を中心に大きく売られた銘柄の下げ過ぎ修正を狙うべきタイミングとなっている。",
+      "summary_zh": "在11月24日至27这一周中，日经平均指数较前周末上涨2,274.46日元（+4.0%），以58,711.11日元收盘。 周初由于美国Nvidia首席执行官黄仁勋宣布复职，带动前一日美国市场人工智能与半导体相关股票急剧反弹的行情波及日本，市场大幅上涨，但次日随即转为急跌。 周后半段夹在美国感恩节假期之间有所回暖，其中铠侠控股（Kioxia HD）在股东回报强化预期以及与Nvidia合作发布等背景下，一度被买盘推至涨停，主导了市场的上涨。 随着11月作为对冲基金财年结算月的到来，多头持仓已基本消化，且市场短期内意识到过度抛售，当前正是以人工智能和半导体相关股票为中心，瞄准遭到过度抛售个股进行跌幅修正的时机。"
     },
     {
       "date": "2026.11.29",
@@ -133,118 +188,85 @@
       "url": "https://note.com/tatsuya_sabato/n/n272170435a95",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "バロックジャパンリミテッドはマウジーやスライ、アズール バイ マウジーなどを展開する婦人服中心のアパレル企業で、全国に約330店の店舗とECを運営している。 2018年1月期から1株38円の配当を基本とし、コロナ禍の一期を除いて同じ水準を維持している。 都心型ブランドが既存店売上高で前年を上回る一方、最大規模のショッピングセンター向けブランドであるアズール バイ マウジーの不振が続き、今期は通期で最終赤字の見通しとなっている。 11月27日終値443円に基づくと配当利回りは8.6%で、100株の買い物優待券を加えた実質利回りは17%台後半に達するが、株価は11月25日に上場来安値の431円をつけた。 8月末時点の現預金は約79億円、年間の配当総額は約14億円となっている。",
-      "summary_zh": "Baroque Japan Limited是一家以女装为主的服装企业，旗下拥有摩西（MOUSSY）、斯莱（SLY）、阿祖尔（AZUL BY MOUSSY）等品牌，在全国经营约330家店铺及电商。 自2018财年起基本维持每股38日元的股息，除疫情期间的一个财年外保持了相同水平。 虽然市中心型品牌的现有店铺销售额超过上一年，但最大规模的购物中心型品牌AZUL BY MOUSSY持续低迷，本财年预计将出现全年最终亏损。 以11月27日收盘价443股计算，股息收益率为8.6%，加上100股的购物优惠券后，实际收益率达到17%后半，但股价在11月25日创下上市以来的最低价431日元。 截至8月末，现金及存款约为79亿日元，全年股息总额约为14亿日元。"
+      "summary": "バロックジャパンリミテッドは、「MOUSSY」や「AZUL BY MOUSSY」などを展開するアパレル企業であり、全国に約330店の店舗とECを運営している。 都市型ブランドは好調を維持しているものの、売上規模が最も大きい郊外ショッピングセンター向けのAZUL BY MOUSSYの不振が続き、今期通期は最終赤字の見通しとなっている。 それでも年間38円の配当予想は据え置かれ、11月27日の終値443円で計算すると配当利回りは8.6%、買い物優待券を加えた実質利回りは17%台後半に達している。 一方で株価は上場来安値を更新しており、手元の現預金や借入金、合弁会社への出資、店舗運営に必要な最低限の現金を考慮した上で、配当を維持できる手元資金の持続年数がどの程度になるか精査が求められている。",
+      "summary_zh": "Baroque Japan Limited是一家经营“MOUSSY”、“AZUL BY MOUSSY”等品牌的服装企业，在全国运营约330家店铺及电商业务。 虽然都市型品牌保持良好势头，但销售规模最大的郊游购物中心向品牌AZUL BY MOUSSY持续低迷，预计本财年全年将出现最终亏损。 即便如此，全年38日元的股息预期维持不变，按11月27日431日元的收盘价计算，股息收益率达到8.6%，加上购物优惠券后的“实际收益率”达到17%后半。 另一方面，该公司的股价创下上市以来的新低，在考虑到手头现金及存款、借款、对合资公司的出资以及店铺运营所需的最低限度现金后，需要仔细计算能够继续维持股息的手头资金还能持续多少年。"
+    },
+    {
+      "date": "2026.11.30",
+      "published_at": "2026-11-30T04:01:09+09:00",
+      "headline": "Japan Business Week Ahead: Wage Trends, Rate Outlook and the Yen in Focus",
+      "source": "News On Japan",
+      "url": "https://newsonjapan.com/article/151578.php",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "日本の金融市場は、11月30日から12月4日の週を迎え、日銀の植田和男総裁による金融政策に関する発言や国内の経済指標、米国の雇用統計に注目が集まっている。 前週の日経平均株価は、AI関連の懸念による急落から回復し、11月27日には58,711.11円で取引を終えた。 週初には、11月30日の名古屋での植田総裁の講演や、10月の鉱工業生産・小売業統計、財務省による月次為替介入データの発表が予定されている。 12月1日には7～9月期の法人企業統計や11月の製造業PMIが発表されるほか、2日には日銀のマネタリーベースや消費動向調査、3日には10年国債の入札が控えている。 週後半には海外の製造業指標や12月4日の米11月雇用統計の発表があり、これらは連邦準備制度理事会（FRB）の政策決定会合に向けた期待に影響を与える。 半導体やAI関連株、金利上昇の恩恵を受ける金融株、および円相場や海外需要に敏感な自動車株などが引き続き取引の中心となるとみられている。",
+      "summary_zh": "日本金融市场迎来11月30日至12月4这一周，投资者正密切关注日本银行行长植田和男关于货币政策的讲话、一系列国内经济指标以及美国就业数据。 上周日经平均指数从人工智能担忧引发的暴跌中恢复，于11月27日以58,711.11日元收盘。 周初安排的重要国内事件包括11月30日上午植田在名古屋的演讲、10月初步工业生产与零售额数据，以及财务省发布的月度外汇干预数据。 12月1日将公布7月至9月季度的企业财务统计数据及11月制造业采购经理指数（PMI），2日将公布货币基础与消费信心调查，3日将进行10年期日本国债拍卖。 周后半段，海外制造业指标以及12月4日晚间发布的美国11月就业报告将对美联储政策会议预期产生影响。 半导体及人工智能相关企业、有望受益于国内利率上升的银行和保险股，以及对汇率和海外需求敏感的汽车出口商预计仍将是东京市场的交易中心。"
     },
     {
       "date": "2026.11.29",
-      "published_at": "2026-11-29T04:03:31+09:00",
-      "headline": "【ソフトバンク】「メキシコの超新星」15歳左腕パチェコ獲得 ６年契約で合意…米球界に衝撃",
-      "source": "Infoseek",
-      "url": "https://news.infoseek.co.jp/amp/article/tospo_1499486378118284219/",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "ソフトバンクがU15メキシコ代表のホセ・パチェコ投手（15）を育成契約で獲得することが28日、分かった。 支配下登録を見据えて6年契約を提示する見込みである。 パチェコは身長185センチの体格から最速145キロの直球を投げる大型左腕で、今秋のU15W杯で優勝した米国戦で4回1失点の好投を披露し、メジャー複数球団が水面下で獲得準備を進めていた。 ソフトバンクによる獲得は、昨冬のジョナサン・モレノ内野手に続く大金星となり、メジャー球団のオファーを断っての入団となった。 球団在籍のメキシコ出身選手としてはオスナ、アルメンタに続く3人目となる。",
-      "summary_zh": "软银于28日获悉，将以育成合同签下U15墨西哥代表队投手何塞·帕切科（15岁）。 预计将为以正式球员注册为目标提供6年合同。 帕切科身高185厘米，是一名能投出最快145公里直球的大型左投，在今秋的U15世界杯对阵夺冠的美国队时投出4局失1分的优秀表现，多支大联盟球队曾私下推进争夺。 软银此次签下他，继去年冬天的内野手乔纳森·莫雷诺之后又是一大捷报，其在拒绝大联盟球队报价后选择入队。 这是继奥苏纳、阿尔门塔之后，该球团拥有的第三位墨西哥籍球员。"
+      "published_at": "2026-11-29T22:19:15+09:00",
+      "headline": "United Kingdom Oil Reserve Price, UKOR Price, Live Charts, and Marketcap: ukor, ukor stock, ukor token",
+      "source": "Coinbase",
+      "url": "https://www.coinbase.com/price/united-kingdom-oil-reserve-solana-xvwtkbk5suxnj54uxt2xbrtcbbwog63kodpvw73pump-token",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "United Kingdom Oil Reserve ($UKOR) brings Britain's energy narrative on-chain via the North Sea. Market metrics include a market capitalization and fully diluted valuation of $1.29K, with a circulating, max, and total supply of 1B UKOR. Trading data shows a 24-hour volume of $3.89, an all-time high price of $0.0000003162, and price changes of 0% over 1 year, 50.47%, and 79.32% in additional details. Coinbase provides terms and disclaimers stating that information is strictly for informational purposes, does not constitute investment advice or recommendations to buy or sell digital assets, and that Coinbase bears no responsibility or liability for third-party content, pricing accuracy, or user actions.",
+      "summary_zh": "英国石油储备（$UKOR）通过北海将英国的能源故事带上区块链。 市场数据显示，其市值与完全稀释估值为$1.29K，流通供应量、最大供应量和总供应量均为1B UKOR。 交易数据表明，24小时交易量为$3.89，历史最高价为$0.0000003162，价格变动在附加细节中显示1年内为0%、50.47%和79.32%。 Coinbase提供了相关条款和免责声明，指出信息仅供参考，不构成投资建议或买卖数字资产的推荐，且Coinbase对第三方内容、价格准确性或用户行为不承担任何责任或义务。"
     },
     {
       "date": "2026.11.29",
-      "published_at": "2026-11-29T06:20:00+09:00",
-      "headline": "【元ゴールドマン・サックスのトレーダーが教える】日本株に「全力投資する人」が見落とすこと・ワースト1",
-      "source": "ダイヤモンド・オンライン",
-      "url": "https://diamond.jp/articles/-/402402",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "書籍『最後に勝つ投資術【実践バイブル】』の著者である元ゴールドマン・サックスのトレーダーが、日本株投資の落とし穴としてリスクについて警鐘を鳴らしている。 GPIFのデータに基づく日本株のリスクである標準偏差は「23％」であり、これは毎年23％損をするという意味ではなく、年間の収益率が大きく上下する可能性を表している。 標準偏差を使った一般的な計算では、約3年に1回は年間リターンが一定の範囲を外れる計算になり、日本株だけに集中投資すると大きな価格変動のリスクを抱えることになる。 例えば1000万円を日本株だけで運用する場合、株価が23％下落すれば230万円の損失になり、外国株や債券など異なる値動きをする資産への分散投資が選択肢となる。",
-      "summary_zh": "畅销书《最终获胜的投资术【实践圣经】》的作者、前高盛交易员针对日本投资的陷阱发出了关于风险的警示。 根据GPIF数据，日本股票的风险即标准偏差为“23％”，这并非意味着每年亏损23％，而是表示年度收益率上下波动的可能性。 根据使用标准偏差的一般计算，大约每3年就有一次年度回报超出特定范围，如果仅集中投资于日本股票，将承担巨大的价格波动风险。 例如，如果用1000万日元仅投资日本股票，股价下跌23％就会产生230万日元的亏损，分散投资于外国股票或债券等走势不同的资产则是一种选择。"
-    },
-    {
-      "date": "2026.11.29",
-      "published_at": "2026-11-29T06:00:00+09:00",
-      "headline": "日経平均株価が1日に4ケタ動く中､改めて考えてみる〈株式市場の真実〉…アルゴリズム取引とコバンザメ投資家の賭場で",
-      "source": "東洋経済オンライン",
-      "url": "https://toyokeizai.net/articles/-/966241?display=b",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "株価が動く理由は、売買が成立し価格が変わるためであり、その背景には価格を動かしたいという意図がある。 効率的市場仮説によれば株価は常にすべての情報を反映して正しく算定されているため、特別な情報に基づいて現在の価格を動かすほどの勢いで買い付ける行為には危険が伴うとされる。 自分だけの情報や世界最速の情報がどこから来たのかは誰も知ることができない。",
-      "summary_zh": "股票价格之所以会变动，是因为买卖达成后产生了价格，而其背后的原因在于希望变动价格。 根据有效市场假说，股票价格总是反映了所有可用信息并且是正确算定的，因此根据自己掌握的特殊信息、以能够撼动当前价格的力度去买进的行为伴随着危险。 没有人知道仅仅属于自己的信息或世界上最快的信息究竟从何而来。"
-    },
-    {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T23:02:16+09:00",
-      "headline": "Bitcoin futures trade $38 above spot before Monday’s funding test",
-      "source": "PrimeXBT",
-      "url": "https://primexbt.com/news/bitcoin-futures-trade-38-above-spot-before-mondays-funding-test/",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "December Bitcoin futures traded just $38 above Coinbase spot at Friday's early settlement before borrowing and trading costs, with CME's preliminary bulletin marking the contract at $59,885 and Coinbase closing at $59,847. The $37.90 gap equaled about 0.86% annualized over 27 calendar days prior to the Dec. 24 expiry, sitting below the latest SOFR of 3.95% for Wednesday. Meanwhile, the New York Fed lent $23 billion in overnight repo on Black Friday, accepting $22.75 billion against Treasury collateral and $400 million against agency mortgage-backed securities at a 4% offering rate. These loans come due Monday alongside Treasury settlements including 2-, 5-, and 7-year notes, a 20-year bond, and a reopened 10-year inflation-protected note.",
-      "summary_zh": "在借贷和交易成本产生之前，12月份比特币期货在周五早盘结算时仅比Coinbase现货价格高出$38，其中CME初步公告显示12月比特币期货为$59,885，而Coinbase在一点整截止的收盘价为$59,847。 在12月24日合约到期前的27个日历日里，$37.90的价差按年化计算约为0.86%，低于周三公布的最新担保隔夜融资利率(SOFR)3.95%。 与此同时，纽约联储在黑色星期五通过隔夜回购协议出借了$23 billion，在4%的报价利率下接受了$22.75 billion的国债抵押品和$400 million机构抵押贷款支持证券抵押品。 这些贷款将于周一到期，同时到期的还有国债结算，包括2年期、5年期和7年期纸币、20年期债券以及重新开标的10年期通胀保护国债。"
-    },
-    {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T22:49:00+09:00",
-      "headline": "Arthur Hayes Says ‘Back Up The Truck’ On Crypto: Bitcoin, Ethereum And This Altcoin Could Benefit",
-      "source": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-says-back-up-the-truck-and-buy-crypto-treasury-buybacks/cZYknRTRJ8p",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "BitMEX co-founder Arthur Hayes argued in a Substack essay that a fresh wave of U. S. Treasury liquidity from expanded bond buybacks by Treasury Secretary Scott Bessent could increase dollar liquidity and funnel money into risk assets like crypto, urging investors to buy crypto. Hayes noted that Treasury interventions function as money printing by increasing financial market liquidity and pointed out that U. S. Treasury debt carries operational risks due to debt ceiling standoffs. He stated that Bessent and Janet Yellen were both concerned about 10-year Treasury yields approaching 5%, and noted that Bessent's planned buybacks raised the long-end total by $20 billion against a $40 trillion debt stock. Bitcoin rose over 23% for the week, reaching $80,000 before retreating, while Ethena fell 5% over 24 hours.",
-      "summary_zh": "BitMEX联合创始人亚瑟·海耶斯在Substack文章中称，美国财政部长斯科特·贝森特扩大债券回购所带来的一波新的美国国债流动性，可能会增加美元流动性并向加密货币等风险资产注入资金，他敦促投资者大量买入加密货币。 海耶斯指出，财政部的干预通过增加金融市场流动性发挥了印钞的作用，并指出由于债务上限僵局，美债带有运营风险。 他表示，贝森特和珍妮特·耶伦都曾担心10年期美债收益率接近5%，并指出面对$40 trillion的债务总额，贝森特计划的回购将长期国债总额仅提高了$20 billion。 比特币本周涨幅超过23%，在回落前曾触及$80,000，而埃特纳代币在24小时内下跌了5%。"
-    },
-    {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T22:45:31+09:00",
-      "headline": "MUFG FX Weekly: FX Performance Tightly Linked to Risk Sentiment — The Dollar's Grip May Be Starting to Loosen",
-      "source": "The Dark Side Of The Boom",
-      "url": "https://thedarksideoftheboom.substack.com/p/mufg-fx-weekly-fx-performance-tightly",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "The dollar has surrendered some recent gains while maintaining an unusual sensitivity to investor confidence, equity markets, and US interest rates amid competing forces of hawkish Federal Reserve expectations and an AI-related equity correction. MUFG researchers Derek Halpenny, Lee Hardman, and Abdul-Ahad Lockhart noted in their November 27 FX Weekly that the dollar corrected modestly lower after reaching its highest level since President Trump’s April 2025 Liberation Day tariff announcement. Weekly recovery was led by the Canadian and Australian dollars gaining about 0.71% each, followed by the Norwegian krone at 0.55% and Swiss franc at 0.44%, while the euro managed a 0.06% gain and the yen dropped 0.57%. The euro fell to 1.0881 on November 23, marking its first move below 1.1000 since the April 2025 tariff shock, bringing its 2026 decline to 6.6% amid energy price pressures similar to 2022.",
-      "summary_zh": "在美联储鹰派预期与人工智能相关股票修正相互交织的背景下，美元回吐了近期部分涨幅，同时对投资者信心、股市和美国利率保持着异常的敏感性。 MUFG研究员德里克·哈尔彭尼、李·哈德曼和阿卜杜勒-阿哈德·洛克哈特在11月27日的《外汇周报》中指出，美元在创下自特朗普总统2025年4月解放日关税公告以来的最高水平后，出现了温和的小幅回调。 周度反弹由加元和澳元领涨，两者均上涨约0.71%，随后是挪威克朗上涨0.55%和瑞郎上涨0.44%，而欧元仅微升0.06%，日元则下跌0.57%。 欧元在11月23日跌至1.0881，为2025年4月关税冲击以来首次跌破1.1000，在类似于2022年的能源价格压力下，其2026年的跌幅已达到6.6%。"
-    },
-    {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T21:06:33+09:00",
+      "published_at": "2026-11-29T18:27:19+09:00",
       "headline": "The Weekly Spread: What Shaped US Treasury Yields And The Dollar This Week",
       "source": "Stocktwits",
       "url": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week-2/cNb6BZLR9VS",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "U. S. Treasury prices slipped in the week ending November 27, 2026, as an equity recovery reduced safe-haven demand, pushing benchmark 10-year yields up by six to eight basis points in an abbreviated Friday session to 4.93%. The spread between the 10-year and 2-year yield fell seven points to 0.22%, reaching its lowest since February due to a faster spike in the 2-year yield driven by hawkish Federal Reserve expectations, with traders pricing in two rate hikes by March and nearly 90% odds of a third by mid-2027. The iShares 20+ Year Treasury ETF rose 0.2% for the week while the 1-3 year ETF was flat. Meanwhile, the U. S. dollar gained 0.2% for the week and rose 1.9% in November, marking its third consecutive monthly gain and longest winning streak since January 2025.",
-      "summary_zh": "截至2026年11月27日的一周内，美国国债价格下跌，因为股市的回升降低了避险需求，在周五缩短的交易日中，基准10年期美债收益率上涨了六到八个基点至4.93%。 受美联储鹰派预期推动，2年期收益率飙升较快，导致10年期与2年期美债收益率利差下降七个基点至0.22%，创下2月份以来的最低水平，交易员预计美联储将在3月前加息两次，并在2027年中期前第三次加息的几率接近90%。 iShares 20年以上国债ETF本周上涨0.2%，而1至3年期ETF持平。 与此同时，美元本周上涨0.2%，11月份上涨1.9%，创下自2025年1月以来最长的连涨纪录并实现连续第三个月上涨。"
+      "summary": "In the week ending November 27, 2026, U. S. Treasury prices declined following the Thanksgiving holiday as equity market recovery diminished safe-haven demand. Yields across maturities increased by six to eight basis points during an abbreviated Friday session, placing the benchmark 10-year Treasury yield at 4.93%. Weekly increases concentrated in shorter-duration yields, while 10-year and 30-year bonds remained nearly flat. The 10-year to 2-year yield spread decreased by seven points to 0.22%, reaching its lowest level since February amid expectations of a hawkish Federal Reserve. The iShares 20+ Year Treasury ETF (TLT) rose 0.2% for the week with bullish retail sentiment and high message volumes, whereas the shorter-duration iShares 1-3 year ETF (SHY) remained flat. CME FedWatch data indicated traders fully pricing in two Fed rate hikes by March and nearly a 90% chance of a third by mid-2027. Meanwhile, the U. S. dollar gained 0.2% for the week, extending its longest weekly winning streak since January 2025 and rising 1.9% in November.",
+      "summary_zh": "在截至2026年11月27日的一周内，美国国债价格在感恩节假期后下跌，原因是股市复苏削弱了对避险固定收益资产的需求。 在周五缩短的交易时段中，各期限收益率上升了六至八个基点，使基准的10年期美国国债收益率达到4.93%。 周度涨幅集中在较短期限收益率上，而10年期和30年期债券几乎持平。 由于市场对美联储采取鹰派立场的预期增强，10年期与2年期美债收益率利差收窄了七个基点至0.22%，创下自2月以来的最低水平。 iShares 20年以上期国债ETF（TLT）全周小幅上涨0.2%，散户情绪看涨且消息量大，而较短期的iShares 1-3年期ETF（SHY）则持平。 CME FedWatch工具显示，交易员完全定价了美联储在3月前加息两次，且到2027年中期第三次加息的概率接近90%。 同时，美元兑多数发达市场货币走强，全周上涨0.2%，延续了自2025年1月以来最长的周连涨纪录，11月累计上涨1.9%。"
     },
     {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T19:33:06+09:00",
-      "headline": "Tokyo CPI accelerates as markets price December BoJ rise; yen dips on risk-on and oil strength",
-      "source": "VT Markets",
-      "url": "https://www.vtmarkets.com/en-eu/live-updates/tokyo-cpi-accelerates-as-markets-price-december-boj-rise-yen-dips-on-risk-on-and-oil-strength/",
+      "date": "2026.11.29",
+      "published_at": "2026-11-29T13:10:00+09:00",
+      "headline": "3 Japanese Financial Stocks Tied To Stablecoin Rails Investors Should Watch",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-japanese-financial-stocks-tied-041020502.html",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Tokyo core CPI accelerated from 2.6% to 2.9%, supporting expectations for a Bank of Japan rate increase at the 18 December meeting, while core-core inflation eased to 2.5%. Markets priced in a 19bps move. The Japanese yen weakened due to improved risk sentiment, higher US Treasury yields near 4.4%, and rising global crude oil prices. Projections envisage two further hikes to reach a 2.0% policy rate, though potential AI-related volatility in 2027 could restrain subsequent tightening.",
-      "summary_zh": "东京核心CPI从2.6%加速至2.9%，支持了日本央行在12月18日会议上加息的预期，而剔除能源的核心核心CPI则从2.6%放缓至2.5%。 市场对12月的加息定价为19个基点。 受风险情绪改善、美国国债收益率走高以及全球原油价格上涨的影响，日元走软。 预测认为未来还将有两次加息，使政策利率达到2.0%，不过2027年潜在的人工智能相关波动可能会限制随后的紧缩步伐。"
+      "summary": "Japan's transition toward stablecoins and tokenized assets has advanced to live testing, incorporating traditional financial institutions into blockchain infrastructure settlement rails. Mitsubishi UFJ Financial Group, a mega-bank valued at ¥35,937.3b, engages in retail, corporate, investment, trust banking, asset management, cards, and technology services globally. Its participation in yen-backed stablecoin projects using the Pragmat blockchain, involvement in Swift's shared ledger for tokenised payments, and roles in financing liquefied natural gas and large solar projects establish new revenue streams across transactions, financing, and advisory services. Nomura Research Institute also assists large banks, insurers, and corporates in upgrading digital finance infrastructure, positioning itself near shifts toward blockchain-based settlement rails alongside broader market screenings.",
+      "summary_zh": "日本向稳定币和代币化资产的过渡已进入实盘测试阶段，将传统金融机构纳入区块链基础设施结算通道。 三菱UFJ金融集团是一家估值达¥35,937.3b的大型银行，在全球范围内提供零售、企业、投资、信托银行、资产管理、银行卡和技术服务。 其参与使用Pragmat区块链的日元稳定币项目、参与Swift用于代币化支付的共享分类账，以及在液化天然气和大型太阳能项目融资中的不断增加的角色，为交易、融资和咨询业务建立了新的收入来源。 野村综合研究所也协助大型银行、保险公司和企业升级数字金融基础设施，使其在更广泛的市场筛选中贴近向基于区块链的结算通道转变的趋势。"
     },
     {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T15:01:00+09:00",
-      "headline": "Gold (XAU/USD) Price Forecast: Bullish Reversal Targets $3,900 Resistance",
-      "source": "FXEmpire",
-      "url": "https://www.fxempire.com/forecasts/article/gold-xau-usd-price-forecast-bullish-reversal-targets-3900-resistance-2-1647958",
+      "date": "2026.11.29",
+      "published_at": "2026-11-29T19:36:21+09:00",
+      "headline": "Why gold prices are plunging amid the Iran war, despite being a supposedly safe asset - ABC News",
+      "source": "Breaking News, Latest News and Videos",
+      "url": "https://abcnews.com/Business/gold-prices-plunging-amid-iran-war-despite-supposedly/story?id=131465828",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Gold continued to strengthen during Friday's shortened session, reaching a four-day high of $3,685 before pulling back and ending at $3,653. A bullish reversal signal was triggered above Wednesday's high of $3,590 and a breakout occurred above Tuesday's inside-day high of $3,679, establishing a higher daily low of $3,558 as short-term support. The next bullish signal will occur on a rally above Monday's swing high of $3,690. Initial upside targets include the 38.2% Fibonacci retracement at $3,749 and last Thursday's high of $3,758, followed by the 20-day moving average near $3,829 and a broader resistance zone ranging from $3,870 to the 61.8% Fibonacci retracement at $3,901.",
-      "summary_zh": "黄金在周五缩短的交易日中继续走强，触及四日高点$3,685后回落，收于$3,653。 在突破周三$3,590的高点及周二内部日高点$3,679上方后，触发了看涨反转信号，并确立了$3,558的更高日内低点作为短期支撑。 下一个看涨信号将在突破周一$3,690的波动高点时出现。 最初的上行目标包括$3,749处的38.2%斐波那契回撤位和上周四$3,758的高点，随后是接近$3,829的20日移动平均线以及从$3,870延伸至61.8%斐波那契回撤位$3,901的更广泛阻力区。"
+      "summary": "Gold prices have dropped between 10% and 13% since the onset of the war with Iran, contradicting its traditional safe-haven status while other assets like the S&P 500, Nasdaq, and Bitcoin experienced lesser declines or weathered the conflict better. Deutsche Bank Research noted the weakness of gold as an unusual market move during the conflict. The selloff is attributed to prior high prices, competition from low-risk assets like Treasury bonds, and inconsistent safe-haven performance. Adam Turnquist of LPL Financial stated that gold can trade independently, noting it does not pay interest. Despite hitting an all-time high of nearly $5,600 per ounce in January, gold fell to about $4,490 per ounce, remaining nearly 50% higher than a year prior. Duke University professor Campbell Harvey explained that commodities often generate modest or negative returns following record peaks. Concurrently, 10-year Treasury yields rose to about 4.45% amid expectations of sustained higher interest rates from the Federal Reserve to combat war-driven inflation, reducing gold's appeal.",
+      "summary_zh": "自与伊朗的战争爆发以来，黄金价格已下跌10%至13%，这与其传统的避险资产地位相矛盾，而标准普尔500指数、纳斯达克指数和比特币等其他资产跌幅较小或在冲突中表现更好。 德意志银行研究部指出，黄金的疲软是冲突期间罕见的市场走势。 抛售归因于此前的高价、来自国债等低风险资产的竞争以及避险表现的不稳定性。 LPL Financial的首席技术策略师亚当·特恩奎斯特表示，黄金可以独立交易，并指出黄金不支付利息。 尽管在1月创下了每盎司近$5,600的历史新高，但黄金价格已跌至每盎司约$4,490，仍比一年前高出近50%。 杜克大学教授坎贝尔·哈维解释说，大宗商品在创下历史峰值后通常会产生温和或负面的回报。 与此同时，在美联储为应对战争引发的通胀而维持高利率的预期下，10年期国债收益率升至约4.45%，这降低了黄金的吸引力。"
     },
     {
-      "date": "2026.11.28",
-      "published_at": "2026-11-28T20:15:50+09:00",
-      "headline": "U.S. dollar weakens sharply against the Japanese yen after market interventions",
-      "source": "朝日新聞",
-      "url": "https://www.asahi.com/ajw/articles/photo/83603528",
+      "date": "2026.11.29",
+      "published_at": "2026-11-29T18:02:04+09:00",
+      "headline": "Gold Hits Most Oversold Level Since 2013 as Cowen Links Bitcoin to Metals",
+      "source": "PrimeXBT",
+      "url": "https://primexbt.com/news/gold-hits-most-oversold-level-since-2013-as-cowen-links-bitcoin-to-metals/",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "The U. S. dollar weakened sharply against the Japanese yen after U. S. President Donald Trump and Japan's finance minister confirmed that both sides had intervened in markets.",
-      "summary_zh": "在美国总统唐纳德·特朗普和日本财务大臣确认双方均已干预市场后，美元兑日元急剧走弱。"
+      "summary": "Gold is trading 20% below its 200-day moving average, marking the widest negative gap since June 2013, according to the Kobeissi Letter. In January, gold stood at a record 45% above the same average. By November 25, prices declined 37% from the January peak, representing the largest drawdown within a 12-month period since the early 1980s. Gold previously dropped below $3,500 before stabilizing above $3,600 by Friday's close, despite ongoing accumulation by central banks. Crypto analyst Benjamin Cowen suggests that bitcoin's next significant price movement could depend on gold's trajectory. Noting that bitcoin typically bottoms after precious metals like gold and silver, Cowen's base case is that bitcoin should continue to drop as long as metals fall, anticipating that BTC will follow only after metals demonstrate strength.",
+      "summary_zh": "根据科贝西信件（The Kobeissi Letter）的数据，黄金目前的交易价格比其200日移动平均线低20%，创下自2013年6月以来的最大负向差距。 今年1月，黄金曾比同一平均线高出创纪录的45%。 截至11月25日，价格从1月峰值下跌了37%，这是自20世纪80年代初以来12个月内最大的一次回撤。 尽管央行仍在持续增持，黄金此前曾跌破$3,500，随后在周五收盘时稳定在$3,600以上。 加密货币分析师本杰明·考恩认为，比特币的下一个重要价格走势可能取决于黄金的轨迹。 考恩指出，比特币通常在黄金和白银等贵金属触底后才触底，他的基本预测是，只要贵金属继续下跌，比特币也应随之下跌，并预计只有在贵金属表现出走强迹象后，BTC才会跟随。"
+    },
+    {
+      "date": "2026.11.29",
+      "published_at": "2026-11-29T16:45:21+09:00",
+      "headline": "“Neither Rate Hikes nor Currency Intervention Is Enough”: Prolonged Yen Weakness Pressures Japan’s Finances and Real Economy, Shaking Investor Confidence",
+      "source": "https://economy.ac/",
+      "url": "https://economy.ac/news/2026/11/202611300590",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "Japan continues to experience persistent yen weakness despite large-scale currency interventions totaling JPY 51.6 trillion since autumn 2022 and policy rate hikes by the Bank of Japan, which brought the policy rate to 1.25% in September. Structural challenges including massive government debt, population decline, and aging are dampening investor appetite for yen-denominated assets and straining public finances. According to the International Monetary Fund, Japan’s general government gross debt reached approximately 207% of GDP last year, leading to rising interest expenses that pushed the government budget for bond interest payments from JPY 10.5 trillion in fiscal 2025 to JPY 13 trillion in fiscal 2026. Additionally, Japan's Ministry of Internal Affairs and Communications reported that the country’s total population stood at approximately 122.9 million as of last October, a decrease of about 3.17 million or 2.5% from 2020, while the population aged 65 and older increased from 28.5% to 29.4%. Similar fiscal health concerns are also emerging in other major Western economies such as the United States and France.",
+      "summary_zh": "尽管日本政府自2022年秋季以来在汇市进行了总计 JPY 51.6万亿 的大规模干预，且日本银行逐步将政策利率提升至9月的 1.25%，日元疲软态势依然持续。 巨额政府债务、人口减少和老龄化等结构性挑战削弱了投资者对日元资产的兴趣，并给公共财政带来压力。 根据国际货币基金组织的数据，日本去年的一般政府总债务约占 GDP 的 207%，推高了利息支出，导致日本政府的国债利息支付预算从2025财年的 JPY 10.5万亿 升至2026财年的 JPY 13万亿。 此外，日本总务省报告称，截至去年10月，日本总人口约为 1.229亿人，较2020年减少约 317万人（2.5%），65岁及以上人口占比则从 28.5% 上升至 29.4%。 美国和法国等其他主要西方经济体也出现了类似的财政健康担忧。"
     }
   ]
 }
