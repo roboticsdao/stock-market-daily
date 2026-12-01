@@ -1,11 +1,11 @@
 {
   "state": "ok",
-  "checked_at": "2026-12-01T13:30:18.779249+09:00",
-  "latest_article_at": "2026-12-01T12:37:00+09:00",
-  "articles": 23,
+  "checked_at": "2026-12-01T20:33:38.049787+09:00",
+  "latest_article_at": "2026-12-01T19:15:02+09:00",
+  "articles": 24,
   "sections": {
     "美国股市 / US Market": 8,
-    "日本株式市場 / Japan Market": 7,
+    "日本株式市場 / Japan Market": 8,
     "宏观经济与投资 / Macro & Investment": 8
   },
   "shortfalls": {},
