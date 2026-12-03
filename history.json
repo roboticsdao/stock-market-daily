@@ -1,5 +1,13 @@
 [
   {
+    "id": "20261204_0052",
+    "date": "2026.12.04",
+    "time": "00:52 JST",
+    "weekday": "金曜日 / Friday",
+    "file": "Stock_Market_Daily_20261204.html",
+    "count": 27
+  },
+  {
     "id": "20261203_2302",
     "date": "2026.12.03",
     "time": "23:02 JST",
@@ -710,13 +718,5 @@
     "weekday": "日曜日 / Sunday",
     "file": "Stock_Market_Daily_20260906.html",
     "count": 23
-  },
-  {
-    "id": "20260905_2308",
-    "date": "2026.09.05",
-    "time": "23:08 JST",
-    "weekday": "土曜日 / Saturday",
-    "file": "Stock_Market_Daily_20260905.html",
-    "count": 24
   }
 ]
