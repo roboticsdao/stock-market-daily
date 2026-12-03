@@ -1,20 +1,75 @@
 {
   "kind": "market",
-  "updated_at": "2026-12-04T01:20:42.487736+09:00",
+  "updated_at": "2026-12-04T07:00:08.146768+09:00",
   "status": {
     "state": "partial",
-    "checked_at": "2026-12-04T01:20:42.487736+09:00",
-    "latest_article_at": "2026-12-04T00:53:54+09:00",
-    "articles": 24,
+    "checked_at": "2026-12-04T07:00:08.146768+09:00",
+    "latest_article_at": "2026-12-04T06:50:00+09:00",
+    "articles": 22,
     "sections": {
       "美国股市 / US Market": 8,
       "日本株式市場 / Japan Market": 8,
-      "宏观经济与投资 / Macro & Investment": 8
+      "宏观经济与投资 / Macro & Investment": 6
     },
     "shortfalls": {},
-    "translations_missing": 9
+    "translations_missing": 4
   },
   "articles": [
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T06:42:01+09:00",
+      "headline": "Nasdaq ends higher as Dow snaps 7 day winning streak",
+      "source": "Invezz",
+      "url": "https://invezz.com/ca/news/2026/12/03/nasdaq-ends-higher-as-dow-snaps-7-day-winning-streak/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "US stocks ended mixed on Thursday as investors weighed artificial intelligence cybersecurity risks against semiconductor gains. The Dow fell 0.20% or 100.45 points to 51,156.87, snapping a seven-session winning streak. The S&P 500 rose 0.06% to 7,405.98, and the Nasdaq gained 0.34% to 24,773.02. Nvidia shares declined 0.8% after CEO Jensen Huang testified before the Senate Banking Committee regarding China relationships and export controls. Meanwhile, cybersecurity stocks surged following tech industry calls to adopt post-quantum cryptography: Palo Alto Networks rose 14%, CrowdStrike and Cloudflare gained 13%, and Zscaler advanced over 13%. Conversely, encryption fears triggered a 13% drop in Bitcoin and a nearly 10% decline in Coinbase.",
+      "summary_zh": "周四美国股市收盘涨跌互现，投资者在人工智能网络安全风险与半导体板块涨幅之间进行权衡。 道琼斯工业平均指数下跌0.20%或100.45点，收于51,156.87点，结束了七连涨。 标普500指数微涨0.06%至7,405.98点，纳斯达克综合指数上涨0.34%至24,773.02点。 英伟达股价下跌0.8%，此前首席执行官黄仁勋在参议院银行委员会就对华关系和出口管制问题作证。 与此同时，在科技行业呼吁加速采用后量子密码学的推动下，网络安全股大涨：Palo Alto Networks上涨约14%，CrowdStrike和Cloudflare均上涨约13%，Zscaler涨幅超过13%。 相反，加密担忧引发比特币下跌约13%，Coinbase下跌近10%。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T06:27:54+09:00",
+      "headline": "Bitcoin tumbles to a 2-year low as Wall Street zigzags with Nvidia’s stock",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/03/world-stocks-are-mostly-higher-as-the-nvidia-inquiry-widens-in-the-us/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "US stocks swung on Thursday as Nvidia CEO Jensen Huang testified before a Senate committee regarding national security and export controls, with Nvidia shares finishing down 0.8%. The S&P 500 rose 0.1 per cent to 7,405.98, the Dow fell 0.2 per cent or 100.45 points to 51,156.87, and the Nasdaq added 0.3 per cent to 24,773.02. Bitcoin tumbled below US$52,000 from over US$59,000 on Wednesday following an NSA warning that AI discoveries combined with quantum computing pose significant cryptographic threats. Crypto-linked stocks dropped, with Coinbase falling 9.9 per cent and Strategy tumbling 15.5 per cent. Conversely, cybersecurity and quantum-related companies gained, with Cloudflare jumping 13.2 per cent, IBM rising 8.7 per cent, and Palo Alto Networks leaping 14.2 per cent.",
+      "summary_zh": "周四美国股市随英伟达震荡，此前其首席执行官黄仁勋在参议院委员会就国家安全和出口管制问题接受质询，英伟达股价最终下跌0.8%。 标普500指数上涨0.1%至7,405.98点，道指下跌0.2%或100.45点至51,156.87点，纳斯达克综合指数上涨0.3%至24,773.02点。 比特币从周三的超过US$59,000一度跌至US$52,000以下，此前美国国家安全局发出警告称，人工智能的发现若结合量子计算可能会对密码系统构成重大威胁。 加密货币相关股票下滑，Coinbase下跌9.9%，Strategy暴跌15.5%。 相反，网络安全和量子相关公司上涨，Cloudflare跃升13.2%，IBM上涨8.7%，Palo Alto Networks大涨14.2%."
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T04:12:03+09:00",
+      "headline": "Tesla Stock Angle in AI Mobility and Space Starts With These 3 Names",
+      "source": "Simply Wall St",
+      "url": "https://simplywall.st/stocks/us/capital-goods/nasdaq-fly/firefly-aerospace/news/tesla-stock-angle-in-ai-mobility-and-space-starts-with-these/amp",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "A potential megamerger between Tesla and SpaceX highlights AI-powered mobility, space infrastructure, and automation stocks. Firefly Aerospace generates all of its US$366.9 million revenue from US Aerospace & Defense activities and has a market cap of US$3.8 billion, focusing on launch vehicles, lunar landers, and defense software, though execution and cash timing risks remain. Rocket Lab generates about US$644.7 million from Space Systems and US$237.2 million from Launch Services with a US$36.8 billion market cap, aiming to combine rockets and orbital hardware. Agility Robotics builds humanoid warehouse robots and cloud software, generating about US$0.4 million in Industrial Automation & Controls revenue with a US$2.1 billion market cap and over US$300 million in multi-year orders.",
+      "summary_zh": "特斯拉与SpaceX之间潜在的超级合并突显了人工智能驱动的出行、空间基础设施和自动化股票。 Firefly Aerospace的全额US$366.9 million收入均来自美国航空航天与国防业务，市值达US$3.8 billion，专注于运载火箭、登月舱和国防软件，不过仍存在执行和现金回笼时间风险。 Rocket Lab从空间系统业务产生约US$644.7 million收入，从发射服务产生US$237.2 million收入，市值为US$36.8 billion，旨在将火箭与轨道硬件结合。 Agility Robotics制造人形仓库机器人和云软件，产生约US$0.4 million的工业自动化与控制收入，市值达US$2.1 billion，拥有超过US$300 million的多年度订单。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T04:12:00+09:00",
+      "headline": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 Target by 2028?",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/03/taiwan-semiconductor-is-up-24-this-year-can-tsm-stock-hit-wall-streets-590-target-by-2028/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Taiwan Semiconductor Manufacturing Co. (TSMC) shares are up 24% year to date to $375.42, sitting 23% below their 52-week high of $487.47, with Wall Street analysts setting a consensus price target of $590.09. TSMC reported Q3 2026 EPS of $4.60 per ADR on revenue of $46.72 billion, with high-performance computing chips comprising 68% of revenue. October revenue rose 59.7% year over year to 586.89 billion New Taiwan dollars, and January through October revenue grew 43.3%. TSMC manufactures chips under contract for designers like NVIDIA and Broadcom. Management set Q4 2026 revenue guidance between $52.3 billion and $54.3 billion and expects full-year revenue growth of about 44% in U. S. dollars, while volume production at its second Arizona fab is scheduled for Q3 2027.",
+      "summary_zh": "台湾积体电路制造股份有限公司（TSMC）今年迄今股价上涨24%至$375.42，较52周高点$487.47低23%，华尔街分析师给出的一致目标价为$590.09。 台积电公布的2026年第三季度每美国存托凭证（ADR）收益为$4.60，营收为$46.72 billion，其中高性能计算芯片占第三季度营收的68%。 10月营收同比增长59.7%至586.89 billion新台币，1月至10月营收增长43.3%。 台积电为英伟达和博通等设计商代工制造芯片。 管理层将2026年第四季度营收指引设定在$52.3 billion至$54.3 billion之间，预计全年美元计价营收增长约44%，其亚利桑那州第二座晶圆厂预计于2027年第三季度投入量产。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T03:50:00+09:00",
+      "headline": "Here’s How Investors Can Respond to the Nvidia Sideshow in Washington",
+      "source": "RealMoney Pro",
+      "url": "https://pro.thestreet.com/market-commentary/heres-how-investors-can-respond-to-the-nvidia-sideshow-in-washington",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Asian markets rose on Thursday, supported by tech-sector buildouts and artificial intelligence, contrasting with US markets distracted by Washington hearings involving Nvidia CEO Jensen Huang. Japan's Nikkei 225 gained 1.6% and the Topix rose 1.7%, driven by companies like SoftBank Group, up 8.7% on Thursday and 26.4% since Thanksgiving. NAND flash maker Kioxia Holdings added 7.5% on Thursday and is up 50.4% since Thanksgiving. Meanwhile, Toyota Motor reported a 34% increase in quarterly operating profit on November 5 and raised its annual profit forecast. Japanese equipment makers also advanced, with Tokyo Electron up 4.5% on Thursday and Advantest up 6.5%, benefiting from semiconductor manufacturing demand.",
+      "summary_zh": "周四亚洲股市上涨，受到科技板块建设和人工智能的支撑，这与受到英伟达首席执行官黄仁勋华盛顿听证会分散注意力的美国市场形成鲜明对比。 日本日经225指数上涨1.6%，东证指数上涨1.7%，主要受软银集团等公司推动，软银周四上涨8.7%，自感恩节以来上涨26.4%。 NAND闪存制造商铠侠控股周四上涨7.5%，自感恩节以来上涨50.4%。 同时，丰田汽车于11月5日报告季度营业利润增长34%并上调了年度利润预测。 日本设备制造商也走高，东京电子周四上涨4.5%，爱德万测试上涨6.5%，受益于半导体制造需求。"
+    },
     {
       "date": "2026.12.04",
       "published_at": "2026-12-04T00:49:00+09:00",
@@ -23,8 +78,8 @@
       "url": "https://247wallst.com/investing/2026/12/03/stock-market-today-dow-sp-500-and-nasdaq-in-focus-in-morning-trading/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Shares of NVIDIA fell nearly 3% to about $148 as CEO Jensen Huang prepared to testify before the Senate Banking Committee regarding ties to an accused Chinese spy and AI chip exports. Meanwhile, major U. S. tech firms issued a joint call for stronger encryption, driving crypto-linked stocks down and pulling the Dow and S&P 500 lower at the open. NVIDIA's third-quarter revenue reached $115.84 billion, up 103% from a year earlier, though the stock remained down 27% over the past month. In other corporate news, Dollar General slid after sales missed expectations, Kroger updated its third-quarter results and 2026 guidance, and the 10-year Treasury yield hovered at 5.1%.",
-      "summary_zh": "NVIDIA股价下跌近3%至约148美元，此前CEO黄仁勋准备在参议院银行委员会就其与一名被指控为中国间谍的女性的关系以及AI芯片对华出口问题作证。 与此同时，美国各大科技公司联合呼吁加强加密技术，导致加密货币相关股票大幅下跌，并拖累道琼斯指数和标普500指数在开盘时走低。 NVIDIA第三季度营收达到$115.84 billion，较去年同期增长103%，尽管该股过去一个月仍下跌了27%。 在其他企业动态方面，Dollar General因销售额未达预期而下滑，Kroger公布了第三季度业绩并更新了2026年业绩指引，10年期美国国债收益率停留在5.1%。"
+      "summary": "Nvidia shares fell nearly 3% to about $148 early Thursday as CEO Jensen Huang prepared to testify before the Senate Banking Committee regarding his ties to an alleged Chinese spy and AI chip exports. Major U. S. tech firms also issued a joint call for stronger encryption, driving crypto-linked stocks sharply lower and weighing on the Dow and S&P 500 at the open. Nvidia reported third-quarter revenue of $115.84 billion, up 103% from a year earlier, while its top lawyer told lawmakers that the alleged spy had sought a job at the chipmaker. Interactive investor's Richard Hunter noted that pressure on Nvidia will intensify. Meanwhile, Dollar General slid after missing sales expectations, and the 10-year Treasury yield stood at 5.1%. Samsara is scheduled to report earnings after the close.",
+      "summary_zh": "周四早盘，英伟达股价下跌近3%至约$148美元，此前首席执行官黄仁勋准备在参议院银行委员会就其与一名被指控为中国间谍的女性的关系以及AI芯片对华出口问题作证。 美国主要科技公司还联合呼吁加强加密技术，导致加密货币相关股票大跌，并在开盘时拖累道琼斯指数和标普500指数下跌。 英伟达公布的第三季度营收达到$115.84 billion美元，较去年同期增长103%，其首席律师告诉议员，这名被指控的间谍曾向这家芯片制造商求职。 interactive investor的理查德·亨特指出，英伟达受到的压力将进一步加剧。 与此同时，达元百货因销售额逊于预期而下滑，10年期美国国债收益率为5.1%。 Samsara计划在收盘后发布财报。"
     },
     {
       "date": "2026.12.04",
@@ -34,8 +89,8 @@
       "url": "https://www.tradingview.com/news/stocktwits:76eb3f557094b:0-mrna-stock-in-spotlight-deutsche-bank-downgrades-moderna-to-sell-sees-limited-upside-at-current-valuation/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Deutsche Bank downgraded Moderna to Sell from Hold with a $175 price target, citing limited potential for intismeran to extend beyond select immunogenic adjuvant settings. Moderna's shares traded 4% lower following the downgrade. In mid-November, Morgan Stanley raised its price target to $200 while maintaining an Equal Weight rating, and JPMorgan raised its price target to $102 with an Underweight rating. According to Koyfin, 16 out of 25 analysts rate the stock Hold, four rate it Buy or Strong Buy, and three rate it Sell or Strong Sell. Moderna's Marlborough facility is expected to become intismeran's global supply site in 2027 to support a potential commercial launch, and Moderna plans to co-promote the therapy in the U. S. with Merck.",
-      "summary_zh": "德意志银行将Moderna的评级从“持有”下调至“卖出”，目标价设为175美元，理由是intismeran的潜力将局限于少数免疫佐剂适应症。 受此降级影响，Moderna股价下跌了4%。 11月中旬，摩根士丹利将目标价从95美元上调至200美元，并维持“与大盘持平”评级；摩根大通也将目标价从77美元上调至102美元，维持“减持”评级。 根据Koyfin的数据，在覆盖该股票的25位分析师中，16位评级为“持有”，4位评级为“买入”或“强烈买入”，3位评级为“卖出”或“强烈卖出”。 Moderna位于马尔borough的工厂预计将在2027年成为intismeran的全球供应基地，以支持潜在的商业化发布，且Moderna计划在美国与默克公司共同推广该疗法。"
+      "summary": "Deutsche Bank downgraded Moderna to 'Sell' from 'Hold' and set a $175 price target, citing limited potential for intismeran to succeed beyond select immunogenic adjuvant settings and limited fundamentals to drive further upside. MRNA shares traded 4% lower on Thursday. In contrast, Morgan Stanley and JPMorgan recently raised their price targets to $200 and $102 respectively, following Phase 3 adjuvant melanoma data and updated 2026 guidance. According to Koyfin, 16 out of 25 analysts rate the stock 'Hold', 4 rate it 'Buy' or 'Strong Buy', and 3 rate it 'Sell' or 'Strong Sell'. Moderna stated in November that its Marlborough facility is expected to become intismeran's global supply site in 2027 to support a potential commercial launch subject to regulatory approval, with Merck co-promoting in the U. S. and leading commercialization outside the U. S.",
+      "summary_zh": "德意志银行将Moderna的评级从“持有”下调至“卖出”，并将目标价设定为$175美元，理由是intismeran在特定免疫佐剂设置之外取得成功的潜力有限，且基本面推动进一步上涨的空间有限。 MRNA股价在周四交易中下跌4%。 相比之下，摩根士丹利和摩根大通在公布3期辅助黑色素瘤数据和更新的2026年指引后，最近分别将目标价上调至$200美元和$102美元。 根据Koyfin的数据，在覆盖该股票的25位分析师中，16位评级为“持有”，4位评级为“买入”或“强烈买入”，3位评级为“卖出”或“强烈卖出”。 Moderna在11月表示，其马尔伯勒工厂预计将在2027年成为intismeran的全球供应基地，以支持在获得监管批准的情况下的潜在商业化发布，默克公司将在美国共同推广并在美国境外主导商业化。"
     },
     {
       "date": "2026.12.03",
@@ -45,85 +100,52 @@
       "url": "https://cryptobriefing.com/ray-dalio-bridgewater-ai-chip-stocks-q3/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Bridgewater Associates disclosed its third-quarter 2026 13F filing on November 16, 2026, showing a US equity portfolio valued at approximately $23 billion across 974 positions, down from around $24.3 billion previously. The hedge fund significantly expanded its positions in semiconductor and AI-linked stocks, raising its Applied Materials stake by 93% and more than doubling Micron Technology shares. Qualcomm grew by 440% and AppLovin rose 366%. Conversely, Bridgewater reduced its Nvidia shares by roughly 30%, though Nvidia remains its largest single-stock position at approximately 2.7% of the portfolio. The largest overall holdings are the SPY and IVV exchange-traded funds.",
-      "summary_zh": "桥水基金于2026年11月16日披露了2026年第三季度13F持仓报告，显示其美国股票投资组合价值约为230亿美元，涵盖974个持仓，低于上一季度的约243亿美元。 该对冲基金大幅扩大了在半导体和人工智能相关股票中的头寸，将其应用材料公司的持股比例提高了93%，并将美光科技的股份增加了一倍以上。 高通增长了440%，AppLovin上升了366%。 相反，桥水将其Nvidia股份削减了约30%，尽管Nvidia仍然是其最大的单一股票持仓，约占投资组合的2.7%。 整体最大持仓是跟踪标普500指数的SPY和IVV交易所交易基金。"
-    },
-    {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T23:33:00+09:00",
-      "headline": "If You Invest $1,000 in Tesla Each Month Starting Now, This is What You’d Have in 5 Years",
-      "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/03/if-you-invest-1000-in-tesla-each-month-starting-now-this-is-what-youd-have-in-5-years/",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Investing $1,000 into Tesla each month for five years accumulates to $60,000 in contributions by 2031, with Tesla shares closing at $424.59 on Wednesday. Under a base-case model, this monthly plan could be worth about $69,347 by 2031, representing a total return of 15.58% based on a projected five-year share price of $532.97. Growth drivers include paid FSD customers nearing $1 billion in annual recurring revenue, energy storage demand with Megapacks nearly sold out for 2027, and third-quarter deliveries totaling 486,532 vehicles. Risks include a trailing P/E ratio of 417x, a 55.79% drop in third-quarter operating income to $718 million due to rising AI research costs, and increased capital spending guidance of about $20 billion.",
-      "summary_zh": "每月向特斯拉投资1000美元，持续五年，到2031年累计出资额将达到60,000美元，特斯拉股价周三收于424.59美元。 在基准情境模型下，到2031年这一月投计划的价值约为69,347美元，基于预测的五年期股价532.97美元，总回报率为15.58%。 增长驱动因素包括付费FSD客户的年经常性收入接近10亿美元，2027年Megapacks几乎售罄的储能需求，以及第三季度总计486,532辆的交付量。 风险则包括417倍的静态市盈率、由于人工智能研究成本上升导致第三季度营业收入下降55.79%至7.18亿美元，以及提高到约200亿美元的资本支出指引。"
-    },
-    {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T22:48:56+09:00",
-      "headline": "Shots Fired: Jim Chanos Says Tesla’s FSD Is “Still at Level 2” After 12 Years",
-      "source": "TIKR.com",
-      "url": "https://www.tikr.com/blog/jim-chanos-tesla-fsd-level-2-robotaxi-valuation?ref=yahoofinance&tlnk=yf-261203-48375g4j",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Short seller Jim Chanos criticized Tesla's Full Self-Driving software, stating it remains at Level 2 after 12 years and represents less than 2% of Tesla's revenue. Meanwhile, Motional's driverless robotaxis launched on Uber in Las Vegas, joining Alphabet's Waymo and Amazon's Zoox, none of which belong to Tesla. Tesla trades at 199x forward earnings, nearly twice its five-year average, while revenue remained flat at $96.8 billion to $94.8 billion from 2023 to 2025. Although Tesla's robotaxi service operates in Texas with no one behind the wheel, analysts note that the core business and FSD revenue still make up a small portion of overall sales.",
-      "summary_zh": "做空者吉姆·查诺斯批评特斯拉的全自动驾驶软件，称其在经过12年后仍处于L2级别，并且占特斯拉收入不到2%。 与此同时，Motional的无人驾驶机器人出租车在拉斯维加斯的Uber上线，加入了Alphabet旗下的Waymo和亚马逊旗下的Zoox行列，这三者均不属于特斯拉。 特斯拉的远期市盈率为199倍，接近其五年平均水平的两倍，而2023年至2025年的营收在968亿美元至948亿美元之间保持平稳。 尽管特斯拉的机器人出租车服务在德克萨斯州运营且方向盘后无人驾驶，但分析师指出，其核心业务和FSD收入仍仅占总销售额的一小部分。"
-    },
-    {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T22:23:15+09:00",
-      "headline": "Here are Thursday's biggest analyst calls: Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth & more",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/big-wall-street-calls-with-stocks-like-nvidia.html",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Goldman Sachs upgraded Micron to buy from neutral, citing an attractive risk/reward profile following a pullback. Goldman also upgraded MKS to buy from sell due to increasing business momentum in 2027. Jefferies initiated coverage on Chime and Klarna with buy ratings and price targets of $45 and $20, respectively. UBS upgraded Celanese to buy from neutral, projecting strong cash generation of ~$7/sh a year and reduced leverage. Stephens initiated Burke & Herbert as overweight, highlighting disciplined growth and its position as the oldest continuously operated bank in Virginia. Wells Fargo upgraded AT&T to equal weight and downgraded T-Mobile to underweight amid risks from Starlink. RBC, Stifel, Raymond James, BMO, Oppenheimer, and William Blair also announced various rating and coverage updates for companies such as Garrett Motion, Citi, UnitedHealth, Humana, Solventum, and Remitly Global, while UBS reiterated its buy rating on Nvidia.",
-      "summary_zh": "高盛将美光（Micron）评级从“中性”上调至“买入”，理由是回调后风险回报具有吸引力。 高盛还将MKS评级从“卖出”上调至“买入”，因其2027年业务势头增强。 杰富瑞对Chime和Klarna发起覆盖，评级均为“买入”，目标价分别为$45和$20。 瑞银将塞拉尼斯（Celanese）评级从“中性”上调至“买入”，预计每年可产生约~$7/sh的现金流，且杠杆率将下降。 富国银行将AT&T上调至“与大市同步”，将T-Mobile下调至“减持”，原因是面临Starlink带来的风险。 此外，RBC、斯蒂芬斯、雷蒙詹姆斯、BMO、奥本海默和威廉 Blair等机构也对Garrett Motion、花旗、联合健康、哈门那、Solventum和Remitly Global等公司发布了评级和覆盖调整，同时瑞银重申了对英伟达的“买入”评级。"
-    },
-    {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T21:57:57+09:00",
-      "headline": "Nasdaq Jumps 1.31% to 24,800.05 as AMD, Broadcom and Nvidia Power Tech Recovery",
-      "source": "BBN Times",
-      "url": "https://bbntimes.com/technology/nasdaq-jumps-1-31-to-24-800-05-as-amd-broadcom-and-nvidia-power-tech-recovery",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "The Nasdaq Composite closed 1.31% higher at 24,800.05 on Tuesday, 1 December 2026, adding 320.84 points and leading US indices as semiconductor and AI infrastructure stocks rebounded following a difficult November. AMD surged about 8%, Palantir rose about 7%, Broadcom gained about 5%, and Micron added about 4%. Nvidia climbed about 2.7% as former chief executive Jensen Huang was interviewed by House committees regarding chip shipments to Megaspeed. Meanwhile, the 10-year Treasury yield climbed about 13 basis points to 5.05%, and markets priced in a high probability of a Fed rate hike. Berkshire Hathaway announced that Warren Buffett died at the age of 96, leaving behind a conglomerate worth about $1.1 trillion and a personal fortune of about $160 billion.",
-      "summary_zh": "2026年12月1日周二，纳斯达克综合指数收盘上涨1.31%，至24,800.05点，涨幅为320.84点，领跑美国主要股指。 在经历艰难的11月后，半导体和人工智能基础设施股票迎来反弹，其中AMD大涨约8%，帕兰提尔上涨约7%，博通上涨约5%，美光上涨约4%。 英伟达上涨约2.7%，此前前首席执行官黄仁勋就芯片流向新加坡数据中心公司Megaspeed一事接受了众议院委员会的闭门采访。 与此同时，10年期美债收益率上升约13个基点至5.05%，市场预计美联储将加息。 伯克希尔·哈撒韦宣布，投资人沃伦·巴菲特逝世，享年96岁。 他生前将伯克希尔打造成一家价值约$1.1 trillion的企业集团，并积累了约$160 billion的个人财富。"
-    },
-    {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T16:56:04+09:00",
-      "headline": "Micron falls to $719 as chip selloff and a DRAM lawsuit weigh on the shares",
-      "source": "Startup Fortune",
-      "url": "https://startupfortune.com/micron-falls-to-719-as-chip-selloff-and-a-dram-lawsuit-weigh-on-the-shares/",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Micron Technology shares closed down 1.65% at $719.51 on Wednesday, December 2, amid a broader semiconductor sector selloff and ongoing scrutiny. Since June, when the stock peaked, it has experienced a significant drawdown, with sources citing peaks near $1,255. A federal lawsuit filed on June 25 by 17 consumers and small businesses against Micron, Samsung, and SK hynix—alleging coordinated DRAM production cuts—was allowed to proceed by US District Judge Noël Wise on November 14, though the ruling did not find evidence of collusion. Additional market pressures include competition from CXMT in server-grade memory and concerns over potential DRAM supply gluts heading into 2027. Micron is scheduled to report its fiscal first-quarter results on December 17.",
-      "summary_zh": "12月2日周三，受更广泛的半导体板块抛售潮及相关审查影响，美光科技股价下跌1.65%，收报$719.51。 自6月触及约$1255的高点以来，该股经历了大幅回撤。 由17名消费者和小企业于6月25日对美光、三星和SK海力士提起的一起联邦诉讼指控三家公司协调DRAM减产，美国地区法官诺埃尔·怀斯于11月14日裁定该案继续审理，不过该裁决并未认定存在共谋行为。 市场的其他压力还包括来自长鑫存储（CXMT）在服务器级内存领域的竞争，以及对2027年DRAM可能出现供应过剩的担忧。 美光计划于12月17日公布第一财季业绩。"
+      "summary": "Ray Dalio's Bridgewater Associates released its third-quarter 2026 13F filing on November 16, 2026, showing a US equity portfolio valued at approximately $23 billion across 974 positions, down from about $24.3 billion in the prior quarter. The firm sharply increased positions in semiconductor and AI-linked stocks, raising its Applied Materials stake by 93% and more than doubling Micron Technology shares by over 100%. Lam Research rose 13%, Qualcomm grew by 440%, and AppLovin rose 366%. Meta Platforms increased by 100%. Conversely, Bridgewater reduced its Nvidia shares by approximately 30%, though Nvidia remains the largest single-stock position at roughly 2.7% of the portfolio. The top holdings are SPY at 11.3% and IVV at 5.0%. Bridgewater manages approximately $160 billion in assets.",
+      "summary_zh": "雷·达里奥旗下的桥水基金于2026年11月16日披露了2026年第三季度13F文件，显示其美国股票投资组合价值约为$23 billion美元，分布在974个持仓中，低于上一季度的约$24.3 billion美元。 该机构大幅增持了半导体和人工智能相关股票，将其应用材料公司的持股比例提高了93%，美光科技的股份增加了一倍多，涨幅超过100%。 泛林集团上涨了13%，高通增长了440%，AppLovin上涨了366%。 Meta Platforms增加了100%。 相反，桥水将其英伟达股份减少了约30%，尽管英伟达仍是最大的单只股票持仓，约占投资组合的2.7%。 最大的持仓是占11.3%的SPY和占5.0%的IVV。 桥水管理着大约$160 billion美元的资产。"
     },
     {
       "date": "2026.12.04",
-      "published_at": "2026-12-04T00:53:54+09:00",
-      "headline": "【テクニカル】日経平均株価テクニカル分析－直近の戻り高値を更新",
-      "source": "外為どっとコム",
-      "url": "https://www.gaitame.com/media/entry/2026/12/04/005215",
+      "published_at": "2026-12-04T06:50:00+09:00",
+      "headline": "トヨタ営業利益3.9兆円でも「危機感」? 絶好調の裏側の不安要素",
+      "source": "朝日新聞",
+      "url": "https://www.asahi.com/articles/ASVCW1BRDVCWDIFI002M.html?iref=comtop_Business_01",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "日経平均株価は6日続伸となり、一目均衡表の基準線（60633円 12/3）上で陽線を形成して11/11の終値ベースの戻り高値（61248円）を更新して終えた。 9日RSIは57.3％から59.4％に上昇し、10月上旬からの調整から底入れの可能性が高まった。 次は200日移動平均線（62493円 同）を超えられるかが焦点となる。 上値メドには200日移動平均線、心理的節目の63000円、75日移動平均線（64076円）、10/29高値（64831円）、65000円や66000円などが挙げられ、下値メドには61000円、25日移動平均線（60243円）、60000円、10日移動平均線（59041円）、58000円、57000円、11/20安値（56436円）などが意識されている。",
-      "summary_zh": "日经平均股价实现6连涨，在一目均衡表的基准线（60.633万日元，12/3）上方形成阳线，并刷新了11/11收盘时的近期高点（61.248万日元）。 9日RSI从57.3%升至59.4%，显示出10月上旬以来的调整行情已呈现较大的筑底可能。 接下来的焦点是能否突破200日移动平均线（62.493万日元）。 上方阻力目标包括200日移动平均线、心理关口6.3万日元、75日移动平均线（64.076万日元）、10/29高点（64.831万日元）以及6.5万日元和6.6万日元等；下方支撑目标则包括6.1万日元、25日移动平均线（60.243万日元）、6万日元、10日移动平均线（59.041万日元）、5.8万日元、5.7万日元和11/20低点（56.436万日元）等。"
+      "summary": "Toyota Motor announced it expects an operating profit of 3.9 trillion yen for the fiscal year ending March 2027, an upward revision of 500 billion yen driven by strong sales of high-margin hybrid vehicles. Despite the favorable earnings, the company's internal mood reflects a growing sense of crisis regarding global trade shifts. Toyota maintains geographically diversified sales across North America, China, Europe, Japan, and India, while value chain profits from financial services, insurance, and parts exceed 2 trillion yen annually from a base of 150 million customer vehicles worldwide. However, senior executives highlighted severe headwinds including U. S. tariffs and the European Union's introduction of the Industry Acceleration Act, alongside protectionist trends that threaten free trade. Toyota continues to target 3 million units in annual domestic production to preserve Japan's industrial base and employment.",
+      "summary_zh": "丰田汽车宣布，受高利润率混合动力车销售强劲的推动，预计截至2027年3月期的营业利润为3万9千亿日元，较此前预期上调了5万亿日元。 尽管业绩表现良好，但公司内部对全球贸易转变表现出日益强烈的“危机感”。 丰田在北美、中国、欧洲、日本和印度等地保持了多元化的销售布局，同时来自金融、保险和零件等价值链的利润在全球1.5亿辆客户汽车的基础上，每年超过2万亿日元。 然而，高管们强调了严峻的逆风，包括美国关税和欧盟引入的“产业加速法案”，以及威胁自由贸易的保护主义趋势。 丰田继续将“国内年产300万辆”作为目标，以维护日本的产业基础和就业。"
     },
     {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T17:01:25+09:00",
-      "headline": "レーティング日報【最上位を継続＋目標株価を増額】 (12月3日)(株探ニュース)",
-      "source": "Yahoo!ファイナンス",
-      "url": "https://finance.yahoo.co.jp/news/detail/f2f2cf848829537051f580a04d1d612e095badc6",
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T05:10:43+09:00",
+      "headline": "ＮＹ各市場 ５時台 ダウ平均は１３２ドル安 シカゴ日経平均先物は６万１７００円",
+      "source": "みんかぶ FX/為替",
+      "url": "https://fx.minkabu.jp/news/386189",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "On December 3, several financial institutions maintained their highest investment ratings while raising their target prices for multiple companies. SMBC Nikko Securities raised Kao's target price from 4300 to 5000 and Tokyo Gas from 6700 to 7300. Mizuho Securities increased OBC's target to 12000 from 9300. UBS raised Ebara's target to 6880 from 6770 and Ryohin Keikaku's to 5530 from 5470. JPMorgan upgraded Sega Sammy's target to 4000 from 3500. IwaiCosmo Securities raised Kanpo Shuppan's target to 2300 and Kaga Electronics' to 6500. Morgan Stanley increased Asahi Intecc's target to 5400 from 5000. Nomura raised Pilot's target to 2400 and Hankyu Hanshin's target to 5900. Goldman Sachs raised Japan Exchange Group's target to 2610 from 2550.",
-      "summary_zh": "12月3日，多家金融机构对多家上市公司维持最高投资评级并上调了目标价。 日兴证券将花王的目标价从4300上调至5000，将东京燃气的目标价从6700上调至7300。 瑞穗证券将OBC的目标价从9300上调至12000。 瑞银将荏原的目标价从6770上调至6880，将良品计划的目标价从5470上调至5530。 摩根大通将世嘉飒士的目标价从3500上调至4000。 岩井コスモ证券将かんぽ生命的目标价上调至2300，将加贺电子的目标价上调至6500。 摩根士丹利将朝日インテック的目标价从5000上调至5400。 野村证券将百乐（Pilot）的目标价上调至2400，将阪急阪神的目标价上调至5900。 高盛将日本交易所集团的目标价从2550上调至2610。"
+      "summary": "U. S. stock markets closed trading on December 3 with the Dow Jones Industrial Average down 132.13 points, or 0.26%, at 51125.19, and the Nasdaq rising 40.02 points, or 0.16%, to 24729.03. CME Nikkei futures settled at 61700, down 50 points from the Osaka exchange. European indices closed mixed, with the UK FTSE 100 at 10926.52, DAX at 25812.68, and CAC 40 at 8365.59. U. S. Treasury yields included 4.864 for the 2-year and 5.080 for the 10-year. Commodities saw NY WTI crude futures fall 3.06% to $84.33 per barrel, while COMEX gold futures rose 2.87% to $3785.10 per ounce. Bitcoin traded at 51454.78 dollars, representing a 12.96% decrease.",
+      "summary_zh": "美国股市在12月3日收盘时，道琼斯工业平均指数下跌132.13点，跌幅0.26%，报51125.19点；纳斯达克指数上涨40.02点，涨幅0.16%，报24729.03点。 CME日经平均期货收于61700点，较大阪交易所终盘下跌50点。 欧洲主要股指收盘涨跌互现，英国富时100指数收于10926.52点，德国DAX指数收于25812.68点，法国CAC40指数收于8365.59点。 美国国债收益率方面，2年期收益率为4.864，10年期收益率为5.080。 大宗商品方面，纽约WTI原油期货下跌3.06%至每桶$84.33美元，COMEX黄金期货上涨2.87%至每盎司$3785.10美元。 比特币交易价格为51454.78美元，跌幅为12.96%。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T05:05:00+09:00",
+      "headline": "ソフトバンク、8億ドルの関連当事者取引でアームを支えていると非難される―AI関連債務の負担が精査の的へ",
+      "source": "BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/662d6807-f222-4943-9dbc-8b8cc162e785",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "空売り志向の調査会社ハンターブルック・メディアとザ・ベア・ケイブは木曜日、ソフトバンクグループがAI関連の債務負担を抱える中、関連当事者取引を通じてアーム・ホールディングスの財務状況を良くしていると主張する報告書を公表した。 報告書によると、ソフトバンクはアームに年換算8億ドルを支払い、アームのソフトバンク向け売上高が急増したほか、子会社のGraphcoreやAmpereでエンジニアリング費用を負担している。 また、ソフトバンクがアーム株を担保に250億ドルを借り入れてAI投資に充ててきたことや、OpenAIやSBエナジーのIPO延期による財務負担が指摘されている。 両社はガバナンスと会計処理に関する性格付けを否定し、ソフトバンクは取引が市場条件に基づいていると述べた。",
+      "summary_zh": "做空导向的研究公司亨特布鲁克媒体和熊穴于周四发布报告，指责软银集团在背负人工智能领域巨额债务负担的同时，通过关联方交易美化了安谋控股的财务表现。 报告称软银向安谋支付年化8亿美元，且安谋对软银关联企业销售额大幅增长。 此外，软银在子公司Graphcore和Ampere承担大量工程费用，并以安谋股份作为抵押借入250亿美元为人工智能投资提供资金，同时OpenAI和SB能源首次公开募股的延期也加重了财务负担。 双方均否认了有关治理和会计处理的定性，软银表示相关交易均基于市场条件进行。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T01:26:39+09:00",
+      "headline": "ダラー・ゼネラルが決算 既存店売上高が予想下回る 株価は小幅安＝米国株個別(株探ニュース)",
+      "source": "Yahoo!ファイナンス",
+      "url": "https://finance.yahoo.co.jp/news/detail/28facb56f199613acf47cc8829a8a4fa4fef331b",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "低価格小売店のダラー・ゼネラルは8から10月期決算を発表し、1株利益は予想を上回ったものの、既存店売上高と売上高は予想をわずかに下回った。 日用品や季節商品、衣料品が好調で来店客数や平均購入単価が上昇した一方、家庭用品は伸び悩み、低所得層の消費への圧迫が懸念されている。 通期の1株利益見通しは上方修正された。 また、2028年度の店舗投資計画として、米国で約450店舗、メキシコで約15店舗の新規出店や、約4250店舗の改装予定などが公表された。",
+      "summary_zh": "低价零售商达元公布了8月至10月季度财报，其每股收益超出预期，但同店销售额和总营收略低于预期。 日用品、季节性商品和服装销售表现良好，客流量和平均购买单价均有所上升，而家居用品销售增长乏力，低收入群体消费受到的压力继续引发担忧。 该公司小幅上调了全年每股收益预期。 此外，该公司还公布了2028财年门店投资计划，拟在美国新建约450家门店、在墨西哥新建约15家门店，并计划改造约4250家门店。"
     },
     {
       "date": "2026.12.03",
@@ -133,30 +155,8 @@
       "url": "https://diamond.jp/articles/-/404974",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "中東情勢の緊迫化による運賃高騰や堅調な輸送需要を背景に海運大手各社が好業績となる一方、陸運業界はトラックドライバーの人件費増加や燃料高で収益悪化に直面している。 ダイヤモンド編集部は、陸運・海運業界の15社を対象とした倒産危険度ランキング2027最新版を取り上げ、金利上昇衝撃度を加味して各社の財務の弱点と金利負担リスクを検証している。 さらに、ソニーグループの好調な上期決算や、デロイトのアクティビスト対応請負人によるインタビュー記事なども併せて紹介されている。",
-      "summary_zh": "在中东局势紧张导致的运费高涨和稳健运输需求背景下，各大海运公司业绩向好，而陆运业界则面临卡车司机人工成本增加与燃料价格高企的收益恶化困境。 钻石编辑部推出了陆运和海运业界15家企业的2027最新版破产危险度排行榜，结合新增的“利率上升冲击度”剖析各公司的财务弱点与利息负担风险。"
-    },
-    {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T16:06:00+09:00",
-      "headline": "東京株式（大引け）＝９７７円高、ＡＩ・半導体株中心に買われ６日続伸",
-      "source": "株探",
-      "url": "https://kabutan.jp/news/marketnews/?b=n202612030983",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "3日の東京株式市場は大引けで日経平均株価が前営業日比977円17銭高の6万1609円90銭となり、6日続伸した。 プライム市場の売買高概算は26億6752万株、売買代金概算は8兆6800億円を記録した。 前日の米国市場でNYダウが7日続伸した流れを受け、日本株にも買いが先行したほか、米グーグルによるジョージア州での新たなデータセンター建設への170億ドル投資計画を手掛かりに、主力のAI・半導体関連株へ資金が流入して全体を押し上げた。 円安傾向も輸出関連株の支えとなり、33業種中28業種が上昇した。",
-      "summary_zh": "3日的东京股票市场收盘时，日经平均股价较前一个交易日上涨977日元17钱，报61609日元90点，实现连续6个交易日上涨。 主板市场的估算成交量为26亿6752万股，估算成交额为8兆6800亿日元。 受前一日美国市场纽约道指连续7个交易日上涨的带动，日本股市买盘先行；加之美国谷歌计划向佐治亚州新建数据中心投资170亿美元这一线索，资金流入主力AI及半导体相关股票，推高了整体大盘。 日元贬值倾向也对出口相关股票起到了支撑作用，33个行业中有28个行业实现上涨。"
-    },
-    {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T15:22:52+09:00",
-      "headline": "「知れば知るほど！ ソフトバンクの株」 クイズチャレンジキャンペーンのご案内（12月・1月）",
-      "source": "ソフトバンク",
-      "url": "https://www.softbank.jp/mobile/info/personal/news/cm_campaign/20261203a/",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "ソフトバンクは、ソフトバンク株式の魅力をクイズ形式で学べる「知れば知るほど！ ソフトバンクの株」クイズチャレンジキャンペーンを2026年12月と2027年1月に開催すると発表した。 動画を視聴してクイズに全問正解すると抽選でモスバーガーがプレゼントされるほか、株主向けの特別チャンスも用意されている。 キャンペーン期間は第1弾が2026年12月3日から2027年1月31日まで、第2弾が2027年1月5日から1月31日まで実施される。",
-      "summary_zh": "软银宣布将举办“越了解越懂！ 软银股票”问答挑战活动，让参与者通过问答形式轻松学习软银股票的魅力，举办时间为2026年12月与2027年1月。 观看视频并回答全对的参与者可通过抽奖获得摩斯汉堡，同时还为股东准备了特别机会。 活动期间第一弹为2026年12月3日至2027年1月31日，第二弹为2027年1月5日至1月31日。"
+      "summary": "中東情勢の緊迫化による運賃高騰や堅調な輸送需要を背景に海運大手各社が好業績に沸く一方、陸運業界はトラックドライバーの人件費増加や燃料高により収益悪化に直面している。 ダイヤモンド編集部は、陸運・海運業界の15社を対象とした倒産危険度ランキング2027年最新版を検証し、新たに加えた金利上昇衝撃度から各社の財務の弱点と金利負担リスクを浮き彫りにする。 さらに、ソニーグループの好業績決算や人気ゲームのヒットがもたらす問題、野村やIRジャパン時代に関する内容など3本の記事を紹介している。",
+      "summary_zh": "受中东局势紧张导致的运费高涨以及稳健运输需求的推动，各大海运巨头业绩表现亮眼，而陆运行业则面临卡车司机人工成本增加和燃料价格高企的重压，遭遇收益恶化。 钻石在线杂志对陆运和海运行业的15家企业进行了2027年最新版破产危险度排名验证，并通过新加入的利率上升冲击度揭示了各公司的财务弱点与利息负担风险。 此外，该杂志还介绍了索尼集团优异的上半财年业绩及热门游戏引发的问题、有关野村及IR Japan时代的访谈等三篇文章。"
     },
     {
       "date": "2026.12.03",
@@ -166,51 +166,40 @@
       "url": "https://www.ebc.com/jp/forex/321349.html",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "2026年12月3日の東京株式市場で、トヨタ自動車の株価は3400円台を中心に推移し、12時36分時点で3422円、前日比13円高となった。 トヨタは2027年3月期の通期営業利益予想を3兆9000億円に上方修正し、2031年3月までに最大14兆円を株主に還元する計画や、最大1兆3000億円の自社株買い枠拡大を発表している。 一方で、EUによるハイブリッド車の輸入に対する暫定的な数量制限の導入や、米国の販売台数減少、関税政策、為替変動、日本銀行の追加利上げ観測などがリスク要因として挙げられている。",
-      "summary_zh": "在2026年12月3日的东京股票市场中，丰田汽车股价围绕3400日元区间波动，截至12点36分为3422日元，较前一日上涨13日元。 丰田已将2027年3月期的全期营业利润预期向上修正为3兆9000亿日元，并公布了截至2031年3月向股东最多回报14兆亿日元的计划以及扩大至最多1兆3000亿日元的股票回购额度。 另一方面，欧盟针对混合动力汽车进口引入暂定数量限制、美国市场销量下降、关税政策、汇率波动以及日本银行的加息预期等被列为风险因素。"
+      "summary": "12月3日の東京株式市場で、トヨタ自動車の株価は3,400円台を中心とする値動きとなり、前日終値から反発して推移している。 トヨタは2027年3月期の通期営業利益予想を3兆9,000億円に上方修正し、最大14兆円の株主還元計画や最大1兆3,000億円の自己株式取得枠の拡大を発表している。 円安やハイブリッド車の販売好調が業績を支える一方、EUのハイブリッド車輸入に関する暫定的な数量制限の導入、米国市場での販売減少や関税政策、日銀の利上げ方針などによる為替や金利変動リスクには注意が必要とされる。",
+      "summary_zh": "在12月3日的东京股票市场上，丰田汽车股价围绕3400日元区间波动，从前一交易日的收盘跌势中反弹。 丰田此前将2027年3月期的全年营业利润预期上调至3.9万亿日元，并公布了最高14万亿日元的股东回报计划以及扩大至最高1.3万亿日元的股份回购额度。 日元贬值和混合动力车的热销支撑了其业绩，但欧盟对混合动力车进口实施临时数量限制、美国市场销量下滑及关税政策、日本银行的加息方针等带来的汇率与利率变动风险仍需加以注意。"
     },
     {
       "date": "2026.12.03",
       "published_at": "2026-12-03T12:39:00+09:00",
       "headline": "日経平均は大幅に6日続伸、アドバンテストが1銘柄で約289円分押し上げ",
       "source": "ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/fisco/business/fisco-0009350020261203046",
+      "url": "https://topics.smt.docomo.ne.jp/amp/article/fisco/business/fisco-0009350020261203046",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "3日の前場の東京株式市場で日経平均株価は大幅に続伸し、前日比835.76円高の6万1468.49円で前場の取引を終えた。 前日の米国株式市場ではダウ平均が続伸した一方、ナスダックはハイテク株への不透明感から下落した。 こうした動向を背景に、東京市場では米長期金利の上昇や半導体株安への警戒感があったものの、前日に日経平均が25日移動平均線を明確に上抜けたことなどが支援材料となり、半導体製造装置株や光ファイバー関連株、電子部品株を中心に買いが入って上げ幅を拡大した。",
-      "summary_zh": "在3日早盘的东京股票市场中，日经平均股价大幅连续上涨，早盘收盘较前一日上涨835.76日元，报61468.49日元。 在前一日的美国股票市场中，道指继续上涨，而纳斯达克则因对科技股的不明朗情绪而下跌。 在此背景下，东京市场虽然对美国长期利率上升及半导体股票下跌保持警惕，但前一日日经平均股价明确突破25日移动平均线等因素构成了支撑材料，以半导体制造设备股、光纤相关股以及电子零件股为中心的买盘涌入，推动涨幅进一步扩大。"
+      "summary": "3日前引け時点の日経平均株価は大幅に6日続伸し、前日比835.76円高の61468.49円で前場の取引を終えた。 前日の米国株式市場でダウ平均が上昇した一方ナスダックが下落した動向を横目に、日経平均は半導体製造装置株や光ファイバー関連株、電子部品株などが買われて上げ幅を拡大した。 個別銘柄ではアドバンテストが1銘柄で日経平均を約289円押し上げるなど大きく寄与した一方、ファーストリテは日経平均を約416円押し下げた。 業種別では非鉄金属や電気機器などが上昇し、小売業やサービス業などが下落した。",
+      "summary_zh": "截至3日早盘收盘，日经平均指数大幅连续第6个交易日上涨，较前一日上涨835.76日元，报61468.49日元。 受前一日美国股市道指上涨而纳指下跌的动向影响，日经平均指数因半导体制造设备股、光纤相关股以及电子零部件股等遭到买入而扩大了涨幅。 在个股方面，爱德测试单只股票就推动日经平均指数上涨约289日元，贡献显著，而迅销则拉低日经平均指数约416日元。 从行业来看，有色金属、电气设备等板块上涨，而零售业、服务业等板块下跌。"
     },
     {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T07:17:17+09:00",
-      "headline": "任天堂、純利益１１％増 ９月中間、ソフト販売好調",
-      "source": "山陽新聞",
-      "url": "https://www.sanyonews.jp/article/2016244?rct=global_kezai_c&kw=:",
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T00:53:54+09:00",
+      "headline": "【テクニカル】日経平均株価テクニカル分析－直近の戻り高値を更新",
+      "source": "外為どっとコム",
+      "url": "https://www.gaitame.com/media/entry/2026/12/04/005215",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "任天堂が５日発表した２０２６年９月中間連結決算は、純利益が前年同期比１１・０％増の２２０９億円だった。 昨年発売した家庭用ゲーム機「ニンテンドースイッチ２」の販売台数は減少したが、ソフトの販売増加や円安進行が収益を押し上げた。 売上高は１２・１％減の９６６０億円だった。 スイッチ２の販売台数は３７・４％減の６４９万台。 発売した昨年よりは落ち込んだものの、オンラインで記者会見した古川俊太郎社長は「過去と比較しても非常に良いペースで普及している」と指摘した。 スイッチ２向けのソフト販売は１８・８％増の２４４９万本。 ６月に発売した「スターフォックス」などのソフトがけん引した。 スイッチ２の販売台数は３７・４％減の６４９万台。 発売した昨年よりは落ち込んだものの、オンラインで記者会見した古川俊太郎社長は「過去と比較しても非常に良いペースで普及している」と指摘した。 スイッチ２向けのソフト販売は１８・８％増の２４４９万本。 ６月に発売した「スターフォックス」などのソフトがけん引した。",
+      "summary": "日経平均株価は6日続伸。 寄り付きから堅調な動きとなり、前日の上ヒゲを帳消しにする展開となった。 一目均衡表の基準線（60633円 12/3）上で陽線を形成し、11/11につけた終値ベースの戻り高値（61248円）を更新して終えた。 RSI（9日）は57.3％→59.4％（12/3）に上昇。 あすも上昇が続きやすい。 11/11の戻り高値を更新したことで、10月上旬の高値から続いた調整から底入れの可能性が高まった。 目先的には25日移動平均線（60243円 同）に向けて微調整の動きも想定されるが、次は200日移動平均線（62493円 同）を超えられるかが焦点となる。 上値メドは、200日移動平均線、心理的節目の63000円、75日移動平均線（64076円 同）、10/29高値（64831円）、心理的節目の65000円や66000円などがある。 下値メドは、心理的節目の61000円や25日移動平均線、心理的節目の60000円や10日移動平均線（59041円 同）、心理的節目の58000円や57000円、11/20安値（56436円）などがある。 (山下) ・提供 DZHフィナンシャルリサーチ",
       "summary_zh": ""
     },
     {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T22:00:27+09:00",
-      "headline": "Bitcoin Price Forecast: BTC slips to a new yearly low as crypto liquidations exceed $1.80 billion",
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T00:59:34+09:00",
+      "headline": "Japanese Yen: Losses against US Dollar may be limited by intervention - Commerzbank",
       "source": "www.tmgm.com",
-      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/bitcoin-price-forecast-btc-slips-to-a-new-yearly-low-as-crypto-liquidations-exceed-180-billion-202612031233",
+      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/japanese-yen-intervention-may-curb-losses-against-us-dollar-commerzbank-202612031403",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "A correction of more than 10% took Bitcoin (BTC) to a fresh yearly trough of $51,013 on Thursday, with sellers retaining control. More than $1.80 billion in crypto positions were liquidated over the past 24 hours as the steep fall prompted widespread forced selling. Wednesday’s modest inflow into US-listed spot Bitcoin Exchange-Traded Funds (ETFs) has done little to alter the bearish outlook for the wider market.",
-      "summary_zh": ""
-    },
-    {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T21:02:42+09:00",
-      "headline": "【US Pre-Market】Bitcoin Plunges Over 11%, Salesforce Tumbles Over 10%, Gold Tops $3,700, Jensen Huang Testifies Before Senate Today",
-      "source": "TradingKey",
-      "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262333276-us-pre-market-trump-jensen-huang-nvidia-ai-chips-xau-wti-oil-gold-btc-eth-adp-tradingkey",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "【US Pre-Market】Bitcoin Plunges Over 11%, Salesforce Tumbles Over 10%, Gold Tops $3,700, Jensen Huang Testifies Before Senate Today On December 3 Eastern Time, U. S. stock index futures mostly declined as the VIX rose nearly 5%. Precious metals rebounded strongly, with gold surpassing $3,700 per ounce, while crude oil prices fell over 2% and cryptocurrencies suffered a broad sell-off.",
+      "summary": "USD/JPY reached 161.5 on Wednesday, prompting Commerzbank FX and commodity analyst Volkmar Baur to flag renewed risks of intervention in the Japanese Yen (JPY) against the US Dollar (USD). A December interest rate rise by the Bank of Japan (BoJ) is already fully priced in, leaving Federal Reserve (Fed) guidance on further tightening as a potential deciding factor in whether intervention is needed.",
       "summary_zh": ""
     },
     {
@@ -221,63 +210,52 @@
       "url": "https://www.globalbankingandfinance.com/asian-market-rebound-battles-sixth-day-nvidia-fed-loom-large/",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Stocks Slide, Bitcoin Plunges as Nvidia Scrutiny and Security Concerns Hit Markets Market Turmoil Driven by Tech Scrutiny and Security Fears By Harry Robertson and Gregor Stuart Hunter LONDON/SINGAPORE, Dec 3 (Reuters) - US futures fell on Thursday while bitcoin tumbled as congressional scrutiny of Nvidia and a warning from US big tech companies on encryption knocked riskier assets.",
+      "summary": "Stocks Rise, Bitcoin Falls as AI Fuels Encryption and Cybersecurity Fears By Chibuike Oguh Market Movements and the Impact of AI on Cybersecurity Equities and Sector Performance NEW YORK, Dec 3 (Reuters) - World equities rose on Thursday, boosted by cybersecurity shares, while bitcoin fell after a group of US technology companies warned that advances in artificial intelligence could undermine encryption and heighten cybersecurity risks.",
       "summary_zh": ""
     },
     {
       "date": "2026.12.03",
-      "published_at": "2026-12-03T09:02:00+09:00",
-      "headline": "Will Oil Prices Keep Rising in December 2026?",
-      "source": "BeInCrypto",
-      "url": "https://beincrypto.com/oil-prices-december-2026-gold-bitcoin/",
+      "published_at": "2026-12-03T17:37:01+09:00",
+      "headline": "US dollar holds near highs as strong data lifts Fed hike bets",
+      "source": "London Business News",
+      "url": "https://londonlovesbusiness.com/us-dollar-holds-near-highs-as-strong-data-lifts-fed-hike-bets/",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Brent crude hovered near $95 a barrel on Wednesday as oil prices swung in a volatile session. A 3.3 million barrel US stock build and 2027 surplus forecasts compete with tanker attacks near the Strait of Hormuz. Brent still sits about $29 below October’s $124 spot average, per the US Energy Information Administration (EIA). A renewed climb would stoke inflation and strengthen the case for a Federal Reserve hike that pressures gold and Bitcoin (BTC).",
+      "summary": "The US dollar held near a multi-month high on Wednesday, with Treasury yields close to recent peaks. Tuesday’s data gave the currency fresh support. Job openings unexpectedly rose to their highest level in more than two years. The ISM manufacturing PMI came in at 55.4 in November, slightly above the market forecast, as new orders and employment grew at a faster pace. The figures strengthened expectations of a more restrictive Federal Reserve.",
       "summary_zh": ""
     },
     {
       "date": "2026.12.03",
-      "published_at": "2026-12-03T07:03:29+09:00",
-      "headline": "Tech stocks lag as traders weigh AI trade, Fed path",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-bounce-while-dollar-025506646.html",
+      "published_at": "2026-12-03T15:27:00+09:00",
+      "headline": "Bank of Japan Nears Final Stage of December Rate Hike as Yen's Slide to 160 Per Dollar Raises the Question of Entrenching 2% Inflation",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/545a3848-75db-4ad8-ae27-d70f420f591c",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "By Karen Brettell NEW YORK, Dec 2 (Reuters) - The S&P 500 and Nasdaq snapped a three-day streak of gains on Wednesday with tech stocks lagging the broader market, while US Treasury yields edged up as traders waited for Friday's highly anticipated jobs report for further clues on Federal Reserve policy.",
-      "summary_zh": ""
+      "summary": "The Bank of Japan is increasingly likely to implement an additional rate hike at its policy meeting concluding on December 18, as Governor Kazuo Ueda's speech raised market expectations. Despite this signaling, the yen sank to 160.87 per dollar following stronger-than-expected U. S. jobs data, underscoring the difficulty of communicating the entrenchment of the 2% inflation target. Markets expect rate hikes in December and next March to lift the policy rate to 1.75%. Naomi Omura, chief bond strategist at Mitsubishi UFJ Morgan Stanley Securities, noted that Ueda was surprisingly hawkish but that reversing the yen's weakness with a BOJ rate hike alone is difficult. Meanwhile, U. S. Federal Reserve Governor Christopher Waller stated that a December U. S. rate hike should be considered if October core CPI rose 0.3% or more month-on-month, which actual CPI exceeded. Finance Minister Satsuki Katayama warned that authorities would take decisive action on foreign exchange, while Chief Cabinet Secretary Minoru Kihara declined to comment on government agreement to a December hike.",
+      "summary_zh": "日本央行极有可能在12月18日结束的两天政策会议上再次加息，此前行长植田和男的讲话提高了市场警惕。 尽管发出加息信号，但在美国就业数据好于预期后，日元兑美元汇率跌至160.87左右，凸显出日本央行在巩固2%通胀目标上面临的沟通难度。 市场预计12月和明年3月将有两次加息，将政策利率提升至1.75%。 三菱UFJ摩根士丹利证券首席债券策略师大村直美表示，植田的鹰派立场令人意外，但仅靠央行加息很难扭转日元走弱趋势。 同时，美联储理事克里斯托弗·沃勒表示，如果10月核心CPI环比上涨0.3%或更多，则应考虑在12月加息，而实际CPI确实超出了预期。 财务大臣片山早苗警告称，当局将对汇率采取果断行动，而内阁官房长官木原稔则拒绝就政府是否同意12月加息发表评论。"
     },
     {
       "date": "2026.12.03",
-      "published_at": "2026-12-03T06:01:59+09:00",
-      "headline": "Trump tariffs may complicate Fed policy and pressure the S&P 500",
-      "source": "PrimeXBT",
-      "url": "https://primexbt.com/news/trump-tariffs-may-complicate-fed-policy-and-pressure-the-sp-500/",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Donald Trump's newly proposed tariffs raise concern about inflation that could complicate Fed policy. Markets suggest a reduced probability of a rate cut at the Fed's January 2027 meeting, which could pressure the S&P 500. Donald Trump's new proposed tariffs are generating concern about potential inflationary impacts that could complicate the monetary policy decisions of Federal Reserve Chair Kevin Warsh.",
-      "summary_zh": ""
-    },
-    {
-      "date": "2026.12.03",
-      "published_at": "2026-12-03T23:06:11+09:00",
-      "headline": "Japanese Yen: Intervention may curb losses against US Dollar - Commerzbank",
+      "published_at": "2026-12-03T22:10:00+09:00",
+      "headline": "Japanese Yen strengthens as Katayama-Bessent talks approach",
       "source": "www.tmgm.com",
-      "url": "https://www.tmgm.com/en-in/analysis/market-news/article/japanese-yen-intervention-may-curb-losses-against-us-dollar-commerzbank-202612031403",
+      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/japanese-yen-gains-ground-ahead-of-katayama-bessent-talks-202612031236",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Renewed intervention risk is back in focus for the Japanese Yen (JPY) against the US Dollar (USD) following Wednesday's move in USD/JPY to 161.5, according to Commerzbank FX and commodity analyst Volkmar Baur. As markets have already fully priced in a December rate hike by the Bank of Japan (BoJ), whether intervention is needed could hinge on the Federal Reserve's (Fed) guidance on further tightening.",
-      "summary_zh": ""
+      "summary": "Japanese Finance Minister Satsuki Katayama and US Treasury Secretary Scott Bessent are scheduled to hold virtual talks at around 14:00 GMT on Thursday. The Japanese yen outperformed major counterparts as intervention concerns discouraged bets against the currency, trading near 160.42 after reaching 161.48 on Wednesday. Brown Brothers Harriman noted that Japan still has significant firepower and access to the Fed's FIMA Repo Facility to raise dollar liquidity against its $1.03 trillion in long-term Treasury holdings as of September, following a drop in FX reserves from about $1.2 trillion in February to roughly $985 billion in October. A retreat from risk alongside a roughly 10% plunge in Bitcoin provided safe-haven support to the yen as Treasury yields fell and the US dollar rally lost momentum, with the US Dollar Index trading around 104.90. However, underlying fundamentals continue to favor the US dollar due to a fully priced-in Fed rate rise at the 8-9 December meeting and persistent inflation concerns, with traders turning to Friday's Nonfarm Payrolls report for further guidance.",
+      "summary_zh": "日本财务大臣片山早苗与美国财政部长斯科特·贝森特计划于周四格林尼治时间14:00左右举行虚拟会谈。 由于对干预的新担忧打消了做空日元的押盘，日元兑主要货币表现强劲，在周三触及161.48后交投于160.42附近。 布朗兄弟哈里曼指出，日本的外汇储备已从2月的约$1.2 trillion降至10月的约$985 billion，但日本仍拥有充足火力，并可利用美联储的FIMA回购协议以截至9月持有的$1.03 trillion长期美债来筹集美元流动性。 由于比特币暴跌约10%引发避险需求，加之美债收益率下降导致美元涨势失去动能，美元指数交投于104.90附近，为日元提供了部分支撑。 然而，由于市场已完全消化美联储12月8日至9日会议加息预期且通胀担忧持续，基本面仍倾向于美元，交易员正密切关注周五的非农就业报告以获取进一步线索。"
     },
     {
       "date": "2026.12.03",
-      "published_at": "2026-12-03T22:06:07+09:00",
-      "headline": "Japanese Yen gains ground ahead of Katayama-Bessent talks",
-      "source": "www.tmgm.com",
-      "url": "https://www.tmgm.com/en-in/analysis/market-news/article/japanese-yen-gains-ground-ahead-of-katayama-bessent-talks-202612031236",
+      "published_at": "2026-12-03T17:09:10+09:00",
+      "headline": "U.S. dollar weakens sharply against the Japanese yen after market interventions",
+      "source": "朝日新聞",
+      "url": "https://www.asahi.com/ajw/articles/photo/83603528",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Reluctance to bet against the Japanese Yen (JPY) is helping it lead its major peers on Thursday, as concerns over intervention resurface. Attention now centres on virtual discussions scheduled for around 14:00 GMT between Japanese Finance Minister Satsuki Katayama and US Treasury Secretary Scott Bessent. Having reached 161.48 on Wednesday, its highest since late July, USD/JPY is trading near 160.42 at the time of writing.",
-      "summary_zh": ""
+      "summary": "The U. S. dollar weakened sharply on Monday against the Japanese yen after U. S. President Donald Trump and Japan's finance minister confirmed that both sides had intervened in markets.",
+      "summary_zh": "在美国总统唐纳德·特朗普和日本财务大臣确认双方已干预市场后，美元周一兑日元大幅走软。"
     }
   ]
 }
