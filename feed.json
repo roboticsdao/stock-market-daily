@@ -1,15 +1,15 @@
 {
   "kind": "market",
-  "updated_at": "2026-12-05T05:01:23.843185+09:00",
+  "updated_at": "2026-12-05T06:29:34.936978+09:00",
   "status": {
     "state": "ok",
-    "checked_at": "2026-12-05T05:01:23.843185+09:00",
-    "latest_article_at": "2026-12-05T02:54:02+09:00",
+    "checked_at": "2026-12-05T06:29:34.936978+09:00",
+    "latest_article_at": "2026-12-05T05:49:55+09:00",
     "articles": 18,
     "sections": {
-      "美国股市 / US Market": 7,
+      "美国股市 / US Market": 8,
       "日本株式市場 / Japan Market": 3,
-      "宏观经济与投资 / Macro & Investment": 8
+      "宏观经济与投资 / Macro & Investment": 7
     },
     "shortfalls": {},
     "translations_missing": 0
@@ -17,25 +17,36 @@
   "articles": [
     {
       "date": "2026.12.05",
-      "published_at": "2026-12-05T02:54:02+09:00",
-      "headline": "Should You Forget Nvidia and Buy These 3 AI Semiconductor Stocks Instead?",
+      "published_at": "2026-12-05T05:40:02+09:00",
+      "headline": "3 Ways to Invest in AI Chips Without Buying Nvidia Stock",
       "source": "The Motley Fool",
-      "url": "https://www.fool.com/investing/2026/12/04/should-you-forget-nvidia-and-buy-these-3-ai-semiconductor-stocks-instead/",
+      "url": "https://www.fool.com/investing/2026/12/04/3-ways-to-invest-in-ai-chips-without-buying-nvidia-stock/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Broadcom CEO Hock Tan expects AI semiconductor revenue to reach about $115 billion in fiscal 2027 and $230 billion in fiscal 2028, growing from $16.7 billion in the third quarter of fiscal 2026. Micron's revenue rose to $54.23 billion in fiscal 2026 Q4 from $11.32 billion in fiscal 2025 Q4, with over 75% of 2027 production under contract and fiscal 2027 Q1 revenue projected near $61.5 billion. Amazon's custom chip annualized revenue run rate exceeds $25 billion, and CEO Andy Jassy stated the company plans to sell Trainium AI chips to external customers starting in late 2027. Meanwhile, Nvidia faces scrutiny from lawmakers and federal regulators following CEO Jensen Huang's brief dismissal and reinstatement.",
-      "summary_zh": "Broadcom首席执行官Hock Tan预计，在2027财年，AI半导体收入将达到约115 billion美元，2028财年将达到230 billion美元，高于2026财年第三季度的16.7 billion美元。 Micron的收入从2025财年第四季度的11.32 billion美元跃升至2026财年第四季度的54.23 billion美元，其2027年超过75%的产量已签约，预计2027财年第一季度收入约为61.5 billion美元。 Amazon的定制芯片业务年化收入运行率超过25 billion美元，首席执行官Andy Jassy表示该公司计划从2027年后期开始向外部客户销售Trainium AI芯片。 与此同时，在首席执行官Jensen Huang短暂被解职又复职之后，Nvidia正面临来自议员和联邦监管机构的日益严格的审查。"
+      "summary": "Jake Lerch explains three distinct ways investors can participate in AI chip spending without purchasing Nvidia stock, comparing the supply chain to a home renovation involving an architect, contractor, and software maker. Broadcom designs custom accelerators and networking equipment, reporting $16.7 billion in AI semiconductor revenue in its third fiscal quarter of 2026, though it faces high upfront costs. TSMC operates as a foundry manufacturing chips for others, posting $46.72 billion in U. S. dollar revenue in Q3 2026, with 79% coming from advanced processes from 7 nanometers down. Cadence Design Systems supplies chip design and verification tools, registering $1.63 billion in total revenue in Q3 2026 compared to $1.34 billion a year earlier. Each company occupies a different stage of a chip project, responding differently to identical customer spending decisions.",
+      "summary_zh": "Jake Lerch介绍了在不买入英伟达股票的情况下参与AI芯片投资的三种途径，将供应链比作涉及建筑师、承包商和软件制造商的房屋装修。 博通设计定制加速器并供应网络设备，其2026财年第三季度AI半导体营收达到$16.7 billion，但面临高昂的前期成本。 台积电运营代工业务为其他公司制造芯片，2026年第三季度报告的美元营收为$46.72 billion，其中79%的晶圆收入来自7纳米及更先进的制造工艺。 楷登电子供应复杂的芯片设计与验证工具，2026年第三季度的公司总营收为$1.63 billion，而上年同期为$1.34 billion。 这三家公司处于芯片项目的不同阶段，对相同的客户支出决策会作出不同的反应。"
     },
     {
       "date": "2026.12.05",
-      "published_at": "2026-12-05T02:40:58+09:00",
-      "headline": "Musk Says Tesla’s AI5 Chip “Hopefully Reaches Volume Production in Q2 Next Year.” Optimus Gets It First",
-      "source": "TIKR.com",
-      "url": "https://www.tikr.com/blog/musk-says-teslas-ai5-chip-hopefully-reaches-volume-production-in-q2-next-year-optimus-gets-it-first?ref=yahoofinance&tlnk=yf-261204-4g7q4rj6",
+      "published_at": "2026-12-05T05:01:09+09:00",
+      "headline": "Why Is Nvidia (NASDAQ:NVDA) Stock Plunging Today? SEC Filing Delay Fears Deepen AI Sell-Off",
+      "source": "Stocks Down Under",
+      "url": "https://stocksdownunder.com/nvidia-stock-falling-today-sec-filing-delay/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Tesla CEO Elon Musk announced at the annual meeting on December 3 that the AI5 chip should reach volume production in the second quarter of 2027, with Optimus robots receiving it first. Taiwan Semiconductor Manufacturing and Samsung Electronics are building the AI5 chip, with Samsung's Texas fab producing it under a contract running through 2033. Musk noted that scaling Optimus manufacturing is at least 10 times harder than designing it. Tesla's R&D expenses jumped 69% year over year in the third quarter of 2026 to $2.8 billion, while Tesla trades at 199x forward earnings.",
-      "summary_zh": "Tesla首席执行官Elon Musk在12月3日的年度会议上宣布，AI5芯片有望在2027年第二季度实现量产，Optimus机器人将首批搭载该芯片。 Taiwan Semiconductor Manufacturing和Samsung Electronics正在制造AI5芯片，其中Samsung的德克萨斯州工厂根据一项延续至2033年的合同进行生产。 Musk指出，扩大Optimus的制造规模比设计它难至少10倍。 Tesla 2026年第三季度的研发费用较去年同期跃升69%至2.8 billion美元，同时Tesla的远期市盈率为199倍。"
+      "summary": "Nvidia shares dropped 7.44% to US$139.37 on Friday, December 4, touching an intraday low of US$136.51 following reports that the semiconductor giant was expected to miss its quarterly regulatory filing deadline for Form 10-Q with the SEC. Executive Vice President and CFO Colette Kress noted the company was conducting additional reviews of its risk disclosures. This decline coincided with a broader AI stock sell-off sparked by reports from The Wall Street Journal that OpenAI ended November with an annualized revenue run rate of approximately US$50 billion, about 20% below its internal fourth-quarter target. Additional pressure came after a congressional hearing where CEO Jensen Huang faced questions regarding export practices to China. Despite these concerns, Nvidia reported strong fiscal third-quarter results, with revenue up 103% year-on-year to US$115.8 billion and data centre revenue surging 110% to US$107.6 billion, while forecasting fourth-quarter revenue of US$130 billion.",
+      "summary_zh": "12月4日周五，英伟达股价下跌7.44%至US$139.37，盘中触及US$136.51的低点，此前有报道称这家半导体巨头预计将错过向美国证券交易委员会提交季度10-Q表格监管文件的截止日期。 执行副总裁兼CFO科莱特·克雷斯此前指出，公司正在对其风险披露进行额外审查。 此次下跌恰逢更广泛的AI股票抛售潮，此前《华尔街日报》报道称，OpenAI 11月底的年化营收运行率约为US$50 billion，比其第四季度内部目标低约20%。 CEO黄仁勋在国会听证会上就对华出口惯例接受质询后，也带来了进一步压力。 尽管存在这些担忧，英伟达仍公布了强劲的财年第三季度业绩，营收同比增长103%达到US$115.8 billion，数据中心营收激增110%至US$107.6 billion，并预计第四季度营收为US$130 billion。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T04:32:42+09:00",
+      "headline": "Raymond James Picks 2 Stocks With Nearly 50% Upside",
+      "source": "TradingView",
+      "url": "https://www.tradingview.com/news/gurufocus:17163e91c094b:0-raymond-james-picks-2-stocks-with-nearly-50-upside/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Raymond James Chief Investment Officer Larry Adam believes underlying economic fundamentals remain healthy despite inflation and elevated borrowing costs, and his firm has identified two stocks with nearly 50% upside that do not rely on AI spending. Array Digital Infrastructure operates over 4,400 wireless communications towers, with third-quarter tower operating revenue jumping 14% year over year to $53.9 million. Analyst Ric Prentiss maintains a Strong Buy rating and a $45 price target, pointing to potential wireless spectrum sales and SpaceX connectivity opportunities. Meanwhile, financial services giant Charles Schwab reported record third-quarter revenue of $7.2 billion, up 17% year over year, with adjusted earnings per share surging 29% to $1.69. Analyst Patrick O'Shaughnessy maintains a Strong Buy rating and a $135 price target, driven by interest rates, expanding lending, and customer growth.",
+      "summary_zh": "雷蒙詹姆士首席投资官拉里·亚当认为，尽管存在通胀和高借贷成本，宏观经济基本面依然健康，并且其公司已锁定两只具备近50%上涨潜力且不依赖AI支出的股票。 Array Digital Infrastructure运营着4400多座无线通信塔，第三季度铁塔运营收入同比增长14%达到$53.9 million。 分析师里克·普伦蒂斯维持强力买入评级和$45的目标价，指出潜在的无线频谱销售和SpaceX连接机遇。 同时，金融服务巨头嘉信理财公布第三季度创纪录的营收$7.2 billion，同比增长17%，调整后每股收益激增29%至$1.69。 分析师帕特里克·奥肖内西维持强力买入评级和$135的目标价，主要受利率、不断扩大的借贷业务和客户增长驱动。"
     },
     {
       "date": "2026.12.05",
@@ -45,8 +56,19 @@
       "url": "https://ca.finance.yahoo.com/news/amd-shares-slide-8-openai-172700311.html",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Advanced Micro Devices shares dropped 8% to $452.73 in midday trading on December 4 amid a broader sector selloff triggered by concerns over artificial intelligence spending. The decline followed a report indicating that OpenAI's annualized revenue stalled near $50 billion, about 20% below its internal fourth-quarter target. OpenAI is a major customer for AMD's Helios rack systems and Instinct GPUs. The selloff also affected Nvidia, which fell approximately 8% and faced Senate questioning over chip export controls, alongside Broadcom and Micron Technology. Additionally, an unexpected decline in November payrolls and potential Federal Reserve rate increases weighed on technology stocks.",
-      "summary_zh": "受对人工智能支出担忧引发的更广泛行业抛售影响，Advanced Micro Devices公司的股价在12月4日盘中交易中下跌8%，至452.73美元。 此前有报道称，OpenAI的年化收入停滞在近50 billion美元左右，比其第四季度内部目标低约20%。 OpenAI是AMD的Helios机架系统和Instinct GPU的重要客户。 此次抛售也波及了Nvidia（下跌约8%并面临参议院关于芯片出口管制的质询）、Broadcom和Micron Technology。 此外，11月非农就业人数的意外下降以及Federal Reserve可能加息的预期也对科技股造成了压力。"
+      "summary": "Advanced Micro Devices shares fell 8% to $452.73 on December 4 as AI spending concerns triggered a broader sector selloff, following a report that OpenAI's annualized revenue stalled near $50 billion, about 20% below its fourth-quarter target. OpenAI is a key customer for AMD's Helios rack systems and Instinct GPUs. The selloff extended across the semiconductor industry, with Nvidia dropping about 8% and Broadcom and Micron Technology facing pressure. Nvidia also faced scrutiny following Senate questioning over chip export controls. Additionally, macroeconomic factors including an unexpected decline in November November payrolls and an OECD forecast indicating potential Federal Reserve interest rate increases weighed on technology stocks. AMD's decline erased much of its 7.1% gain from the previous day following a partnership announcement with Alphabet's Waymo.",
+      "summary_zh": "12月4日，超威半导体公司股价下跌8%至$452.73，引发了更广泛的板块抛售潮，此前有报道称OpenAI的年化营收停滞在近$50 billion左右，比其第四季度目标低约20%。 OpenAI是AMD海利欧斯机架系统和Instinct图形处理单元的重要客户。 抛售潮波及整个半导体行业，英伟达下跌约8%，博通和美光科技也面临压力。 英伟达还因参议院对芯片出口管制的质询而面临审查。 此外，宏观经济因素（包括11月非农就业人数意外下降以及经合组织预测美联储可能继续加息）也对科技股造成了压力。 AMD的下跌抹去了前一天因宣布与Alphabet旗下Waymo达成合作而带来的7.1%涨幅中的大部分。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T02:12:00+09:00",
+      "headline": "Alphabet (GOOGL) Stock Quotes, Company News And Chart Analysis",
+      "source": "Investor's Business Daily",
+      "url": "https://www.investors.com/news/technology/alphabet-googl-stock-quotes-company-news-google-stock-chart-analysis/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Alphabet released a personal artificial intelligence agent featuring Google's Gemini tasks, positioning it as a direct challenger to Meta Platforms' Muse in the consumer space. This development highlights the ongoing competitive landscape among major technology companies in the artificial intelligence sector.",
+      "summary_zh": "Alphabet发布了一款搭载谷歌Gemini任务的个人人工智能代理，将其定位为消费领域对Meta Platforms的Muse的直接挑战者。 这一进展凸显了各大科技公司在人工智能领域持续激烈的竞争格局。"
     },
     {
       "date": "2026.12.05",
@@ -56,19 +78,8 @@
       "url": "https://247wallst.com/investing/2026/12/04/elon-musks-terafab-talked-to-intel-about-making-tesla-ai-chips-this-week-today-intel-is-falling-7-as-openais-revenue-report-hits-chip-stocks/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Intel shares fell 7% to $58.81 in morning trading amid a broader semiconductor selloff triggered by a report that OpenAI's annualized revenue ended November at $50 billion, short of its internal Q4 2026 target. Reports indicated that Elon Musk's Terafab project held unconfirmed talks with Intel about manufacturing Tesla AI chips if Terafab's schedule slips. Intel's CFO noted that its custom silicon business grew from a $200 million run rate to over $5 billion, with over $50 billion in cash and $15 billion in revolver capacity. Meanwhile, AMD and NVIDIA both fell 8% as they carry more direct exposure to OpenAI.",
-      "summary_zh": "在有报道称OpenAI截至11月的年化收入为50 billion美元、未达到2026年第四季度内部目标并引发半导体行业普遍抛售之际，Intel股价在早盘交易中下跌7%至58.81美元。 有报道指出，Elon Musk的Terafab项目曾与Intel就如果Terafab进度延误时代工Tesla AI芯片进行过未被证实的会谈。 Intel首席财务官指出，其定制硅业务的运行率从200 million美元增长至超过5 billion美元，公司拥有超过50 billion美元现金及15 billion美元的循环信贷额度。 与此同时，AMD和NVIDIA由于对OpenAI的敞口更大，均下跌了8%。"
-    },
-    {
-      "date": "2026.12.05",
-      "published_at": "2026-12-05T00:14:41+09:00",
-      "headline": "Musk Sees Optimus as “Probably 80% of Tesla’s Revenue.” Its Fremont Line Is Built for 1 Million a Year",
-      "source": "TIKR.com",
-      "url": "https://www.tikr.com/blog/musk-sees-optimus-as-probably-80-of-teslas-revenue-its-fremont-line-is-built-for-1-million-a-year?",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Tesla CEO Elon Musk stated at the annual meeting on December 3 that Optimus could eventually represent about 80% of Tesla's revenue, with Cybercab at 15% and everything else at 5%. Tesla announced that the Optimus production line at its Fremont factory is installed and commissioned with a capacity of 1 million robots per year, while a Texas plant targeting 10 million a year is in progress. Optimus currently generates no revenue, while analysts estimate Tesla's 2028 revenue at $145 billion. Tesla trades at 199x forward earnings, with management guiding capital spending near $20 billion for 2026.",
-      "summary_zh": "Tesla首席执行官Elon Musk在12月3日的年度会议上表示，长远来看Optimus最终可能占到Tesla收入的约80%，Cybercab占约15%，其余占5%。 Tesla宣布其Fremont工厂的Optimus生产线已安装并投入调试，年产能达1 million台机器人，同时一座目标年产10 million台的德克萨斯州工厂正在建设中。 Optimus目前尚未产生收入，而分析师预计Tesla 2028年的收入为145 billion美元。 Tesla的远期市盈率为199倍，管理层预计2026年的资本支出约为20 billion美元。"
+      "summary": "Intel shares fell 7% to $58.81 amid a broader chip stock selloff triggered by an OpenAI revenue report. Reports indicated that Tesla CEO Elon Musk's chip project, Terafab, held talks with Intel about manufacturing Tesla AI chips if Terafab's deadlines slip, though the talks remain unconfirmed. Intel CFO noted custom silicon revenue grew to over $5 billion and the company holds over $50 billion in cash. Meanwhile, peers AMD and NVIDIA dropped 8%, carrying heavier direct exposure to OpenAI than Intel, whose data center business leans more on server CPUs with demand exceeding supply.",
+      "summary_zh": "受OpenAI营收报告引发的芯片股抛售潮影响，英特尔股价下跌7%至$58.81。 报道称特斯拉CEO埃隆·马斯克旗下的芯片项目Terafab曾与英特尔讨论在其代工厂制造特斯拉AI芯片以防进度延误，但双方尚未证实该会谈。 英特尔首席财务官指出其定制硅业务规模已超过$$5 billion，公司拥有超过$$50 billion现金。 与此同时，同行AMD和NVIDIA均下跌8%，它们对OpenAI的直接敞口大于英特尔，而英特尔的数据中心业务更依赖服务器CPU，且需求持续超过供应。"
     },
     {
       "date": "2026.12.04",
@@ -78,8 +89,8 @@
       "url": "https://247wallst.com/investing/2026/12/04/3-semiconductor-stocks-3-different-opportunities-micron-sandisk-and-intel/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Semiconductor stocks including Micron Technology, SanDisk, and Intel experienced strong gains in 2026, driven by memory and computing power, followed by a November correction. Wall Street price targets imply significant upside for each. Micron closed fiscal 2026 with revenue of $133.188 billion, up 256.3%, and CEO Sanjay Mehrotra reported record results alongside expected stronger fiscal 2027 performance. Micron aims for $1,400 supported by HBM pricing increases and committed shipments, while SanDisk operates as an AI storage company with data center revenue at $4.80 billion and growing NAND bit demand. Intel saw Data Center and AI revenue rise 78%, with CEO Lip-Bu Tan prioritizing Xeon supply. However, management expects the 2027 PC market to contract by roughly 10% in units, adding execution risk.",
-      "summary_zh": "受内存和计算能力股票推动，美光科技、闪迪和英特尔在2026年实现大幅上涨，随后在11月经历回调。 华尔街目标价显示三者皆具上涨潜力。 美光2026财年营收达到$133.188 billion，同比增长256.3%，CEO Sanjay Mehrotra预计2027财年表现更强。 美光依托HBM定价上涨和已承诺出货量支撑目标价$1,400；闪迪作为AI存储公司，数据中心营收达到$4.80 billion，NAND比特需求持续增长；英特尔数据中心与AI营收增长78%，CEO Lip-Bu Tan将优先解决至强系列供应。 不过，管理层预计2027年PC市场出货量将萎缩约10%，这增加了执行风险。"
+      "summary": "Memory and computing power stocks experienced gains in 2026, though November brought a correction with Micron falling 15.86% and SanDisk dropping 36%, while Intel rose 53.63%. Analysts hold average price targets of $1,503.02 for Micron, $238.92 for SanDisk, and $89.21 for Intel. Micron closed fiscal 2026 with revenue of $133.188 billion, up 256.3%, supported by HBM demand and committed shipments. SanDisk's Data Center revenue reached $4.80 billion, up 61% sequentially. Intel reported Data Center and AI revenue rose 78% last quarter, with management prioritizing Xeon supply and expecting 2027 PC market units to contract by roughly 10%.",
+      "summary_zh": "存储和计算力股票在2026年录得涨幅，但11月迎来回调，美光科技下跌15.86%，闪迪下跌36%，而英特尔上涨53.63%。 分析师对美光、闪迪和英特尔的平均目标价分别为$1,503.02、$238.92和$89.21。 美光2026财年营收达到$133.188 billion，同比增长256.3%，得益于HBM需求和已承诺的出货量。 闪迪的数据中心营收达到$4.80 billion，环比增长61%。 英特尔报告上季度数据中心和AI营收增长78%，管理层正优先保障至强系列产品供应，并预计2027年PC市场出货量将萎缩约10%。"
     },
     {
       "date": "2026.12.04",
@@ -89,8 +100,8 @@
       "url": "https://investorplace.com/market360/top-5-stocks-for-2027/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "The stock market is undergoing a rotation as artificial intelligence remains a dominant story but investors become more selective. Institutional money managers are shifting funds into sectors such as energy, healthcare, infrastructure, and parts of technology where earnings are improving and buying pressure builds, making diversification important for 2027. To identify strong investments, a system called Stock Grader evaluates stocks using eight fundamental factors and one quantitative factor, assigning letter grades from A to F. Stocks with A and B grades possess strong fundamentals and buying pressure. Five top stocks rated A or B across diverse economic corners have been selected for 2027 to help investors look beyond familiar AI names.",
-      "summary_zh": "随着人工智能持续成为焦点但投资者变得更为挑剔，股票市场正在经历板块轮动。 机构资金正流向能源、医疗保健、基础设施以及部分科技板块中盈利改善、买盘增加的企业，这使得多元化在2027年显得尤为重要。 为了识别优质投资，名为Stock Grader的系统通过八个基本面因素和一个量化因素评估股票，并给出从A到F的评级。 获得A和B评级的股票具备强劲的基本面和买盘压力。 精选出的五只评级为A或B的股票横跨多个经济领域，旨在帮助投资者将目光投向熟悉的AI大盘股之外。"
+      "summary": "The stock market is undergoing a rotation as artificial intelligence market leaders face momentum challenges and investors shift focus toward energy, healthcare, infrastructure, and select technology sectors. Institutional money managers move funds when sectors become expensive or earnings growth slows, making diversification crucial for 2027. Using the Stock Grader system, which evaluates eight fundamental factors and one quantitative factor for institutional buying pressure, top-rated A and B stocks are identified across diverse industries. With the AI boom evolving, five top stocks operating in advanced semiconductor manufacturing, healthcare, energy refining, and infrastructure have been selected for compelling opportunities heading into the new year.",
+      "summary_zh": "随着人工智能市场领头羊面临动能挑战，投资者将注意力转向能源、医疗健康、基础设施及部分科技板块，股市正在经历板块轮动。 当板块估值变得昂贵或盈利增长放缓时，机构资金经理会转移资金，这使得多元化配置在2027年显得至关重要。 通过评估八个基本面因素和一个衡量机构买盘压力的量化因素的“Stock Grader”系统，各类优质A级和B级股票得以被识别。 随着AI热潮的演变，涵盖先进半导体制造、医疗健康、能源炼制和基础设施领域的五只顶级股票已被选出，为迎接新年提供极具吸引力的机遇。"
     },
     {
       "date": "2026.12.05",
@@ -100,8 +111,19 @@
       "url": "https://www.gaitame.com/media/entry/2026/12/05/002510",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "日経平均株価は大幅反落し、前場の買い一巡後に急失速して後場も下げ足を速めた。 直近2日間のレンジ推移を否定する長い陰線を形成し、一目均衡表の基準線や25日移動平均線を下回って6万円を割り込んで終了した。 RSIは59.4％から67.3％へ上昇した。 今週は11月11日の戻り高値を更新し、早期の調整一巡に期待がかかるが、当面は下値として10日移動平均線やマド埋め水準を意識する動きが想定される。 上値の焦点は200日移動平均線を超えられるかであり、各種心理的節目や移動平均線が上値・下値のメドとして挙げられている。",
-      "summary_zh": "日经平均股价大幅回落，早盘买盘消退后急剧跳水，午盘跌势进一步加快。 盘面形成了否定近期两日盘整区间的长阴线，收盘跌破一目均衡表的基准线和25日移动平均线，失守6万点大关。 9日RSI从59.4%升至67.3%。 本周虽曾刷新11月11日的高点，市场期待调整早日结束，但预计短期内下行将考验10日移动平均线及填补缺口水平。 上方的焦点在于能否突破200日移动平均线，同时多项心理关口和移动平均线被视为上行与下行的参考目标。"
+      "summary": "日経平均株価は大幅反落となり、前場序盤で買いが一巡した後に急失速し、後場も一段安となった。 直近2日間のレンジ推移を否定する長い陰線を形成し、一目均衡表の基準線や25日移動平均線を下回って6万円を割り込んで終えた。 RSI（9日）は59.4％から67.3％に上昇し、下向きの25日移動平均線に押し戻される動きとなった。 今週は11/11の戻り高値を更新したものの、目先的にも下押す動きが想定され、当面は200日移動平均線を超えられるかが焦点となる。",
+      "summary_zh": "日盘日经平均股价大幅反弹回落，早盘初段买盘告一段落后急剧失速，午盘后进一步下跌并扩大跌幅。 行情形成否定最近两天区间走势的长阴线，收盘跌破一目均衡表基准线与25日移动平均线，跌破6万点整数关口。 9日RSI从59.4%升至67.3%，走势被向下倾斜的25日移动平均线压回。 本周虽曾刷新11月11日的高点，但短期预计将持续下行压力，能否突破200日移动平均线成为当下的焦点。"
+    },
+    {
+      "date": "2026.12.04",
+      "published_at": "2026-12-04T16:11:41+09:00",
+      "headline": "本日の注目個別銘柄：Fスターズ、Sansan、ソフトバンクGなど",
+      "source": "株探",
+      "url": "https://s.kabutan.jp/news/n202612041181/",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "本日の東京市場では、米国家安全保障局などが次世代型の耐量子計算機暗号への切り替えを求めたことを受け、Fスターズなどの関連銘柄に関心が向かった。 安藤ハザマは27年3月期業績予想の下方修正と発電所防潮堤工事の不具合に伴う約160億円の追加費用発生を発表し大幅反落。 内田洋行は第1四半期営業利益が前年同期比5.5％増となり、大型案件獲得で利益率が高まった。 TBSHDは上場5銘柄の売却益約335億円計上に伴い純利益予想を上方修正した。",
+      "summary_zh": "在当天的东京股市中，受美国国家安全局等机构要求尽早切换至下一代抗量子计算机密码的技术影响，F Stars等相关概念股受到市场关注。 安藤狭间宣布下调2027年3月期业绩预期，并因发电厂防波堤工程出现缺陷产生约160亿日元追加费用而大幅下跌。 内田洋行公布的第一季度营业利润同比增长5.5%，因获得大型项目而提升了利润率。 TBS HD因出售5家上市公司股票将计入约335亿日元出售收益，上调了纯利润预期。"
     },
     {
       "date": "2026.12.04",
@@ -111,85 +133,63 @@
       "url": "https://finance.yahoo.co.jp/news/detail/d515a41f78625609b6b588d5cb28add858172f17",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "12月4日に調査機関が投資判断を最上位に継続し、目標株価を引き上げた主な銘柄として、ハウス食品グループ本社、ニチバン、大塚ホールディングス、大塚商会、リクルートホールディングス、日本郵政、ソニーグループ、ニフコ、伊藤忠商事、クレディセゾン、三井不動産、三菱地所、小田急電鉄、日本電信電話、関西電力、東宝、カプコン、コナミグループが挙げられている。 各社の目標株価はいずれも増額修正されており、ゴールドマン・サックス証券、JPモルガン証券、UBS証券、野村證券、みずほ証券、岡三証券、岩井コスモ証券、大和証券、東海東京証券などの調査機関による評価が示されている。",
-      "summary_zh": "12月4日，多家研究机构维持对特定股票的最高投资评级并上调其目标价，其中包括好侍食品集团、ニチバン、大冢控股、大冢商会、瑞可利控股、日本邮政、索尼集团、尼夫科、伊藤忠商事、Credit Saison、三井不动产、三菱地所、小田急电铁、日本电信电话、关西电力、东宝、卡普空以及科乐美集团。 各公司的目标价均获调高，体现了高盛证券、摩根大通证券、瑞银证券、野村证券、瑞穗证券、冈三证券、岩井日星证券、大和证券及东海东京证券等研究机构的评估结果。"
-    },
-    {
-      "date": "2026.12.04",
-      "published_at": "2026-12-04T15:32:16+09:00",
-      "headline": "日経平均4日大引け＝7日ぶり反落、1665円安の5万9944円",
-      "source": "株探",
-      "url": "https://s.kabutan.jp/news/n202612041055/",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "4日の日経平均株価は前日比1665.17円安の5万9944.73円となり、7営業日ぶりに反落して取引を終えた。 東証プライム市場では値下がり銘柄数が961となり、値上がり銘柄数の548を大幅に上回った。 日経平均へのマイナス寄与度トップはアドバンテストで373.24円押し下げ、次いで東京エレクトロン、ソフトバンクグループ、TDK、イビデンが続いた。 プラス寄与度トップはコナミグループで14.50円押し上げ、野村総合研究所、トレンドマイクロ、ベイカレント、富士通がそれに続いた。 33業種中では水産・農林業など7業種が値上がりし、非鉄金属や電気機器などが値下がり上位となった。",
-      "summary_zh": "4日日经平均股价较前一日下跌1665.17点，报59944.73点，结束了连续7个交易日的上涨势头。 东证主板市场下跌股票达961只，远超548只的上涨股票数。 对日经平均指数下拉作用最大的是爱德万测试，拉低373.24点，其次是东京电子、软银集团、TDK和揖斐电。 对指数贡献正向最大的是科乐美集团，拉高14.50点，随后是野村综合研究所、趋势科技、BayCurrent和富士通。 在33个行业板块中，水产农林业等7个板块上涨，非铁金属和电气设备等板块跌幅居前。"
+      "summary": "12月4日に調査機関が投資判断を最上位で継続し、目標株価を引き上げた銘柄として、ハウス食品グループ本社、ニチバン、大塚ホールディングス、大塚商会、リクルートホールディングス、日本郵政、ソニーグループ、ニフコ、伊藤忠商事、クレディセゾン、三井不動産、三菱地所、小田急電鉄、日本電信電話、関西電力、東宝、カプコン、コナミグループの18銘柄がまとめられた。",
+      "summary_zh": "12月4日，调查机构维持最高投资评级并上调目标价的股票包括：好侍食品集团、ニチバン、大冢控股、大冢商会、瑞可利控股、日本邮政、索尼集团、尼夫科、伊藤忠商事、Credit Saison、三井不动产、三菱地所、小田急电铁、日本电信电话、关西电力、东宝、卡普空以及科乐美集团等共计18只股票。"
     },
     {
       "date": "2026.12.05",
-      "published_at": "2026-12-05T01:32:59+09:00",
-      "headline": "Japanese Yen: Intervention risk limits losses against US Dollar - OCBC",
+      "published_at": "2026-12-05T05:49:55+09:00",
+      "headline": "Peak Dollar: You Know What Comes Next (NYSEARCA:GLD)",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4974975-peak-dollar-you-know-what-comes-next",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "While everyone is looking at the AI trade, a lot of investors are overlooking the stellar year the dollar has had, up roughly 6% in 2026. The dollar is gaining strength as the Fed has been hiking rates, according to the thesis summary. The author states they have no stock, option, or similar derivative position in any of the companies mentioned and no plans to initiate such positions within the next 72 hours, writing the article to express their own opinions without receiving compensation other than from Seeking Alpha.",
+      "summary_zh": "在所有人都在关注人工智能交易的同时，许多投资者忽视了美元在2026年表现强劲的一年，涨幅约为6%。 根据论点摘要，随着美联储一直在加息，美元正在走强。 作者声明其在提及的公司中没有任何股票、期权或类似的衍生品头寸，也计划在未来72小时内不建立此类头寸，撰写本文仅为表达个人观点，且未除Seeking Alpha之外获得任何报酬。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T01:53:01+09:00",
+      "headline": "Japanese Yen losses against US Dollar remain capped by intervention risk - OCBC",
       "source": "www.tmgm.com",
-      "url": "https://www.tmgm.com/en-in/analysis/market-news/article/japanese-yen-intervention-risk-limits-losses-against-us-dollar-ocbc-202612041628",
+      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/japanese-yen-intervention-risk-limits-losses-against-us-dollar-ocbc-202612041628",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Intervention risk for the Japanese Yen is expected to increase significantly if the US Dollar reaches 162-163, according to OCBC FX Strategist Sim Moh Siong. OCBC forecasts a gradual Yen recovery in 2027, supported by further Bank of Japan tightening and improving capital flows. US Treasury Secretary Scott Bessent and Japanese Finance Minister Satsuki Katayama recently reaffirmed close coordination and vigilance over foreign exchange markets, pulling USD/JPY back below 161. Japan has previously conducted two major rounds of intervention this year, spending JPY11.7tn in April and May and JPY1,540bn in late July and early August, equivalent to roughly USD73bn and USD96bn respectively. Official reserve assets stood at USD1.18tn at the end of October.",
-      "summary_zh": "根据OCBC外汇战略家Sim Moh Siong的说法，如果美元兑日元达到162-163，日元干预风险预计将急剧上升。 在进一步收紧日本银行政策和改善资本流动的支持下，OCBC预测日元将在2027年逐渐回升。 美国财政部长斯科特·贝森特和日本财务大臣片山皋月最近重申了对外汇市场的密切协调与警惕，将美元兑日元拉回161以下。 日本今年已经实施了两轮主要干预，4月和5月花费11.7万亿日元购买日元，7月下旬至8月上旬花费了创纪录的15.4万亿日元，分别相当于约730亿美元和960亿美元。 截至10月底，官方储备资产为1.18万亿美元。"
-    },
-    {
-      "date": "2026.12.05",
-      "published_at": "2026-12-05T01:32:44+09:00",
-      "headline": "Stock Market Today, December 4, 2026: OpenAI Slowdown Hits Tech as Jobs Report Lowers Yields",
-      "source": "Eurasia Business News",
-      "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "U. S. stocks declined on Friday, December 4, 2026, with the Nasdaq Composite dropping about 2% and the S&P 500 falling 1%, pressured by a report that OpenAI is lagging its internal revenue targets. The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal outlook, due to the lackluster debut of its GPT-6.2 model. Semiconductor and memory stocks like Nvidia, AMD, Micron, and Sandisk suffered the most. Meanwhile, the Labor Department announced the U. S. lost 6,000 jobs in November, and the unemployment rate slipped to 4.0%. Treasury yields fell, with the 10-year yield dropping 10 basis points to 5.04%. Oil prices extended declines, Bitcoin traded near $51,155.84, and spot gold was near $3,718.94 an ounce.",
-      "summary_zh": "美国股市在2026年12月4日星期五下跌，纳斯达克综合指数下跌约2%，标普500指数下跌1%，受到OpenAI内部营收目标落后报道的打压。 据《华尔街日报》报道，由于GPT-6.2模型首次亮相表现平平，OpenAI在11月底结束时的年化收入约为500亿美元，比其内部预期低近20%。 英伟达、AMD、美光和闪存等半导体和内存股受创最重。 同时，劳工部宣布美国11月失去6,000个工作岗位，失业率降至4.0%。 美国国债收益率下降，10年期收益率下跌10个基点至5.04%。 油价延续跌势，比特币交易价格接近51,155.84美元，现货黄金价格接近每盎司3,718.94美元。"
+      "summary": "At 162–163 against the Japanese Yen, the US Dollar would face a sharply higher risk of intervention, according to OCBC FX Strategist Sim Moh Siong. Further Bank of Japan tightening and improving capital flows underpin the bank’s forecast for a gradual Yen recovery in 2027. Japan spent JPY11.7tn buying yen in April and May, followed by a record JPY15.4tn in late July and early August, equivalent to roughly USD73bn and USD96bn respectively. Official reserve assets stood at USD1.18tn at end-October, including USD985bn in foreign-currency reserves.",
+      "summary_zh": "华侨银行外汇策略师沈茂雄表示，美元兑日元若处于162至163区间，将面临急剧上升的干预风险。 日本央行进一步收紧货币政策和不断改善的资本流动，支撑了该行对日元在2027年逐渐回升的预测。 日本在4月和5月花费了1.17万亿日元买入日元，随后在7月下旬和8月上旬创下1.54万亿日元的纪录，分别相当于约730亿美元和960亿美元。 截至10月底，官方储备资产为1.18万亿美元，其中包括9850亿美元的外汇储备。"
     },
     {
       "date": "2026.12.04",
-      "published_at": "2026-12-04T23:49:33+09:00",
-      "headline": "Dollar drops after jobs report but still up for the week",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-heads-sixth-weekly-gain-021529818.html",
+      "published_at": "2026-12-04T23:21:33+09:00",
+      "headline": "Top Economist: Bitcoin’s Digital Gold Narrative Takes Another Hit",
+      "source": "TradingView",
+      "url": "https://www.tradingview.com/news/u_today:928a229be094b:0-top-economist-bitcoin-s-digital-gold-narrative-takes-another-hit/",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "The US dollar fell on Friday after a soft US payrolls report dampened expectations for Federal Reserve rate hikes next year, though it remained on track for a sixth straight weekly gain. The Labor Department reported nonfarm payrolls dropped by 6,000 jobs last month, while October's increase was revised down to 144,000. Annex Wealth Management chief economic strategist Brian Jacobsen noted the jobs report was a big swing and a miss. Meanwhile, the University of Michigan's Consumer Sentiment Index increased to 55.7 this month from 51.5 in November. The dollar index fell 0.17% to 104.91, and the euro rose 0.1% to $1.0828. Against the Japanese yen, the dollar weakened 0.12% to 160.68, remaining past the 160 intervention trigger level.",
-      "summary_zh": "由于疲软的美国非农就业报告削弱了对美联储明年加息的预期，美元在周五下跌，不过仍有望实现连续第六周上涨。 劳工部报告称，上个月非农就业岗位减少了6,000个，同时10月份的增加人数被向下修正至144,000人。 Annex Wealth Management首席经济策略师布莱恩·雅各布森指出，这份就业报告是一个巨大的落差。 同时，密歇根大学的消费者信心指数从11月的51.5上升到本月的55.7。 美元指数下跌0.17%至104.91，欧元上涨0.1%至1.0828美元。 兑日元方面，美元走弱0.12%至160.68，仍维持在160这一被广泛视为干预触发水平上方。"
+      "summary": "Prominent economist Robin Brooks questioned Bitcoin's status as a hedge against currency debasement following a cryptocurrency market crash that saw Bitcoin decouple from precious metals. Brooks noted that gold, silver, and platinum held up well during Bitcoin's steep decline. He explained that the debasement trade involves buying assets to retain purchasing power amid excessive government borrowing and monetary easing, contrasting this with Bitcoin's capped supply of 21 million coins. Additionally, Brooks suggested that the Federal Reserve's monetary policy may be losing steam as a driver of gold prices, while estimating that a 10% increase in oil prices could lead to a 4% decline in the value of gold.",
+      "summary_zh": "知名经济学家罗宾·布鲁克斯在加密货币市场崩盘后，对比特币作为通货贬值对冲工具的地位提出了质疑，指出比特币与贵金属出现了脱钩。 布鲁克斯指出，在比特币急剧下跌期间，黄金、白银和铂金表现相对坚挺。 他解释说，贬值交易涉及在政府过度借贷、货币宽松和法币贬值预期下购买能够保持购买力的资产，这与比特币2100万枚上限的供应量形成了对比。 此外，布鲁克斯认为美联储的货币政策对金价的主导作用可能正在减弱，并估计油价上涨10%可能会导致黄金价格下跌4%。"
     },
     {
       "date": "2026.12.04",
-      "published_at": "2026-12-04T18:55:45+09:00",
-      "headline": "Gold Price Today: XAU/USD Below $3,700 Before NFP",
-      "source": "Mitrade",
-      "url": "https://www.mitrade.com/au/insights/commodity-analysis/gold-price/gold-price-below-3700-before-nfp",
+      "published_at": "2026-12-04T23:16:39+09:00",
+      "headline": "Weak November Jobs Report Fails to Shake Bets on December Fed Rate Hike",
+      "source": "bloomingbit",
+      "url": "https://en.bloomingbit.io/feed/news/125915",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Gold fell sharply on Friday, reversing part of Thursday's rally as investors reduced exposure ahead of the US employment report. Spot gold traded around US$3,645.16 at 5:31 pm AEDT, down approximately 2.3% according to Reuters, leaving bullion broadly unchanged for the week at that snapshot. US dollar strength and interest rate expectations served as headwinds, with the US dollar reaching a 21-month high during the session. Analysts noted that Thursday's advance coincided with a steep cryptocurrency sell-off and increased safe-haven demand. The Bureau of Labor Statistics scheduled the November employment report for Friday, December 4, at 8:30 am US Eastern Time, with US$3,600 identified as immediate support and US$3,680-US$3,700 as the recovery zone.",
-      "summary_zh": "黄金周五急剧下跌，回吐了周四部分涨幅，因投资者在美国就业报告公布前减少敞口。 根据路透社数据，澳洲东部夏令时间下午5点31分，现货金交易价格约为3,645.16美元，跌幅约2.3%，这使得金条在该时间点的周内表现大致持平。 美元走强和利率预期构成了阻力，美元在盘中触及21个月新高。 分析师指出，周四的上涨恰逢严重的加密货币抛售潮以及避险需求增加。 美国劳工统计局将11月就业报告安排在美国东部时间12月4日星期五上午8点30分发布，3,600美元被视为即时支撑位，3,680至3,700美元则是复苏区间。"
+      "summary": "U. S. nonfarm payrolls unexpectedly fell by 6,000 in November compared to an expected increase of 92,000, but interest-rate futures markets still overwhelmingly expect the Federal Reserve to raise its benchmark rate. According to CME FedWatch data, the probability of a 0.25 percentage-point rate increase at the December meeting stood at 92.6%, while the chance of a 0.50 percentage-point hike was 7.4% and a pause was 0%. Jeff Schulze, chief investment strategist at Franklin Templeton Institute, stated that one month of employment data is insufficient to determine the broader trend and maintained that the Fed is still expected to raise rates next week.",
+      "summary_zh": "美国11月非农就业人数意外减少6,000人，而市场此前预期增加92,000人，但利率期货市场仍压倒性地预期美联储将上调基准利率。 根据CME FedWatch的数据，美联储在12月会议上加息0.25个百分点的概率为92.6%，加息0.50个百分点的概率为7.4%，保持利率不变的概率为0%。 富兰克林邓普顿研究所首席投资策略师杰夫·舒尔茨表示，一个月的就业数据不足以判断总体趋势，并坚持认为尽管11月就业报告疲软，美联储下周仍预计会加息。"
     },
     {
       "date": "2026.12.04",
-      "published_at": "2026-12-04T15:13:32+09:00",
-      "headline": "Gold and Silver Price Forecast: Crypto Selloff Fuels Rally Before NFP",
-      "source": "FXEmpire",
-      "url": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-crypto-selloff-fuels-rally-before-nfp-1649690",
+      "published_at": "2026-12-04T18:34:55+09:00",
+      "headline": "Gold Price Forecast — XAU/USD ($3,630) $3,785 Upside Target on Hot JOLTS and 5% Yields",
+      "source": "TradingNEWS",
+      "url": "https://www.tradingnews.com/news/gold-xau-usd-stalls-at-3630-under-3700-as-yields-hit-5-3785-usd-target-still-in-play",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Gold and silver rose to two-week highs as money continued to filter out of cryptocurrency markets. On Thursday, the gold price gained 1.98% to close at $3,733 an ounce, and silver gained 3.15% to close at $45.89, supported by crypto safety concerns and a drop in WTI oil prices. On Thursday, the ISM services PMI increased to 55.8, while its employment sub-index dropped to 48.9, signaling contraction in services employment. Market participants awaited Friday's non-farm payrolls report to determine whether the metals up-leg would continue. Daily charts indicated spot gold needs to hold the $3,660 level and spot silver needs to hold the $44 level to maintain bullish short-term outlooks.",
-      "summary_zh": "随着资金持续流出加密货币市场，黄金和银价升至两周高点。 周四，受加密货币安全担忧以及WTI油价下跌的支撑，金价上涨1.98%至收盘每盎司3,733美元，银价上涨3.15%至45.89美元。 周四公布的ISM服务业PMI升至55.8，而其就业分项指数降至48.9，表明服务业就业出现收缩。 市场参与者等待周五的非农就业报告，以确定金属价格的上涨势头是否会持续。 日线图显示，现货黄金需要守住3,660美元关口，现货银需要守住44美元关口，才能维持短期看涨前景。"
-    },
-    {
-      "date": "2026.12.04",
-      "published_at": "2026-12-04T12:19:07+09:00",
-      "headline": "Market News Today Australia: Gold Reclaims US$3,700 as Bitcoin Crashes and Oil Slides",
-      "source": "Mitrade",
-      "url": "https://www.mitrade.com/au/insights/daily-market-outlook/news-today/market-news-today-australia-2026-12-04",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Global financial markets experienced significant volatility on Thursday as AI, quantum computing, and encryption security concerns triggered a crypto sell-off, while gold attracted safe-haven demand. Gold surged 2.07% to US$3,733.80 per ounce, reaching an intraday high of US$3,778. WTI crude oil slumped 3.52% to US$84.30 per barrel. Bitcoin plunged nearly 15% intraday before recovering towards US$53,000. The US Dollar Index extended its winning streak to six sessions, breaking above 105. Initial jobless claims fell to 181,000, the lowest since 1969, and November ISM Services PMI increased to 55.8. US non-farm payrolls are scheduled for release on Saturday, 5 December.",
-      "summary_zh": "周四全球金融市场经历显着波动，人工智能、量子计算和加密安全方面的担忧引发加密货币抛售，同时黄金吸引了避险需求。 黄金价格飙升2.07%，至每盎司3,733.80美元，盘中触及3,778美元的高点。 WTI原油下挫3.52%，至每桶84.30美元。 比特币盘中暴跌近15%，随后回升至53,000美元附近。 美元指数将连涨势头延长至第六个交易日，突破105。 初请失业金人数降至181,000人，创下1969年以来最低水平，11月ISM服务业PMI上升至55.8。 美国非农就业报告定于12月5日星期六公布。"
+      "summary": "Spot gold slipped to $3,629.57 after reaching a high of $3,668 following October job openings coming in at 7.739 million, which exceeded forecasts. Silver followed a similar path, peaking at $44.22 before declining to $43.41, while the ISM manufacturing index printed 55.4 and the 10-year Treasury yield climbed to 5.028%. The data drove the 10-year yield and the dollar higher, putting downward pressure on gold. Analysts noted that gold remains stuck in a range between $3,594 and $3,700 until upcoming payroll reports provide further direction, while overall, gold sits 35.1% below its all-time high of $5,595.46 reached on January 29.",
+      "summary_zh": "在10月职位空缺数达到773.9万个并超预期之后，现货黄金触及3,668美元的高点随后回落至3,629.57美元。 白银走势相似，盘中高见44.22美元后跌至43.41美元，同时ISM制造业指数录得55.4，10年期国债收益率攀升至5.028%。 这些数据推动10年期国债收益率和美元走高，对黄金构成下行压力。 分析师指出，在即将公布的就业报告打破僵局之前，黄金仍被困在3,594美元至3,700美元的区间内。 总体而言，当前金价较1月29日创下的5,595.46美元历史最高点低35.1%。"
     },
     {
       "date": "2026.12.04",
@@ -199,19 +199,19 @@
       "url": "https://finance.yahoo.com/markets/commodities/articles/gold-silver-prices-rebound-amid-021614798.html",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Precious metals rebounded amid a cryptocurrency crash, with spot gold rising 0.11% to trade at $3,735.65 an ounce and spot silver trading at $45.73 an ounce late Thursday. Bitcoin fell below $53,000. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting the shift to NIST post-quantum cryptography standards. Economist Peter Schiff stated that markets are acting rationally again, noting Bitcoin trades like a risk asset while precious metals trade like safe havens. Robin Brooks, Senior Fellow at the Brookings Institution, noted that recent gold selloffs were due to a Federal Reserve fear factor, which is fading as the AI scare subsides.",
-      "summary_zh": "在加密货币崩盘之际贵金属反弹，现货黄金周四深夜上涨0.11%至每盎司3,735.65美元，现货白银交易价格为每盎司45.73美元。 比特币跌破53,000美元。 亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI和甲骨文发表联合声明，支持加速转向NIST后量子密码学标准。 经济学家彼得·希夫表示市场终于恢复理性，指出比特币交易表现得像风险资产，而贵金属表现得像避险资产。 布鲁金斯学会高级研究员罗宾·布鲁克斯指出，近期黄金抛售是由美联储恐惧因素引起的，随着人工智能恐慌的消退，该恐惧因素正在消退。"
+      "summary": "Precious metals rebounded as Bitcoin prices fell below $53,000 late Thursday, prompting economist Peter Schiff to state that markets are acting rationally again by treating precious metals as safe havens and Bitcoin as a risk asset. Major tech companies released a joint statement supporting a shift to post-quantum cryptography standards, which stoked market fears and impacted crypto assets and related stocks. Robin Brooks of the Brookings Institution noted that gold's previous selloff was driven by Fed-related fears that are now fading. Meanwhile, Christopher Wong of Oversea-Chinese Banking Corp. suggested that eroding confidence in digital assets could prompt a rotation back to tangible assets like gold, land, and property.",
+      "summary_zh": "随着比特币价格在周四晚间跌破53,000美元，贵金属价格出现反弹，经济学家彼得·希夫表示市场再次表现理性，将贵金属视为避险资产而将比特币视为风险资产。 多家大型科技公司发表联合声明支持向后量子密码学标准过渡，这加剧了市场担忧并对加密资产及相关股票造成了冲击。 布鲁金斯学会高级研究员罗宾·布鲁克斯指出，黄金先前的抛售是由美联储相关担忧驱动的，而这些担忧目前正在消退。 同时，华侨银行策略师克里斯托弗·王暗示，对数字资产信心的侵蚀可能会促使资金回流至黄金、土地和房产等有形资产。"
     },
     {
       "date": "2026.12.04",
-      "published_at": "2026-12-04T07:26:00+09:00",
-      "headline": "Dollar Rises for Sixth Straight Session as Crypto Rout Lends Support; Fed Rate-Hike Bets Lift Index to 105",
-      "source": "BigGo Finance",
-      "url": "https://finance.biggo.com/news/6fd1b86e-4a52-4f70-9e74-72a76cc0bd8f",
+      "published_at": "2026-12-04T23:49:33+09:00",
+      "headline": "Dollar drops after jobs report but still up for the week",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-heads-sixth-weekly-gain-021529818.html",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "The dollar rose for a sixth consecutive session in New York foreign exchange trading on the 3rd, with the Dollar Index reaching 105.03, driven by expectations of a Federal Reserve rate hike and safe-haven buying from a cryptocurrency selloff where Bitcoin plunged nearly 14% and total market capitalization fell below $2 trillion. The dollar/yen pair fell 0.06% to 160.73 yen following discussions between Japanese Finance Minister Satsuki Katayama and U. S. Treasury Secretary Scott Bessent. The Dow Jones fell 0.20% to 51,156.87, while the Nasdaq rose 0.34% to 24,773.02, and the S&P 500 gained 0.06% to 7,405.98. Nvidia CEO Jensen Huang testified before the Senate Banking Committee on the 3rd. Spot gold ended 2.6% higher at $3,756 an ounce.",
-      "summary_zh": "由于对美联储加息的预期以及加密货币抛售引发的避险买盘，美元在纽约外汇交易中连续第六个交易日上涨，美元指数达到105.03，其中比特币暴跌近14%，总市值跌破$2 trillion。 日本财务大臣片山皋月与美国财政部部长斯科特·贝森特举行会谈后，美元兑日元汇率下跌0.06%至160.73日元。 道琼斯指数下跌0.20%至51,156.87点，纳斯达克指数上涨0.34%至24,773.02点，标普500指数上涨0.06%至7,405.98点。 英伟达首席执行官黄仁勋于3日出席参议院银行委员会听证会。 现货黄金收盘上涨2.6%至每盎司3,756美元。"
+      "summary": "The U. S. dollar fell on Friday after a soft payrolls report showed nonfarm payrolls dropped by 6,000 jobs in November while October was revised down to 144,000, though the currency remained on track for a sixth straight weekly advance. The dollar index decreased 0.17% to 104.91, while the euro rose 0.1% to $1.0828 and the dollar weakened 0.12% against the Japanese yen to 160.68. Brian Jacobsen of Annex Wealth Management stated that the negative payroll figure removes the argument for a 50 basis point rate hike. Additionally, the University of Michigan's Consumer Sentiment Index increased to 55.7 this month, and sources noted the Bank of Japan expects price pressures to intensify next year.",
+      "summary_zh": "在美国11月非农就业报告显示减少6,000个工作岗位且10月数据向下修正至144,000人之后，美元于周五下跌，但该货币仍有望创下连续第六周上涨的纪录。 美元指数下跌0.17%至104.91，欧元上涨0.1%至1.0828美元，美元兑日元走弱0.12%至160.68。 Annex Wealth Management的首席经济策略师布莱恩·雅各布森表示，负数的就业数据消除了加息50个基点的理由。 此外，密歇根大学消费者信心指数本月升至55.7，知情人士称日本央行预计明年的价格压力将会加剧。"
     }
   ]
 }
