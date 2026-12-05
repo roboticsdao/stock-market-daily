@@ -1,13 +1,13 @@
 {
   "kind": "market",
-  "updated_at": "2026-12-05T13:07:33.839050+09:00",
+  "updated_at": "2026-12-06T04:38:58.948438+09:00",
   "status": {
     "state": "ok",
-    "checked_at": "2026-12-05T13:07:33.839050+09:00",
-    "latest_article_at": "2026-12-05T12:35:26+09:00",
-    "articles": 21,
+    "checked_at": "2026-12-06T04:38:58.948438+09:00",
+    "latest_article_at": "2026-12-06T01:11:08+09:00",
+    "articles": 22,
     "sections": {
-      "美国股市 / US Market": 7,
+      "美国股市 / US Market": 8,
       "日本株式市場 / Japan Market": 6,
       "宏观经济与投资 / Macro & Investment": 8
     },
@@ -16,81 +16,114 @@
   },
   "articles": [
     {
-      "date": "2026.12.05",
-      "published_at": "2026-12-05T12:35:26+09:00",
-      "headline": "US Stock Market Weekly Wrap: Nasdaq Gains 0.2%",
-      "source": "HDFC Sky",
-      "url": "https://hdfcsky.com/news/nasdaq-gains-0-2percent-weekly-as-us-payrolls-contract-by-6000-and-ai-concerns-intensify",
+      "date": "2026.12.06",
+      "published_at": "2026-12-06T01:11:08+09:00",
+      "headline": "What Does Tesla (TSLA) Superintelligence FSD Mean For Its Robotaxi And AI Plans?",
+      "source": "Simply Wall St",
+      "url": "https://simplywall.st/stocks/us/automobiles/nasdaq-tsla/tesla/news/what-does-tesla-tsla-superintelligence-fsd-mean-for-its-robo/amp",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "US stock markets concluded the trading week from 30 November to 4 December 2026 on a mixed note, with the Nasdaq Composite advancing a marginal 0.2% while the Dow Jones Industrial Average and S&P 500 registered minor losses. The late-week decline was primarily triggered by an employment report showing a net loss of 6,000 jobs in November, contrasting with a prior gain of 144,000 jobs, alongside reports of OpenAI missing internal revenue targets and concerns regarding Nvidia’s profitability. Despite eight of 11 S&P 500 sectors recording weekly gains, heavy-weighted technology weakness restricted major equity benchmarks. Treasury yields, commodity prices, and monetary policy expectations also influenced movements ahead of the Federal Reserve's December policy meeting. The Dow Jones concluded at 50,760.79, down 14.15 points or less than 0.1%, while the S&P 500 closed at 7,297.07, down a marginal 0.42 points, or less than 0.1%.",
-      "summary_zh": "美国股市在2026年11月30日至12月4日的交易周结束时表现参差，纳斯达克综合指数微幅上涨0.2%，而道琼斯工业平均指数和标普500指数则录得微幅下跌。 周尾下跌的主要诱因是美国就业报告显示11月净减少6,000个工作岗位（此前为增加144,000个），同时伴随OpenAI营收未达内部目标以及外界对英伟达盈利能力的担忧。 尽管标普500指数的11个板块中有8个录得周涨幅，但权重较大的科技股走弱限制了主要股票基准的表现。 在美联储12月政策会议之前，国债收益率、大宗商品价格和货币政策预期也对市场走势产生了影响。 道琼斯指数收于50,760.79点，下跌14.15点，降幅不足0.1%；标普500指数收于7,297.07点，微跌0.42点，降幅同样不足0.1%。"
+      "summary": "On December 4, 2026, Tesla CEO Elon Musk previewed a new Superintelligence Full Self Driving version aimed at higher autonomy. Musk reported progress toward regulatory approvals for FSD in Europe and China, alongside a production shift from Cybertruck to a higher margin Cybercab robotaxi model. He outlined updated timelines for the Optimus humanoid robot, confirmed changes to Tesla's AI chip roadmap including Terafab delays and new Intel plans, and noted efforts to industrialize Optimus with plans involving EMAG staff.",
+      "summary_zh": "在2026年12月4日，特斯拉首席执行官埃隆·马斯克预览了旨在实现更高自主性的全新“超级智能”完全自动驾驶版本。 马斯克报告了FSD在欧洲和中国监管审批方面的进展，以及从Cybertruck向利润率更高的Cybercab自动驾驶出租车模型的生产重心转变。 他概述了擎天柱人形机器人的更新时间表，确认了特斯拉AI芯片路线图的调整（包括Terafab的延迟和涉及英特尔的新计划），并指出通过涉及EMAG员工的计划来推动擎天柱的产业化。"
+    },
+    {
+      "date": "2026.12.06",
+      "published_at": "2026-12-06T01:05:45+09:00",
+      "headline": "United States Stock Market Today: Live Indices, Gainers and Losers",
+      "source": "TechGraph",
+      "url": "https://techgraph.co/stock-market/market/united-states/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "The United States stock market snapshot includes data on stocks to watch, the largest companies in the main index by market value, a heatmap grouping every name by sector where size shows market value and color shows today's change, and sectors today showing the average change of companies weighted by market value.",
+      "summary_zh": "美国股市快照包括关于重点关注股票的数据、主指数中按市值计算最大的公司、按行业分组的股票热力图（其中大小表示市值，颜色表示当日变化），以及按市值加权计算各公司平均变动的今日行业数据。"
+    },
+    {
+      "date": "2026.12.06",
+      "published_at": "2026-12-06T00:59:59+09:00",
+      "headline": "TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share”",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/tsmc-is-down-26-from-its-october-high-but-c-c-wei-doesnt-have-any-more-wafers-to-share",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Taiwan Semiconductor Manufacturing is down 26% from its October high amid an AI chip selloff, though CEO C. C. Wei stated he has no more wafers to share during an Arizona campus ceremony. The drop was largely influenced by external factors including Intel's weak outlook, political shifts, Qualcomm's warnings, and Nvidia developments, alongside a US rule on chips for Chinese designers. Despite these headwinds, customers including AMD's Lisa Su continue requesting more wafers, and analysts project strong long-term earnings growth.",
+      "summary_zh": "在AI芯片遭到抛售的背景下，台积电股价较10月份高点下跌了26%，不过首席执行官魏哲家在亚利桑那州园区仪式上表示他没有更多的晶圆可分。 股价下跌主要受外部因素影响，包括英特尔疲软的前景、政治变化、高通的警告以及英伟达的动态，同时还受到美国关于面向中国设计商芯片规则的影响。 尽管存在这些不利因素，包括AMD丽莎·苏在内的客户仍继续索要更多晶圆，且分析师预计其长期盈利将强劲增长。"
     },
     {
       "date": "2026.12.05",
-      "published_at": "2026-12-05T10:43:54+09:00",
-      "headline": "U.S. Stock Market Outlook (December 5): Nvidia plummeted 7.8%, PHLX Semiconductor Index crashed 6.4%, nonfarm payrolls…",
-      "source": "深潮TechFlow",
-      "url": "https://www.techflowpost.com/en-US/article/35957/us-stocks-dec-5-nvidia-plunges-7-8-philly-semi-crashes-6-4-nonfarm-payrolls-6k",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "All three major U. S. stock indices closed lower on Friday, December 4, with the Dow falling 0.77% to 50,760.79 points, the S&P 500 dropping 1.47% to 7,297.07 points, and the Nasdaq declining 2.37% to 24,186.78 points. AI stocks faced heavy sell-offs amid news that NVIDIA plans to delay filing its 10-Q quarterly report with the SEC and reports that OpenAI's fourth-quarter revenue missed internal targets, with its annualized revenue through November standing at approximately $50 billion. NVIDIA plummeted 7.81% to $138.81, and the Philadelphia Semiconductor Index crashed 6.40% below 10,000 points. Additionally, U. S. nonfarm payrolls for November unexpectedly decreased by 6,000. Defensive sectors like Healthcare and Real Estate gained, while Bitcoin fell below $50,000 for the first time in two years. Globalt Investments Senior Portfolio Manager Keith Buchanan commented on the situation surrounding NVIDIA.",
-      "summary_zh": "美国三大股指在12月4日星期五全线收跌，道指下跌0.77%至50,760.79点，标普500指数下跌1.47%至7,297.07点，纳指下跌2.37%至24,186.78点。 受NVIDIA计划延迟向美国证券交易委员会提交10-Q季度报告以及OpenAI第四季度营收未达内部目标（截至11月底年化营收约为$50 billion）的消息影响，人工智能股票遭到大量抛售。 NVIDIA暴跌7.81%至$138.81，费城半导体指数暴跌6.40%，再度跌破10,000点大关。 此外，美国11月非农就业人口意外减少6,000人。 医疗保健和房地产等防御性板块上涨，比特币两年来首次跌破$50,000。 Globalt Investments高级投资组合经理基思·布坎南对NVIDIA的相关情况发表了看法。"
-    },
-    {
-      "date": "2026.12.05",
-      "published_at": "2026-12-05T07:37:31+09:00",
-      "headline": "Tesla (NASDAQ:TSLA) Stock Falls 3.3% - Here's Why",
-      "source": "MarketBeat",
-      "url": "https://www.marketbeat.com/instant-alerts/price-tesla-nasdaq-tsla-stock-falls-33-heres-why-2026-12-04/",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Tesla, Inc. share price fell 3.3% during mid-day trading on Friday, trading as low as $408.35 and last at $410.65 with approximately 30,317,825 shares traded, a 38% decline from the average volume of 48,693,270 shares. Positive sentiment stems from Tesla receiving approval to roll out an upgraded driver-assistance system in China, while neutral sentiment is driven by CEO Elon Musk's long-term claims regarding Optimus robots and Cybercab robotaxis. Negative sentiment arose as Tesla board chair Robyn Denholm stated that no SpaceX merger agreement has been reached and it is not guaranteed. Analyst rating changes include BNP Paribas Exane raising Tesla from 'underperform' to 'neutral' with a $420.00 target price, and Wall Street Zen cutting shares to 'sell'. Tesla reported third-quarter earnings of $0.48 per share on revenue of $28.05 billion, and CFO Vaibhav Taneja sold 2,606 shares for tax obligations.",
-      "summary_zh": "特斯拉公司股价在周五盘中交易中下跌3.3%，盘中触及$408.35的低点，最后报收于$410.65，成交量约为30,317,825股，较48,693,270股的平均成交量下降38%。 利好情绪源于特斯拉获得在中国推出升级版驾驶辅助系统的批准；中性情绪则来自首席执行官埃隆·马斯克关于Optimus机器人和Cybercab无人驾驶出租车的长期预测；负面情绪则是因为特斯拉董事会主席罗宾·丹霍姆表示尚未达成SpaceX合并协议且不具保证。 分析师评级调整包括法国巴黎银行埃克森将特斯拉从“跑输大盘”上调至“中性”并把目标价调至$420.00，华尔街禅则将其下调至“卖出”。 特斯拉公布第三季度每股收益为$0.48，营收为$28.05 billion，首席财务官瓦伊巴夫·塔内加为履行税收义务出售了2,606股股票。"
-    },
-    {
-      "date": "2026.12.05",
-      "published_at": "2026-12-05T05:03:01+09:00",
-      "headline": "Dow Jones (DJIA) Rises to 50,935.33 as Microsoft Drag Limits Gains in AI-Led Rally",
-      "source": "BBN Times",
-      "url": "https://bbntimes.com/financial/dow-jones-djia-rises-to-50-935-33-as-microsoft-drag-limits-gains-in-ai-led-rally",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "The Dow Jones Industrial Average rose 0.22% or 111.60 points on Tuesday, 1 December 2026, closing at 50,935.33, though it trailed the S&P 500 and Nasdaq due to a slide in Microsoft and Apple offsetting gains in Nvidia and Amazon. The modest advance marked the third straight up day following November's 3.1% fall for the S&P 500. Dow underperformance stemmed from its price-weighting and lack of top chipmaker components like AMD and Broadcom, while Microsoft fell about 2.4% and Apple slipped 0.8%. Nvidia rose about 2.7% as former CEO Jensen Huang appeared for a closed-door interview with House committees regarding chip shipments to Megaspeed. Economic data showed the November ISM manufacturing index at 55.4, October JOLTS job openings rising to 7.739 million, and construction spending up 1.7%. The 10-year Treasury yield rose to 5.05%, and WTI crude oil surged 4.73% to $86.30 per barrel. Berkshire Hathaway announced the death of Warren Buffett at age 96.",
-      "summary_zh": "道琼斯工业平均指数在2026年12月1日星期二上涨0.22%或111.60点，收于50,935.33点，但由于微软和苹果的下跌抵消了英伟达和亚马逊的涨幅，其表现落后于标普500指数和纳斯达克指数。 这是继标普500指数11月下跌3.1%之后，华尔街主要指数连续第三天上涨。 道指表现落后源于其价格加权方法以及缺乏AMD和博通等顶级芯片制造商成分股，同时微软下跌约2.4%，苹果下跌0.8%。 英伟达上涨约2.7%，因前首席执行官黄仁勋就芯片运往Megaspeed一事出席了众议院委员会的闭门闭门听证会。 经济数据方面，11月ISM制造业指数为55.4，10月JOLTS职位空缺增至7.739 million，建筑支出上升1.7%。 10年期美债收益率升至5.05%，WTI原油期货飙升4.73%至每桶$86.30。 伯克希尔·哈撒韦宣布沃伦·巴菲特逝世，享年96岁。"
-    },
-    {
-      "date": "2026.12.05",
-      "published_at": "2026-12-05T02:27:00+09:00",
-      "headline": "AMD shares slide 8% as OpenAI revenue concerns trigger AI sector selloff",
-      "source": "Yahoo! Finance Canada",
-      "url": "https://ca.finance.yahoo.com/news/amd-shares-slide-8-openai-172700311.html",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Advanced Micro Devices Inc fell 8% to $452.73 in midday trading on December 4 as AI spending concerns triggered a broader sector selloff. The decline followed a report stating OpenAI's annualized revenue stalled near $50 billion, about 20% below its internal fourth-quarter target, raising questions over whether leading AI developers can sustain infrastructure spending. OpenAI is a customer for AMD's Helios rack systems and Instinct GPUs. Selling extended across semiconductors, with Nvidia falling roughly 8%, and Broadcom and Micron under pressure. Nvidia faced scrutiny following Senate questioning over chip export controls. Macroeconomic pressures included an unexpected November payrolls decline and an OECD forecast indicating further Federal Reserve rate increases remain possible. AMD's decline erased much of its 7.1% advance from Thursday, which had followed a partnership announcement with Alphabet's Waymo.",
-      "summary_zh": "12月4日盘中交易中，超威半导体公司股价下跌8%至$452.73，因人工智能支出担忧引发了更广泛的板块抛售潮。 此次下跌源于一份报告称OpenAI的年化营收停滞在$50 billion左右，比其第四季度内部目标低约20%，这引发了外界对领先的人工智能开发商能否维持基础设施支出的质疑。 OpenAI是AMD的Helios机架系统和Instinct图形处理器的客户。 抛售潮蔓延至整个半导体行业，英伟达下跌约8%，博通和美光科技也承受压力。 在参议院就芯片出口管制进行质询后，英伟达面临更多审查。 宏观经济压力包括11月非农就业人数意外下降以及经合组织预测美联储本月仍有可能进一步加息。 AMD的下跌抹去了其周四因宣布与Alphabet旗下的Waymo建立合作伙伴关系而录得的大部分7.1%的涨幅。"
-    },
-    {
-      "date": "2026.12.05",
-      "published_at": "2026-12-05T02:12:00+09:00",
-      "headline": "Alphabet (GOOGL) Stock Quotes, Company News And Chart Analysis",
-      "source": "Investor's Business Daily",
-      "url": "https://www.investors.com/news/technology/alphabet-googl-stock-quotes-company-news-google-stock-chart-analysis/",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Alphabet's release of a personal artificial intelligence agent will challenge Meta Platforms in the consumer space, as announced in recent news.",
-      "summary_zh": "Alphabet推出个人人工智能代理，将在消费领域向Meta Platforms发起挑战。"
-    },
-    {
-      "date": "2026.12.05",
-      "published_at": "2026-12-05T01:55:00+09:00",
-      "headline": "Elon Musk's Terafab Talked to Intel About Making Tesla AI Chips This Week. Today Intel Is Falling 7% as OpenAI's Revenue Report Hits Chip Stocks",
+      "published_at": "2026-12-05T23:42:00+09:00",
+      "headline": "Micron Is Down 11% in a Month. Goldman Sachs Just Upgraded It to Buy With a $1,100 Target. Can MU Get Back to $800?",
       "source": "24/7 Wall St.",
-      "url": "https://247wallst.com/investing/2026/12/04/elon-musks-terafab-talked-to-intel-about-making-tesla-ai-chips-this-week-today-intel-is-falling-7-as-openais-revenue-report-hits-chip-stocks/",
+      "url": "https://247wallst.com/investing/2026/12/05/micron-is-down-11-in-a-month-goldman-sachs-just-upgraded-it-to-buy-with-a-1100-target-can-mu-get-back-to-800/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Intel stock fell 7% to $58.81 in morning trading amid a broader AI chip selloff and a Wall Street Journal report on OpenAI's revenue. Reports indicated that Terafab, the chip project led by Tesla CEO Elon Musk, held talks with Intel about making Tesla AI chips at Intel's foundry if Terafab's deadlines slip, though the talks remain unconfirmed. Musk stated that the Terafab plant in Texas is expected to be the largest building on Earth, with early construction started and volume production of the AI5 chip hoped for in Q2 next year. Intel's CFO noted that custom silicon business revenue grew from a $200 million run rate to over $5 billion, and Intel has over $50 billion in cash and $15 billion in revolver capacity. Meanwhile, OpenAI ended November with $50 billion in annualized revenue, falling short of its internal Q4 2026 target. Peers AMD and NVIDIA fell 8% as both carry more direct exposure to OpenAI.",
-      "summary_zh": "英特尔股价在早盘交易中下跌7%至58.81美元，受到整体人工智能芯片抛售潮及《华尔街日报》关于OpenAI营收报道的影响。 有报道称，由特斯拉首席执行官埃隆·马斯克领导的芯片项目Terafab已与英特尔进行会谈，若Terafab自身进度滞后，可能将特斯拉人工智能芯片交由英特尔代工厂制造，但该会谈尚未得到两家公司证实。 马斯克在12月3日的特斯拉年度股东大会上表示，德克萨斯州的Terafab芯片工厂预计将成为“地球上最大的建筑”，早期建设已经开始，并希望在明年第二季度实现AI5芯片的量产。 英特尔首席财务官在12月2日的投资者会议上指出，该公司的定制硅业务年化运行率已从李培锳上任时的$200 million增长至超过$50 billion，且公司拥有超过50亿美元现金和150亿美元的循环信贷额度。 与此同时，《华尔街日报》报道称OpenAI在11月底结束时的年化营收为50亿美元，远低于其2026年第四季度的内部目标。 由于对OpenAI的直接敞口更大，同行AMD和NVIDIA均下跌了8%。"
+      "summary": "Micron Technology trades at $710.34 while facing a 11% drop over a month amid AI spending jitters and TrendForce warnings about NAND contract prices falling up to 5% in the first quarter of 2027. Goldman Sachs upgraded the stock to Buy with a $1,100 target, noting that over 75% of fiscal 2027 shipments are committed and CEO Sanjay Mehrotra expects tight supply through 2027 and 2028. Fiscal fourth-quarter revenue grew 379% year over year with a non-GAAP gross margin of 87.0%, and a $35.16 billion buyback authorization takes effect next week.",
+      "summary_zh": "美光科技股价报710.34美元，在AI支出担忧以及TrendForce关于2027年第一季度NAND合约价格可能下跌多达5%的警告中，一个月内下跌了11%。 高盛将该股票评级上调至买入，目标价定为1100美元，并指出其2027财年超过75%的出货量已完成预定，首席执行官桑杰·梅赫罗特拉预计2027年和2028年的供应将持续紧张。 第四财季营收同比增长379%，非GAAP毛利率达到87.0%，一项351.6亿美元的回购授权将于下周生效。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T21:24:32+09:00",
+      "headline": "Expedia Group (NASDAQ:EXPE) Stock Bumped Up to \"Buy\" by Wall Street Zen",
+      "source": "MarketBeat",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-expedia-group-nasdaq-expe-stock-bumped-up-to-buy-by-wall-street-zen-2026-12-05/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Expedia Group was upgraded from a hold to a buy by Wall Street Zen, while other analysts issued various ratings and price targets, resulting in a consensus hold rating and a $316.24 consensus price target. The online travel company reported $9.39 earnings per share and $4.94 billion in revenue for the quarter ending November 4th, representing an 11.9% year-over-year revenue increase. Additionally, insiders including CAO Lance Soliday and Robert Dzielak sold shares in early December as disclosed in SEC filings.",
+      "summary_zh": "Expedia集团被Wall Street Zen将评级从持有上调至买入，同时其他分析师发布了不同的评级和目标价，形成共识持有评级和316.24美元的共识目标价。 这家在线旅游公司公布截至11月4日的季度每股收益为9.39美元，营收为$4.94 billion，营收较去年同期增长11.9%。 此外，根据SEC文件披露，包括首席会计官兰斯·索利戴和罗伯特·德齐拉克在内的内部人士在12月初出售了股票。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T21:24:32+09:00",
+      "headline": "RGC Resources (NASDAQ:RGCO) Stock Rating Lowered by Wall Street Zen",
+      "source": "MarketBeat",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-rgc-resources-nasdaq-rgco-stock-rating-lowered-by-wall-street-zen-2026-12-05/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "RGC Resources was downgraded from hold to sell by Wall Street Zen on Saturday. Other firms also adjusted their ratings and targets, including Weiss Ratings lowering its rating to buy (b-) on Friday, November 27th, Huntington initiating coverage with an outperform rating and a $27.00 target on Monday, September 14th, and Freedom Broker cutting its target from $23.00 to $22.00 with a hold rating on Friday. The consensus rating is Moderate Buy with an average target price of $24.50. Shares opened at $22.29 on Friday, with a 50-day moving average of $22.38 and a 200-day moving average of $22.46. The company reported quarterly earnings on Tuesday, December 1st, posting ($0.05) EPS, missing the consensus estimate of $0.24, and revenue of $14.96 million against expectations of $32.30 million. In insider activity, Director John Williamson, III purchased 2,500 shares on Wednesday, September 23rd, at an average cost of $20.94 per share for a total of $52,350.00, bringing his holdings to 182,431 shares valued at approximately $3,820,105.14. Institutional investors including Deutsche Bank, Goldman Sachs, Oppenheimer Asset Management, Hennessy Advisors, and Empowered Funds recently adjusted their positions.",
+      "summary_zh": "华尔街禅于周六将RGC Resources的股票评级从“持有”下调至“卖出”。 其他多家研究机构也发布了报告，其中韦斯评级于11月27日周五将其评级从“买入（b）”下调至“买入（b-）”；亨廷顿于9月14日周一首次给予该股“跑赢大盘”评级及27.00美元的目标价；自由经纪公司于周五将目标价从23.00美元下调至22.00美元并维持“持有”评级。 MarketBeat数据显示，该股目前共识评级为“温和买入”，平均目标价为24.50美元。 该股周五开盘价为22.29美元，50日移动平均线为22.38美元，200日移动平均线为22.46美元。 该公司于12月1日周二公布了季度财报，报告每股收益为（0.05）美元，低于市场预期的0.24美元；当季营收为14.96 million美元，而分析师预期为32.30 million美元。 内部交易方面，董事约翰·威廉姆森三世于9月23日周三以平均每股20.94美元的价格购入2,500股，总价值52,350.00美元，交易后持有182,431股，价值约3,820,105.14美元。 德意志银行、高盛、奥本海默资产管理、亨尼西顾问公司及Empowered Funds等机构投资者近期也调整了持仓。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T15:16:03+09:00",
+      "headline": "Dow Falls 400 Points as Nvidia Plunges 8% and Nasdaq Drops 2.4% Amid Renewed AI Sell-Off and Growing Concerns Over Technology Stock Valuations",
+      "source": "Kotak Neo",
+      "url": "https://www.kotakneo.com/news/global-markets/dow-falls-400-points-as-nvidia-plunges-8-percent-and-nasdaq-drops-2-4-percent-amid-renewed-ai-sell-off-and-growing-concerns-over-technology-stock-valuations",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "US markets closed lower on Friday, December 4, as artificial intelligence stocks pressured major indices. The Dow Jones Industrial Average dropped nearly 400 points, or 1.2%, to its lowest session level, while the Nasdaq Composite fell 2.4% and the S&P 500 declined 1.5%. Nvidia shares tumbled 8%, dragging down semiconductor stocks, with Broadcom, Advanced Micro Devices, and Micron recording losses between 8% and 12%, and the iShares Semiconductor ETF falling 6%. Nvidia faced additional pressure amid reports that it might postpone filing its quarterly Form 10-Q report with the US Securities and Exchange Commission, compounded by a Wall Street Journal report stating OpenAI struggled to meet its internal fourth-quarter revenue targets. Meanwhile, the November US jobs report showed employers cut 6,000 jobs, contrasting with expectations for an increase of 80,000 to 90,000, which eased concerns over a larger interest rate hike by the Federal Reserve, though expectations remained centered on a 25-basis-point increase at the next policy meeting.",
+      "summary_zh": "美国股市于12月4日周五收跌，人工智能板块承压并拖累主要指数。 道琼斯工业平均指数下跌近400点，跌幅为1.2%，创下盘中最低水平；纳斯达克综合指数下跌2.4%，标普500指数下跌1.5%。 英伟达股价暴跌8%，拖累半导体板块，博通、超威半导体和美光科技录得8%至12%的跌幅，iShares半导体ETF下跌6%。 有报道称英伟达可能推迟向美国证券交易委员会提交季度10-Q表报告，加之《华尔街日报》报道称OpenAI在实现其第四季度内部收入目标方面面临困难，导致英伟达股价面临进一步压力。 与此同时，美国11月就业报告显示雇主裁员6,000人，而市场预期为增加80,000至90,000人，这缓解了市场对美联储更大幅度加息的担忧，尽管市场预期仍集中在下一次政策会议上加息25个基点。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T08:23:09+09:00",
+      "headline": "Intel (NASDAQ:INTC) Stock Plunges 7% as AI Sell-Off Overshadows Tesla Chipmaking Hopes",
+      "source": "Stocks Down Under",
+      "url": "https://stocksdownunder.com/intel-stock-plunges-ai-tesla-chipmaking/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Intel shares plunged 7.22% to close at US$58.51 on Friday, December 4, touching an intraday low of US$57.68 from a previous close of US$63.06, amid a broader semiconductor sell-off driven by concerns over AI infrastructure spending. Competitors AMD, Broadcom, and Nvidia also declined between 7.81% and 8.01%. The sell-off followed Wall Street Journal reports that OpenAI ended November with annualized revenue of approximately US$50 billion, nearly 20% below its internal fourth-quarter target. This decline overshadowed earlier optimism surrounding reports on December 2 that Tesla held discussions with Intel to manufacture AI chips as a backup plan. In its third-quarter 2026 financial results, Intel reported revenue increased 21% year-on-year to US$16.5 billion, adjusted earnings per share rose 126% to US$0.52, data centre and AI revenue surged 78% to US$7.3 billion, and Intel Foundry revenue increased 58% to US$6.7 billion, though external foundry revenue reached only US$411 million and the division recorded an operating loss of US$1.85 billion.",
+      "summary_zh": "英特尔股价于12月4日周五暴跌7.22%，收于58.51美元，盘中触及57.68美元的低点，前一日收盘价为63.06美元。 受人工智能基础设施支出可持续性的担忧驱动，半导体板块普遍遭到抛售，AMD、博通和英伟达也分别下跌7.81%至8.01%。 此前《华尔街日报》报道称，OpenAI截至11月底的年化收入约为500 billion美元，比其第四季度内部目标低近20%。 此次下跌掩盖了此前于12月2日有关特斯拉与英特尔讨论制造AI芯片作为备用方案的乐观情绪。 在2026年第三季度财务报告中，英特尔报告营收同比增长21%至16.5 billion美元，调整后每股收益增长126%至0.52美元，数据中心和AI营收激增78%至7.3 billion美元，英特尔代工业务营收增长58%至6.7 billion美元，不过外部代工营收仅为411 million美元，该部门录得1.85 billion美元的营业亏损。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T18:20:25+09:00",
+      "headline": "ソフトバンクグループの株価はなぜ「NAV割れ」が続くのか？レバレッジのリスクを解説",
+      "source": "つばめ投資顧問",
+      "url": "https://tsubame104.com/archives/100243",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "SoftBank Group's market capitalization remains significantly lower than the value of its holdings, known as NAV trading below net asset value, which the text attributes primarily to leverage risks. SoftBank's NAV ratio has dropped below 0.5, but realization is complicated because assets like SVF and Arm cannot be easily sold without moving prices, and 83% of its Arm shares are pledged as collateral for bank loans. Arm's stock trades at high valuations, with a trailing P/E ratio of about 185 and consensus expected net profit of about $2.45 billion implying a forward P/E around 70, driven heavily by expectations in smartphone and data centre markets. Furthermore, expectations regarding OpenAI's potential IPO face hurdles due to profitability challenges in AI models and lock-up periods. SoftBank finances its investments by issuing retail bonds and borrowing against Arm shares, creating a high-risk leverage structure where borrowing against AI-related assets to invest in AI-related assets exposes the company to severe risk if asset values drop, which has led institutional investors to apply a significant discount to its NAV.",
+      "summary_zh": "软币集团的市值远低于其所持股票的价值，即持续出现NAV（净资产价值）折价状态，文章将其主要归因于杠杆风险。 软银的NAV倍率已跌至0.5以下，但资产变现较为复杂，因为SVF和Arm等资产若大规模出售会压低价格，且其持有的Arm股份中有83%被用作银行贷款的担保品。 Arm股票的估值较高，历史市盈率约为185倍，共识预期的净利润约为2.45 billion美元，对应预期市盈率约为70倍，这主要受到智能手机和数据中心市场预期的推动。 此外，关于OpenAI潜在上市的期望也面临着AI模型盈利难以及锁定期等障碍。 软银通过发行散户债券和以Arm股票作担保进行借款来筹集投资资金，形成了一种高风险的杠杆结构，即将AI相关资产作为担保借款去投资AI相关资产，若资产价值下跌将使公司面临严重风险，这导致机构投资者对其NAV给予了大幅折价评估。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T14:02:00+09:00",
+      "headline": "トレンドマイクロの株価はなぜ揺れたのか？売上10%増でも23%減益予想、次の決算で見るべき点",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "url": "https://limo.media/articles/-/150922",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "Waseda Academy, an operating company of cram schools listed on the Prime Market of the Tokyo Exchange, has revised its year-end dividend forecast for the fiscal year ending March 2027 to 55 yen, 10 yen higher than the initial estimate, bringing the total annual dividend to 85 yen. Based on closing prices on December 2, 2026, the dividend yields for four listed cram school operators ranged from 3.23% to 5.42%. Meanwhile, Sanrio experienced a stock price decline following its interim financial results despite reporting increased revenue and profit, driven by the company maintaining its full-year forecast while industry peers such as Oriental Land and Takara Tomy upwardly revised theirs, as analyzed by former institutional investor Izumida through long-short and sector-neutral investment rules. Additionally, Nintendo's latest financial results showed a decrease in revenue alongside a significant increase in profit, which a former institutional investor explained through the company's unique profit structure involving hardware and software as well as the significance of the tie ratio.",
+      "summary_zh": "东京证券交易所主板上市的补习学校运营商早稻田アカデミー将其截至2027年3财年的期末股息预测从最初预期上调10日元至55日元，全年股息预计达到85日元。 根据2026年12月2日的收盘价计算，4家上市补习学校运营商的预期股息率在3.23%至5.42%之间。 另一方面，三丽鸥在发布实现增收增益的中期财报后股价却出现下跌，前机构投资者泉田指出，这是由于在同行业竞争对手东方乐园和多美上调全年业绩预期的情况下，三丽鸥维持了全年业绩预期不变，并结合多空及行业中性投资规则进行了解读。 此外，任天堂的最新财报显示其营收下降但利润大幅增长，前机构投资者通过硬件与软件独特的盈利结构以及“体系比例”的重要原理解释了这一现象。"
     },
     {
       "date": "2026.12.05",
@@ -100,30 +133,19 @@
       "url": "https://finance.yahoo.co.jp/news/detail/689d90bc6213bb7adb04f522d28a08f18fa5e371",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "Between November 30 and December 4, various research institutions maintained their highest investment ratings and raised target prices for multiple Japanese companies, including INPEX, Obayashi, Toda Corporation, Takasago Thermal Engineering, Morinaga Milk Industry, Meiji Holdings, Ajinomoto, House Foods Group, Toyo Seikan, Toray Industries, Asahi Kasei, Resonac Holdings, Nichiban, Kao, Rohto Pharmaceutical, Santen Pharmaceutical, Terumo, Otsuka Holdings, Obic, OBC, Otsuka Corporation, ENEOS, Bridgestone, Nippon Steel, Recruit Holdings, Japan Post Holdings, Ebara Corporation, Sega Sammy Holdings, Hoshizaki, Sony Group, Foster Electric, and Hirose Electric.",
-      "summary_zh": "在11月30日至12月4日期间，各大调查机构对多家日本企业维持了最高投资评级并上调了目标股价，涉及的标的包括INPEX、大林组、户田建设、高砂热学工业、森永乳业、明治控股、味之素、好侍食品集团、东洋水产、东丽、旭化成、雷索纳克、ニチバン、花王、乐敦制药、参天制药、泰尔茂、大冢控股、オービック、OBC、大冢商会、ENEOS、普利司通、日本制铁、瑞可利、日本邮政、荏原制作所、世嘉飒美控股、星崎、索尼集团、福斯特电机以及广濑电机。"
+      "summary": "11月30日から12月4日の期間に、調査機関が投資判断を最上位に継続し、かつ目標株価を引き上げた主な銘柄として、モルガン・スタンレーが強気評価としたＩＮＰＥＸ（4810→4910円）やレゾナック（18500→19000円）、大和証券やＪＰモルガンが強気や１評価としたオービック（4900→7600円など）、野村證券が買い評価としたホシザキ（6500→6900円）、東海東京証券が強気評価としたフォスター電機（3200→5200円）などが挙げられた。 日興証券やみずほ証券、ＧＳなども複数の企業で目標株価の引き上げを行っている。",
+      "summary_zh": "在11月30日至12月4日期间，多家调查机构对多只股票维持最高投资评级并上调目标价。 其中包括摩根士丹利看好并上调目标价的INPEX（4810至4910）、力拓集团（18500至19000），大和证券与摩根大通上调评级与目标价的欧力士（4900至7600），野村证券给予买入评级的星崎（6500至6900），以及东海东京证券上调的フォスター电机（3200至5200）等。 日兴证券、瑞穗证券及高盛等机构也对多家企业进行了目标价调整。"
     },
     {
       "date": "2026.12.05",
-      "published_at": "2026-12-05T08:00:00+09:00",
-      "headline": "来週(12/7～12/11)の日経平均株価の予想レンジは5万8000～6万3000円！ 米国のインフレ再加速に要警戒も、AI･半導体株の押し目買いの好機を見逃すな！",
-      "source": "ダイヤモンド・オンライン",
-      "url": "https://diamond.jp/zai/articles/-/1076513",
+      "published_at": "2026-12-05T18:11:52+09:00",
+      "headline": "任天堂（東証：7974）におけるKlarnaの決済導入が、同社の投資ストーリーをどのように変えたか",
+      "source": "Simply Wall St",
+      "url": "https://simplywall.st/ja/stocks/jp/media/tse-7974/nintendo-shares/news/b96995861762ba04/amp",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "Nikkei Average rose for six consecutive days to temporarily recover the 62,000 yen mark on December 4, but dropped sharply in the afternoon session to close at 59,944.73 yen, up 1,233.62 yen (2.10%) from the previous week, amid expectations for buying demand from month-end rebalancing and dividend reinvestment, as well as reaction to U. S. markets. U. S. events such as the Fed's FOMC, November Consumer Price Index, and Broadcom's earnings are anticipated next week, alongside domestic earnings and IPOs for Nota and Beyont. Top weekly gainers included Data Horizon, which received a TOB proposal from Nippon Life Insurance at 1,869 yen per share, and Akurate, driven by PQC-related momentum tied to NSA guidelines. Top weekly decliners included HODL1 and ERTH Group.",
-      "summary_zh": "日盘日经平均指数在月末再平衡和股息再投资买盘需求预期以及美股行情的带动下连续6个交易日上涨，12月4日盘中一度收复62,000点，但在午盘急剧跳水，最终收于59,944.73点，较上周末上涨1,233.62点（2.10%）。 下周市场将关注美国美联储FOMC会议、11月消费者物价指数以及博通财报，同时还将关注国内财报以及Nota和Beyont的IPO。 本周涨幅居前的股票包括收到日本生命保险以每股1,869元进行TOB提议的数据地平线，以及受美国国家安全局指南相关的PQC概念推动的Akurate；跌幅居前的股票包括HODL1和ERTH Group。"
-    },
-    {
-      "date": "2026.12.05",
-      "published_at": "2026-12-05T07:45:00+09:00",
-      "headline": "Nintendo Switch 2の新作は多くがゲームキーカードへ。コストが安く任天堂も強く推奨",
-      "source": "GAZLOG",
-      "url": "https://gazlog.jp/entry/nintendo-switch-2-game-key-card-cost-efficient/",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "Nintendo Switch 2 game key cards will offer publishers $5 to $8 more profit per $60 game than 64GB game cards, leading Nintendo to strongly recommend them. Game key cards involve lower manufacturing costs paid to Nintendo since they do not contain game data, though players must download the software before playing. Nintendo's own packaged version of 'Kirby World Beyond' will use a game key card on March 4, 2027. Meanwhile, rising component costs have driven up prices for memory-dependent physical game cards and microSD Express cards.",
-      "summary_zh": "任天堂Switch 2游戏密钥卡将使发行商在每款60美元的游戏中比64GB游戏卡多获得5至8美元的利润，因此任天堂强烈建议采用这种形式。 由于游戏密钥卡不包含游戏数据，发行商向任天堂支付的制造成本较低，但玩家在游玩前必须先下载软件。 任天堂自身于2027年3月4日发售的实体版《星のカービィ ワールドビヨンド》也将使用游戏密钥卡。 同时，不断上涨的零部件成本推高了依赖内存的实体游戏卡以及microSD Express卡的售价。"
+      "summary": "2026年後半、Klarnaは任天堂との提携を発表し、米国およびカナダのNintendo Storeに無利息分割払いなどの支払いオプションを導入した。 この提携は、予算に敏感なプレイヤーの初期支払いの負担を軽減し、高価格帯のハードウェアや複数台のデバイス購入における注文獲得に影響を与えることが注目されている。 任天堂の株式をめぐっては、Simply Wall Stのコミュニティ内で適正価値の算出や、2026年のラインナップや競合との関係に関する議論が行われている。",
+      "summary_zh": "2026年下半年，Klarna宣布与任天堂建立合作伙伴关系，在美国和加拿大的Nintendo Store引入无息分期付款、长期分期付款以及30天后付等支付选项，为购买硬件、游戏和配件的买家提供更灵活的选择。 这一合作旨在减轻预算敏感型玩家的初期支付负担，其对高价硬件或多台设备家庭订单获取的影响备受关注。 围绕任天堂股票，Simply Wall St社区内进行了公允价值估算，并讨论了2026年产品阵容及与竞争对手的关系。"
     },
     {
       "date": "2026.12.05",
@@ -133,8 +155,8 @@
       "url": "https://forbesjapan.com/articles/detail/109383",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "米国時間12月4日朝、OpenAIの第4四半期売上高が社内目標に届いていないとの報道を背景にAI関連株が売られ、米株価指数先物が急落した。 ナスダック100指数の先物は約1.83％下落し、アンソロピックやエヌビディア、マイクロンなどの関連銘柄も時間外取引で値を下げた。 この動きはアジア市場にも波及し、日経平均株価が2.7％安、ソフトバンクグループが7％安となった。 ウォール・ストリート・ジャーナル紙は、OpenAIの11月末時点の年換算売上高が約500億ドル（約8兆円）にとどまり、第4四半期の社内見通しを20％近く下回っていると報じている。",
-      "summary_zh": "美国时间12月4日早盘，受OpenAI第四季度销售额未能达到内部目标这一报道的影响，人工智能相关股票遭到抛售，美国股指期货急盘下跌。 纳斯达克100指数期货下跌约1.83%，安讯端、英伟达以及美光等相关股票在盘后交易中也出现下跌。 该跌势波及亚洲主要市场，日经平均指数下跌2.7%，软银集团收跌7%。 《华尔街日报》报道称，OpenAI截至11月底的年化销售额约为500亿美元（约8兆日元），较第四季度内部预期低了近20%。"
+      "summary": "米国時間12月4日朝、OpenAIの第4四半期の売上高が社内目標に届いていないとの報道を受け、AI関連株の売りに押されて米株価指数先物が急落した。 ウォール・ストリート・ジャーナル紙は、OpenAIの11月末時点の年換算売上高が約50万ドルではなく約500億ドル（約8兆円）で、第4四半期の社内見通しを20％近く下回ったと報じた。 この動きはナスダック100指数の先物やアンソロピック、エヌビディア、マイクロン、サンディスクなどの関連株に波及し、アジア市場でも韓国総合株価指数や日経平均株価が下落し、ソフトバンクグループも一時上昇後に7％安で取引を終えた。",
+      "summary_zh": "美国时间12月4日早盘，受OpenAI第四季度销售额未达内部目标这一报道影响，人工智能相关股票遭遇抛售，美国股指期货急跌。 《华尔街日报》报道称，OpenAI截至11月底的年化销售额约为500亿美元（约8兆日元），较第四季度内部预期低近20%。 该消息波及了纳斯达克100指数期货以及Anthropic、英伟达、美光和闪存存储巨头闪迪等相关股票，亚洲市场也受到牵连，韩国综合股价指数和日经平均指数下跌，软银集团在盘中一度上涨后最终下跌7%收盘。"
     },
     {
       "date": "2026.12.05",
@@ -144,19 +166,85 @@
       "url": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/22663_202612112154.html",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "日本経済新聞、日経BP、英フィナンシャル・タイムズなどNIKKEIグループの総力を活かした経済報道番組。 ビジネスパーソンや投資家に必要な「確かな情報」を1時間に凝縮して分析する。 メインキャスターを八木ひとみが務め、コメンテーターの大塚節雄、キャスターのトラウデン直美、島田弘久が出演する。 特集コーナーでの注目トピックの深掘り解説のほか、日経電子版の重要ニュースを振り返る「注目記事PickUp」やアクセスランキングも届けられる。",
-      "summary_zh": "这是一档凝聚了日本经济新闻、日经BP以及英国《金融时报》等日经集团综合实力的经济新闻节目，旨在为商务人士及投资者在1小时内浓缩并分析所需的“可靠信息”。 节目由八木ひとみ担任主要主持人，评论员为大塚節雄，主播由トラウデン直美和岛田弘久担任。 除了在专题环节深入剖析受关注的热门话题外，节目还会播出回顾日经电子版重要新闻的“重点文章PickUp”以及点击量排行榜。"
+      "summary": "日本経済新聞、日経BP、英フィナンシャル・タイムズなどNIKKEIグループの総力を活かして経済ニュースをお届けする番組「視る日経！ ニュースNEXT」では、メインキャスターの八木ひとみ、コメンテーターの大塚節雄、キャスターのトラウデン直美と島田弘久が出演し、ビジネスパーソンや投資家に必要な情報を1時間に凝縮して分析・解説する。 特集コーナーでの注目トピックの深掘りや、日経電子版の重要ニュースを振り返るコーナー、アクセスランキングなども提供される。",
+      "summary_zh": "汇聚日本经济新闻、日经BP、英国《金融时报》等NIKKEI集团全方位实力播报经济新闻的节目《视日经！ 新闻NEXT》由主主播八木ひとみ、评论员大塚节雄、主播トラウデン直美和岛田弘久出演，在一小时内浓缩并分析商务人士与投资者所需的信息。 节目通过专题板块深入探讨受关注的话题，并提供回顾日经电子版重要新闻的板块及访问量排行榜。"
     },
     {
-      "date": "2026.12.04",
-      "published_at": "2026-12-04T16:11:41+09:00",
-      "headline": "本日の注目個別銘柄：Fスターズ、Sansan、ソフトバンクGなど",
-      "source": "株探",
-      "url": "https://s.kabutan.jp/news/n202612041181/",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "本日の東京市場では、次世代型の暗号技術への切り替え要請や米国での関連銘柄の急上昇を受け、Fスターズなどの量子コンピュータ関連に関心が向かった。 安藤ハザマは発電所防潮堤工事の不具合に伴う追加費用等で営業利益を下方修正し大幅反落。 内田洋行は第1四半期営業利益が好調で大幅続伸。 TBSHDは上場5銘柄の売却益計上で純利益予想と配当を上方修正し大幅反発。 Sansanはセールスフォースの決算を受けたSaaS関連の下落に連れ安。 キオクシアHDは土地取得が伝わるも利益確定売りに押された。 ソフトバンクGは後場に売りが優勢となり大幅反落。 ルネサスはシャープの亀山第2工場を買収する方針を固めたと伝わり大幅反落。 日本精工はUBS証券の判断引き上げを受け堅調。 ヤマダHDは高値圏との報道や経営改革期待で大幅続伸となった。",
-      "summary_zh": "在今天的东京市场，受转向下一代加密技术的要求以及美国相关股票急升的影响，F-Stars等量子计算机相关概念股受到了市场关注。 安藤狭间因发电厂防波堤工程出现缺陷产生追加费用等原因，向下修正了营业利润预期，导致股价大幅回落。 内田洋行第一季度营业利润表现良好，股价大幅续涨。 TBSHD因计入上市5只股票的出售收益，上调了纯利润预期与分红，股价大幅反弹。 Sansan受Salesforce财报影响引发的SaaS板块下跌波及而走低。 铠侠控股虽然传出土地收购消息，但受获利回吐盘压制。 软银集团午盘后抛盘占优，大幅回落。 瑞萨传出拟收购夏普龟山第二工厂的方针，股价大幅下跌。 日本精工因瑞银证券上调评级而表现坚挺。 山田控股因高价位相关报道及经营改革预期，股价大幅续涨。"
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T22:45:16+09:00",
+      "headline": "Daily Financial Breakfast 5 December 2026: Bitcoin Falls to $45,000 While U.S. Payrolls Shrink by 6,000",
+      "source": "www.tmgm.com",
+      "url": "https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-12-04",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "Following a U. S. employment report showing nonfarm payrolls unexpectedly contracted by 6,000 in November, Sterling gained 0.17% to trade between 1.2918 and 1.2986 against the dollar, while EUR/USD recovered to 1.0837. Gold reached $3,753 after recovering from a low of $3,630. Bitcoin dropped to $45,000, losing 15% over 24 hours amid broader cryptocurrency market declines and liquidations totaling $3.65 billion, alongside unverified claims regarding OpenAI and quantum algorithms that were denied by scientist Dan Roberts. Meanwhile, U. S. Treasury Secretary Scott Bessent and Japanese Finance Minister Satsuki Katayama reaffirmed coordination on foreign-exchange markets, with USD/JPY retreating below 161 following earlier massive Japanese yen purchases totaling JPY11.7 trillion and JPY15.4 trillion in April-May and July-August respectively. Bundesbank President Joachim Nagel stated inflation was too high, and TD Securities economists forecast a 25-basis-point increase in the Bank of Canada’s rate to 2.75% in December.",
+      "summary_zh": "在公布美国11月非农就业人口意外减少6,000人的报告后，英镑兑美元上涨0.17%，从1.2918回升至1.2986，欧元兑美元回升至1.0837附近。 黄金从日内低点3,630美元回升至3,753美元。 比特币下跌至45,000美元，在24小时内下跌15%，更广泛的加密货币市场总市值降至$1.83 trillion，市场清算额达到$3.65 billion，期间流传着关于OpenAI与量子算法未被证实的传言并遭到科学家Dan Roberts否认。 同时，美国财政部长斯科特·贝森特与日本财务大臣片山皋月重申了对汇市的密切关注与协调，美元兑日元在日方此前分别于4-5月和7-8月进行总计11.7 trillion和15.4 trillion的干预后回落至161下方。 德国央行行长约阿希姆·纳格尔表示通胀过高，道明证券经济学家预测加拿大央行将在12月将隔夜利率上调25个基点至2.75%。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T22:02:12+09:00",
+      "headline": "Fed Likely to Keep Raising Rates Despite Market Decline and Weak Jobs Report",
+      "source": "PrimeXBT",
+      "url": "https://primexbt.com/news/fed-likely-to-keep-raising-rates-despite-market-decline-and-weak-jobs-report/",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "Experts indicate that the Federal Reserve is expected to continue raising interest rates, including at its upcoming meeting, despite a recent stock market decline and a disappointing jobs report. Fed officials remain determined to cool inflation and work toward their 2% annual target, even amid growing concerns over potential monetary policy overtightening. The central bank previously raised rates in September and paused in October under the leadership of Kevin Warsh, continuing its multi-year effort to manage inflation.",
+      "summary_zh": "专家表示，尽管股市下跌且就业报告疲软，美联储仍可能继续加息，包括在下周的会议上。 美联储官员决心冷却通货膨胀并坚持既定方针，即便各方越来越担心过度收紧货币政策可能是一个错误。 在凯文·沃什的领导下，美联储曾在9月加息并在10月暂停加息，多年来一直在努力将通胀率拉回2%的年度目标。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T18:55:00+09:00",
+      "headline": "Yen Falls Below 161! Bank of Japan's \"Explicit\" Rate Hike Signal Falls Flat; Nomura Says U.S. Has Tacitly Allowed Solo Intervention Before 165",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/ad16d89c-8b72-4a0b-8855-25b43130fd3f",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "The Japanese yen fell below the 160 and 161 marks against the dollar, prompting an online meeting on Thursday between Japanese Finance Minister Satsuki Katayama and U. S. Treasury Secretary Scott Bessent. Nomura reported that Washington appears to have given Japan the green light to intervene alone before USD/JPY reaches 165, while joint intervention is unlikely. Bank of Japan Governor Kazuo Ueda signaled a possible rate hike in speeches, with Nomura expecting a 25 basis point hike in December and another in March 2027 to reach 1.75%. However, strong U. S. data drove the dollar higher, and Katayama stated that Japan and the U. S. share an understanding on exchange-rate issues and will take decisive action against deviations from fundamentals.",
+      "summary_zh": "日元兑美元汇率跌破160和161关口，迫使日本财务大臣片山皋月与美国财政部长斯科特·贝森特于周四举行了一次在线会议。 野村证券在报告中指出，华盛顿似乎已为日本单方面干预汇市亮起绿灯，前提是在美元兑日元达到165之前，而美国再次参与联合干预的可能性很低。 日本央行行长植田和男在讲话中暗示可能加息，野村预计日本央行将在12月加息25个基点，并在2027年3月再加息一次，使政策利率达到1.75%。 然而，强劲的美国数据推高了美元，片山皋月在会后表示，日美两国对汇率问题抱有共同理解，并将对背离基本面的走势采取果断行动。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T16:09:09+09:00",
+      "headline": "Trump Warns Rate Hike Would \"Kill the Economy,\" Reveals Warsh Call During Blackout",
+      "source": "Seoul Economic Daily",
+      "url": "https://en.sedaily.com/society/2026/12/05/trump-warns-rate-hike-would-kill-the-economy-reveals-warsh",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "President Donald Trump urged for a rate cut by disclosing details of a phone call with Chair Warsh during the Fed blackout period, while U. S. third-quarter GDP growth was revised sharply upward to 4.3% and new jobless claims reached a 57-year low of 181,000. Meanwhile, OpenAI's annualized revenue remained steady at about $50 billion for a second month, falling 20% short of internal targets, with cash burn surging to $45 billion. Additionally, the OECD raised its forecast for South Korea's real GDP growth to 3.8% this year and 3.1% next year, while projecting that potential growth will rise to 2.3% by 2028.",
+      "summary_zh": "美国总统唐纳德·特朗普在美联储静默期内通过披露与沃什主席的通话内容来施压降息，与此同时，美国第三季度GDP增长率被大幅上调至4.3%，新申请失业救济人数达到181,000人的57年新低。 另一方面，OpenAI的年化收入连续第二个月保持在约$50 billion，比内部目标低20%，其现金消耗则飙升至$45 billion。 此外，经合组织将韩国今年实际GDP增长预期上调至3.8%，明年上调至3.1%，并预计到2028年潜在增长率将上升至2.3%。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T11:12:00+09:00",
+      "headline": "Gold (XAUUSD), Silver, Platinum Forecasts – Gold Rebounds From Session Lows After NFP Report",
+      "source": "FXEmpire",
+      "url": "https://www.fxempire.com/forecasts/article/gold-xauusd-silver-platinum-forecasts-gold-rebounds-from-session-lows-after-nfp-report-1649903",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "Gold prices rebounded from session lows as traders reacted to a disappointing Non Farm Payrolls report showing the U. S. economy lost -6,000 jobs in November compared to expectations of +90,000. Treasury yields pulled back, with 2-year yields dropping below 4.80% and 10-year yields settling near 5.00%, while the U. S. dollar retreated from yearly highs. The FedWatch Tool indicated the probability of a 50 bps rate hike dropped from 7.5% to 5.4%, while a 25 bps hike probability rose from 92.5% to 84.8%. Silver also gained ground, settling above support at the $44.50 – $45.00 range, and platinum rebounded toward the $1350 level amid falling oil prices and rising demand for precious metals.",
+      "summary_zh": "由于交易员关注令人失望的非农就业报告，黄金价格从盘中低点反弹并走高。 该报告显示美国11月经济减少了-6,000个工作岗位，而分析师此前预计会增加+90,000个岗位。 国债收益率回落，2年期美债收益率跌破4.80%水平，10年期美债收益率收于近5.00%附近，美元也从年度高点回落。 美联储观察工具显示，即将召开的会议上加息50个基点的概率从7.5%降至5.4%，而加息25个基点的概率从92.5%上升至84.8%。 白银也获得涨幅，站稳于$44.50 – $45.00区间的支撑位上方，铂金则在油价下跌和贵金属需求上升的背景下向$1350水平反弹。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T10:55:00+09:00",
+      "headline": "NY Gold Futures Rise for Third Straight Session as Weak U.S. Employment Report Curbs Rate-Hike Expectations",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/8c57aa10-db2a-4d5f-bd50-95bfb27c41b7",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "COMEX February gold futures settled at $3,809.67 per troy ounce on Dec. 4, rising $38.77 or 1.03% to achieve a third straight day of gains following an unexpected decline in U. S. November nonfarm payrolls. The weak employment report dampened expectations for additional rate hikes next year and caused the 10-year Treasury yield to drop to around 4.99%, driving dollar selling and supporting gold. Meanwhile, silver fell 5.6% to $43.31 per troy ounce and platinum dropped 3.9% to $1,310.62. NYMEX January WTI oil futures also fell $1.30 or 1.54% to $83.06 a barrel amid concerns regarding a global crude supply glut and sluggish diesel demand in Europe and India.",
+      "summary_zh": "12月4日，COMEX 2月黄金期货收于每金衡盎司$3,809.67，较上一交易日上涨$38.77（1.03%），在美国11月非农就业人数意外下降后实现了连续第三天上涨。 疲软的就业报告缓和了对明年进一步加息的预期，并导致10年期美债收益率跌至4.99%左右，从而刺激了美元抛售并支撑了黄金。 同时，现货白银下跌5.6%至每金衡盎司$43.31，铂金下跌3.9%至$1,310.62。 受全球原油供应过剩担忧以及欧洲和印度柴油需求低迷的影响，NYMEX 1月WTI原油期货下跌$1.30（1.54%），收于每桶$83.06。"
+    },
+    {
+      "date": "2026.12.05",
+      "published_at": "2026-12-05T06:05:00+09:00",
+      "headline": "Today's Crypto News: Bitcoin, Ether and Altcoin Insights",
+      "source": "Investing News Network",
+      "url": "https://investingnews.com/cryptocurrency-market-recap/",
+      "language": "English",
+      "section": "宏观经济与投资 / Macro & Investment",
+      "summary": "On December 4, 2026, Bitcoin traded at US$48,732.92, up 5.1 percent over 24 hours, while Coinbase CEO Brian Armstrong announced a code red to accelerate post-quantum protections. The crypto market faced pressure after the US National Security Agency urged organizations to transition to stronger encryption due to AI findings that weaken current encryption. Additionally, the US Bureau of Labor Statistics reported a soft November jobs report with employers shedding 6,000 jobs. Simon-Peter Massabni of XS. com expects bounces to face aggressive selling until security upgrades progress and the Fed stops raising rates. Conversely, Abra CEO Bill Barhydt called the encryption issue an engineering problem rather than an existential one, and Curve Finance founder Michael Egorov noted that short-term fears are overblown since no practical quantum computer exists yet. Meanwhile, Metaplanet adjusted its capital allocation policy to allow sales of about 15 percent of its Bitcoin to secure financial flexibility, abandoning its goal of holding 100,000 BTC by the end of 2026 while maintaining a long-term goal of 210,000 BTC.",
+      "summary_zh": "在2026年12月4日，比特币价格为US$48,732.92，在过去24小时内上涨5.1 percent，同时Coinbase首席执行官Brian Armstrong宣布进入紧急状态以加速后量子保护。 由于美国国家安全局敦促各组织转向更强的加密技术，市场承受了压力。 此外，美国劳工统计局公布的11月就业报告表现疲软，雇主裁员6,000人。 XS. com的Simon-Peter Massabni预计，在安全升级取得进展且美联储停止加息之前，反弹将面临激进抛售。 相反，Abra创始人兼首席执行官Bill Barhydt认为加密问题是一个工程问题而非生存问题，Curve Finance创始人Michael Egorov则指出短期担忧被夸大了，因为目前并不存在实际的量子计算机。 同时，Metaplanet调整了其资本配置政策，允许出售约15 percent的比特币以确保财务灵活性和流动性，并放弃了在2026年底前持有100,000 BTC的目标，但保留了210,000 BTC的长期目标。"
     },
     {
       "date": "2026.12.05",
@@ -166,85 +254,8 @@
       "url": "https://finance.yahoo.com/markets/currencies/articles/weekly-spread-shaped-us-treasury-004116555.html",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "U. S. nonfarm payrolls unexpectedly fell by 6,000 in November, missing forecasts for a 90,000 gain, while yields on two-year notes slid nearly 10 basis points to 4.81% on Friday. Government bonds rallied during the week ending December 4 as a weak employment report led investors to scale back aggressive Federal Reserve rate hike expectations, pushing benchmark 10-year yields above 5% on Friday. Shorter-dated Treasuries posted stronger gains than longer maturities, with the 2-year yield jumping about 10 basis points to 4.81%, lowering the spread between the 10-year and 2-year yield to 0.21%, its lowest since December 2024. Safe-haven demand received additional support from slumping equities following an OpenAI revenue report and falling cryptocurrencies, while traders still fully price a quarter-point Fed hike on December 9 alongside two additional increases by June followed by potential rate cuts by late 2027.",
-      "summary_zh": "美国11月非农就业人数意外减少6,000人，远不及预期增加90,000人的预测，周五两年期美债收益率下滑近10个基点至4.81%。 在截至12月4日的一周内，由于疲软的就业报告促使投资者缩减对美联储明年激进加息的押注，政府债券出现反弹，基准10年期收益率在周五升至5%以上。 短期美债涨幅大于长期美债，其中2年期收益率跳升约10个基点至4.81%，10年期与2年期美债收益率利差收窄至0.21%，创下2024年12月以来的最低水平。 受OpenAI营收报告拖累的股市暴跌以及加密货币的下跌，为避险债务提供了额外的需求支撑。 同时，交易员仍完全定价美联储将在12月9日加息25个基点，并在6月前再加息两次，随后在2027年底前后可能转向降息。"
-    },
-    {
-      "date": "2026.12.05",
-      "published_at": "2026-12-05T01:32:44+09:00",
-      "headline": "Stock Market Today, December 4, 2026: OpenAI Slowdown Hits Tech as Jobs Report Lowers Yields",
-      "source": "Eurasia Business News",
-      "url": "https://eurasiabusinessnews.com/2026/12/04/stock-market-today-december-4-2026-openai-slowdown-hits-tech-as-jobs-report-lowers-yields/",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "U. S. stocks slid on Friday, December 4, 2026, with the Nasdaq Composite down about 2% and the S&P 500 down 1% after a report that OpenAI is lagging its internal revenue targets. The Wall Street Journal reported that OpenAI ended November with about $50 billion in annualized revenue, nearly 20% below its internal quarterly outlook, with sources pointing to the lackluster debut of its latest model, GPT-6.2. Semiconductor and memory stocks like Nvidia, AMD, Micron, and Sandisk suffered the most, while Mohamed El-Erian of Allianz cited tighter export restrictions on tech sales to China, cybersecurity concerns, and OpenAI's revenue shortfall. Meanwhile, the Labor Department reported the U. S. lost 6,000 jobs in November, lowering the unemployment rate to 4.0% and pushing the 10-year Treasury yield down 10 basis points to 5.04%. Oil extended its decline with Brent near $90.96 and WTI at $82.74, gold and silver retreated, and Bitcoin traded near $51,155.84, its lowest since August 2024.",
-      "summary_zh": "2026年12月4日周五，美国股市下跌，纳斯达克综合指数下跌约2%，标普500指数下跌1%，此前有报道称OpenAI的营收落后于内部目标。 《华尔街日报》报道称，OpenAI结束11月时的年化营收约为$50 billion，比其内部季度预期低近20%，知情人士将此归咎于其最新模型GPT-6.2的表现乏善可陈。 英伟达、AMD、美光和闪迪等半导体及存储股票受创最重，安联的穆罕默德·埃尔-埃里安指出，对华技术销售出口限制收紧、网络安全担忧以及OpenAI的营收 shortfall 是原因所在。 与此同时，劳工部报告称美国11月减少了6,000个工作岗位，失业率降至4.0%，10年期美债收益率下跌10个基点至5.04%。 石油价格延续跌势，布伦特原油交投于90.96美元附近，WTI原油报82.74美元，黄金和白银回落，比特币则交投于51,155.84美元附近，创下2024年8月以来的最低水平。"
-    },
-    {
-      "date": "2026.12.04",
-      "published_at": "2026-12-04T22:46:30+09:00",
-      "headline": "USD/JPY: Currency Intervention vs Market Fundamentals — Can Japan Halt the Yen?",
-      "source": "Investing.com",
-      "url": "https://www.investing.com/analysis/usdjpy-currency-intervention-vs-market-fundamentals--can-japan-halt-the-yen-200692925",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "USD/JPY breached the 160.000 threshold, prompting consultations between US and Japanese finance ministers who reaffirmed commitment to coordinating exchange rate operations. Cumulative intervention expenditure has neared ¥27 trillion, or approximately $170 billion, with potential to exceed $200 billion by December if depreciation continues. The primary driver of the yen's weakness remains the substantial interest rate differential between the US and Japan, alongside carry trade popularity. On 4 December, USDJPY traded near 161.050 with immediate resistance at 161.440 and support at 160.280, while upcoming events include the US employment report, Fed rate decision, US inflation figures, and the Bank of Japan meeting on 18 December.",
-      "summary_zh": "美元兑日元突破160.000关口，促使美日财务官员再次接触并重申协调外汇市场操作。 日本为支持本币的累计支出已接近¥27 trillion（约合$170 billion），若12月前继续干预可能超过$200 billion。 日元持续疲软的主要阻碍是两国之间的大幅利率差以及套利交易的普遍存在。 12月4日，美元兑日元交投于161.050附近，即时阻力位在161.440，支撑位在160.280，即将迎来的重要日程包括美国就业报告、美联储利率决议、美国通胀数据以及12月18日的日本央行货币政策会议。"
-    },
-    {
-      "date": "2026.12.04",
-      "published_at": "2026-12-04T18:55:45+09:00",
-      "headline": "Gold Price Today: XAU/USD Below $3,700 Before NFP",
-      "source": "Mitrade",
-      "url": "https://www.mitrade.com/au/insights/commodity-analysis/gold-price/gold-price-below-3700-before-nfp",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Gold fell sharply on Friday, reversing part of Thursday's rally as investors reduced exposure ahead of the US employment report, with spot gold trading around US$3,645.16. The US dollar reached a 21-month high on Friday, creating headwinds alongside rate expectations that reduce the appeal of non-interest-bearing gold. Reuters reported that Thursday's rally coincided with a cryptocurrency sell-off and safe-haven demand. Morningstar preview figures from FactSet anticipated nonfarm payrolls, while scenarios depend on hiring and wage data. Technically, US$3,600 serves as immediate support, and US$3,680–US$3,700 is the recovery zone to watch following the Bureau of Labor Statistics' November Employment Situation report.",
-      "summary_zh": "由于投资者在美国就业报告公布前减少敞口，黄金在周五大幅下跌，回吐了周四的部分涨幅，现货黄金交易价格在US$3,645.16左右。 美元在周五创下21个月新高，与利率预期一同构成逆风，降低了不产生利息的黄金的吸引力。 路透社报道称，周四的涨幅与加密货币抛售及避险需求增加同时发生。 晨星引述FactSet的预测涵盖了非农就业数据，具体情境则取决于招聘和工资数据。"
-    },
-    {
-      "date": "2026.12.04",
-      "published_at": "2026-12-04T15:13:32+09:00",
-      "headline": "Gold and Silver Price Forecast: Crypto Selloff Fuels Rally Before NFP",
-      "source": "FXEmpire",
-      "url": "https://www.fxempire.com/forecasts/article/gold-and-silver-price-forecast-crypto-selloff-fuels-rally-before-nfp-1649690",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Gold and silver rose to two-week highs as funds moved out of crypto markets, with gold gaining 1.98% to close at $3,733 an ounce and silver gaining 3.15% to close at $45.89 on Thursday. WTI oil price drops and a drop in the ISM services PMI employment sub-index to 48.9 also influenced sentiment. Friday's non-farm payrolls report will help determine if the metals' up-leg continues, with consensus expecting around 90,000 jobs. Gold needs to hold $3,660 on a closing basis to target $4,000 and $3,500 on the downside, while silver immediate support levels on Friday remain at $45 and $44, with $44 being the critical threshold to maintain further advances.",
-      "summary_zh": "随着资金流出加密货币市场，黄金和白银升至两周高点，周四黄金上涨1.98%收于每盎司$3,733，白银上涨3.15%收于$45.89。 WTI油价下跌以及ISM服务业PMI就业分项指数降至48.9也影响了市场情绪。 周五的非农就业报告将决定贵金属的上涨行情能否延续，市场共识预期新增就业岗位约为90,000个。 黄金收盘必须守住$3,660以看向$4,000并维持下行支撑$3,500，而白银周五的即时支撑位在$45和$44，其中$44是维持进一步上涨的关键门槛。"
-    },
-    {
-      "date": "2026.12.05",
-      "published_at": "2026-12-05T01:53:01+09:00",
-      "headline": "Japanese Yen losses against US Dollar remain capped by intervention risk - OCBC",
-      "source": "www.tmgm.com",
-      "url": "https://www.tmgm.com/en-eu/analysis/market-news/article/japanese-yen-intervention-risk-limits-losses-against-us-dollar-ocbc-202612041628",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "According to OCBC FX Strategist Sim Moh Siong, the US Dollar faces a sharply higher risk of intervention if it reaches 162–163 against the Japanese Yen. US Treasury Secretary Scott Bessent and Japanese Finance Minister Satsuki Katayama reaffirmed close coordination, pulling USD/JPY back below 161. Japan spent JPY11.7tn in April and May and a record JPY15.4tn in late July and early August, equivalent to roughly USD73bn and USD96bn respectively, while official reserve assets stood at USD1.18tn at end-October. OCBC expects a gradual Yen recovery in 2027 supported by Bank of Japan tightening, improving capital flows, and the Yen's role as a hedge against US AI-related risks, favoring lower EUR/JPY.",
-      "summary_zh": "根据华侨银行外汇策略师沈茂雄（Sim Moh Siong）的观点，如果美元兑日元达到162至163区间，将面临显著更高的干预风险。 美国财政部长斯科特·贝森特和日本财务大臣片山皋月重申了密切协调，将美元兑日元拉回161下方。 日本在4月和5月花费11.7万亿日元，并在7月下旬至8月上旬花费创纪录的15.4万亿日元，分别相当于约730亿美元和960亿美元，截至10月底官方储备资产为1.18万亿美元。 华侨银行预计，在日本央行收紧政策、资本流动改善以及日元作为对冲美国人工智能相关风险角色的支持下，日元将在2027年逐渐复苏，并倾向于看跌欧元兑日元。"
-    },
-    {
-      "date": "2026.12.04",
-      "published_at": "2026-12-04T23:49:33+09:00",
-      "headline": "Dollar drops after jobs report but still up for the week",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-heads-sixth-weekly-gain-021529818.html",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "The dollar fell on Friday after nonfarm payrolls dropped by 6,000 jobs last month, missing Reuters poll forecasts of a 90,000 gain, and October's increase was revised down to 144,000. Despite the drop, the dollar remained on track for its sixth straight weekly advance. The dollar index fell 0.17% to 104.91, while the euro was up 0.1% at $1.0828. Against the Japanese yen, the dollar weakened 0.12% to 160.68, staying past the 160 level that is widely viewed as an intervention trigger by Tokyo. Meanwhile, the University of Michigan's Consumer Sentiment Index increased to 55.7 this month, and the Bank of Japan expects price pressures to intensify next year due to producer costs, food inflation, a weak yen, and government spending.",
-      "summary_zh": "由于上个月非农就业岗位减少了6,000个，远低于路透社调查预测的增加90,000个，且10月份的增幅被向下修正至144,000个，美元于周五下跌，但仍有望迎来连续第六周上涨。 美元指数下跌0.17%至104.91，欧元上涨0.1%至$1.0828。 兑日元方面，美元走软0.12%至160.68，仍维持在被东京视为干预触发点的160关口上方。 同时，密歇根大学消费者信心指数本月升至55.7，日本央行相关人士认为由于生产成本、食品通胀、日元疲软和政府支出，明年价格压力将加剧。"
-    },
-    {
-      "date": "2026.12.04",
-      "published_at": "2026-12-04T23:16:39+09:00",
-      "headline": "Weak November Jobs Report Fails to Shake Bets on December Fed Rate Hike",
-      "source": "bloomingbit",
-      "url": "https://en.bloomingbit.io/feed/news/125915",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "U. S. nonfarm payrolls unexpectedly fell by 6,000 in November from the previous month, missing market expectations of a 92,000 increase, as shown in a report released at about 10:30 p. m. on Dec. 4. Despite this slowdown in employment, interest-rate futures markets overwhelmingly maintained expectations for a Federal Reserve rate hike at the upcoming meeting next week. According to CME FedWatch data on Dec. 4, the probability of a 0.25 percentage-point benchmark rate increase stands at 92.6%, the odds of a 0.50 percentage-point hike are 7.4%, and the probability of a pause is 0%. Franklin Templeton Institute chief investment strategist Jeff Schulze stated that one month of employment data is insufficient to judge the broader trend and that he still expects the Fed to raise rates next week despite the weak November jobs report.",
-      "summary_zh": "美国11月非农就业人数较前一个月意外减少6,000人，而市场此前预期为增加92,000人，该报告于12月4日晚10点30分左右发布。 尽管就业增长放缓，利率期货市场仍压倒性地预期美联储将在下周的会议上加息。 根据12月4日的CME FedWatch数据，美联储在12月会议上将基准利率上调0.25个百分点的概率为92.6%，上调0.50个百分点的概率为7.4%，维持利率不变的概率为0%。 富兰克林邓普顿研究所首席投资策略师杰夫·舒尔茨表示，一个月的就业数据不足以判断整体趋势，尽管11月就业报告疲软，他依然预计美联储将在下周加息。"
+      "summary": "During the week ending December 4, U. S. government bonds rallied after a November employment report showed nonfarm payrolls unexpectedly falling by 6,000, missing forecasts for a 90,000 gain. Benchmark 10-year yields rose above 5% on Friday, and shorter-dated Treasuries posted stronger gains as traders questioned the pace of tightening. The 2-year yield jumped about 10 basis points to 4.81% on Friday. The spread between the U. S. 10-year yield and the U. S. 2-year yield ticked lower to 0.21%, reaching its lowest since December 2024. Safe-haven debt demand was supported by slumping U. S. equities and falling cryptocurrencies, with Bitcoin dropping to a two-year low and stocks weakening after a report that OpenAI fell short of revenue targets. Traders fully price a quarter-point Fed hike on December 9, and now anticipate two additional increases by June followed by a potential pivot toward rate cuts by late 2027.",
+      "summary_zh": "在截至12月4日的一周内，美国政府债券反弹，此前11月就业报告显示非农就业人数意外减少6,000人，未达到90,000人增加的预期。 基准10年期收益率在周五升至5%以上，由于交易员对紧缩步伐提出质疑，短期美债录得更强劲的涨幅。 2年期收益率在周五跳涨近10个基点至4.81%。 美国10年期与2年期国债收益率之差微跌至0.21%，创下自2024年12月以来的最低水平。 避险债务需求得到了美国股市下跌和加密货币下挫的支持，其中比特币跌至两年低点，且在有报道称OpenAI未达到营收目标后股市走弱。 交易员完全定价美联储将在12月9日加息25个基点，并预计到6月前还将再加息两次，随后在2027年末可能转向降息。"
     }
   ]
 }
