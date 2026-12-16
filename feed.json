@@ -1,107 +1,140 @@
 {
   "kind": "market",
-  "updated_at": "2026-12-16T19:06:19.969632+09:00",
+  "updated_at": "2026-12-17T05:31:51.202979+09:00",
   "status": {
-    "state": "ok",
-    "checked_at": "2026-12-16T19:06:19.969632+09:00",
-    "latest_article_at": "2026-12-16T17:45:00+09:00",
-    "articles": 20,
+    "state": "partial",
+    "checked_at": "2026-12-17T05:31:51.202979+09:00",
+    "latest_article_at": "2026-12-17T05:25:00+09:00",
+    "articles": 19,
     "sections": {
-      "美国股市 / US Market": 7,
+      "美国股市 / US Market": 8,
       "日本株式市場 / Japan Market": 5,
-      "宏观经济与投资 / Macro & Investment": 8
+      "宏观经济与投资 / Macro & Investment": 6
     },
     "shortfalls": {},
-    "translations_missing": 0
+    "translations_missing": 5
   },
   "articles": [
     {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T17:45:00+09:00",
-      "headline": "Tesla Chair’s TSLA Stake Hits $49M With Zero Shares Sold — Morningstar Sees 30% Upside After EU FSD Win",
-      "source": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-chair-tsla-stake-hits-49-million-with-zero-shares-sold-morningstar-sees-30-upside-after-eu-fsd-win/cNdGPqURaRx",
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T05:25:00+09:00",
+      "headline": "Micron's $8.5 Billion Apple Deal Ignites Chip Rally; S&P 500 Jumps 1.22%",
+      "source": "finance.biggo.com",
+      "url": "https://finance.biggo.com/news/ecf1c2bd-e5a3-4898-9c8b-c7d15c4ee2c9",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Tesla board Chairman Robyn Denholm exercised 49,387 expiring options on Dec. 11 at $125.81 a share and kept every single share, boosting her direct stake to 134,387 shares valued at approximately $49 million. This deviation from her past practice of immediate selling coincided with EU countries voting to approve Tesla's Level 2 Full Self-Driving software across the bloc. Morningstar analyst Seth Goldstein maintained a $475 fair value estimate, representing nearly 30% upside from the previous close, while anticipating double-digit Q4 delivery growth. Meanwhile, retail sentiment on Stocktwits remained bearish despite the stock posting a 398% message volume increase over the past month.",
-      "summary_zh": "特斯拉董事会主席罗宾·德霍姆于12月11日以每股$125.81的价格行使了49,387份即将到期的期权，且未出售任何股份，使其直接持股数增至134,387股，价值约$49 million。 这一举动打破了其以往行权后立即抛售的惯例，恰逢欧盟国家投票批准特斯拉在整个欧盟范围内使用辅助驾驶软件。 晨星分析师塞思·戈德斯坦维持$475的公允价值估计，较上次收盘价隐含近30%的上升空间，并预计第四季度交付量将实现双位数增长。 与此同时，尽管该股过去一个月的消息量激增398%，Stocktwits上的散户情绪仍保持看跌。"
+      "summary": "Micron's $8.5 Billion Apple Deal Ignites Chip Rally; S&P 500 Jumps 1.22% U. S. stocks closed sharply higher on Wednesday, with semiconductor shares leading a broad advance after Micron Technology's multibillion-dollar supply agreement with Apple lifted sentiment across the chip sector. The S&P 500 gained 83.78 points, or 1.22%, to 6,977.24, while the Nasdaq Composite added 354.85 points, or 1.54%, to 23,461.28.",
+      "summary_zh": ""
     },
     {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T17:21:00+09:00",
-      "headline": "Why Is LAES Stock Plunging 21% Overnight Today?",
-      "source": "Stocktwits",
-      "url": "https://stocktwits.com/news-articles/markets/equity/why-is-laes-stock-plunging-21-overnight-today/cNdGT8mRaRA",
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T05:17:00+09:00",
+      "headline": "Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475?",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/16/tesla-is-down-19-this-year-even-as-its-chair-kept-every-share-from-her-final-option-exercise-what-will-it-take-to-get-tsla-stock-back-to-475/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "SEALSQ Corp. announced a $150 million registered direct offering priced at $3 per share by selling 50 million ordinary shares or pre-funded warrants to institutional investors, while also lowering the exercise price of existing Class D warrants from $9.25 to $5.60 per share. The capital raise, aimed at funding acquisitions and strengthening the balance sheet, triggered a 21% overnight plunge in LAES stock. Geneva-based SEALSQ projects 2026 revenue of at least $28.5 million, representing a 56% year-on-year jump, driven by VaultIC security chips, recurring services, and early post-quantum projects. For 2027, the company forecasts revenue between $45 million and $55 million, targeting $50 million, supported by a recent Dec. 9 partnership with Texas Instruments Inc.",
-      "summary_zh": "SEALSQ Corp. 宣布通过以每股$3的价格向机构投资者出售50万股普通股或预先funded的认股权证，进行一项$150 million的注册直接发行，同时将现有D类认股权证的行权价从每股$9.25下调至$5.60。 这项旨在资助收购并加强资产负债表的融资计划，导致LAES股票在盘后暴跌21%。 总部位于日内瓦的SEALSQ预计2026年营收至少为$28.5 million，同比增长56%，主要受VaultIC安全芯片、稳定经常性服务和早期后量子芯片项目的驱动。 展望2027年，该公司预测营收在$45 million至$55 million之间，目标为$50 million，并得到12月9日与德州仪器公司最新合作伙伴关系的支持。"
+      "summary": "Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475? Board chair Robyn Denholm of Tesla (NASDAQ:TSLA | TSLA Price Prediction) broke her habit of exercising stock options and selling right away, keeping every share from her final batch in a rough year for the company. Tesla stock is down 19% year to date (YTD) at a recent price of $363.34.",
+      "summary_zh": ""
     },
     {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T17:16:52+09:00",
-      "headline": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T02:23:00+09:00",
+      "headline": "Stock Market Today: Stock Market News And Analysis",
+      "source": "Investor's Business Daily",
+      "url": "https://www.investors.com/news/stock-market-today-stock-market-news/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "LATEST MARKET UPDATES Stock Market Today: Nasdaq Climbs As Micron Pops; Bitcoin Slide Weighs On Crypto Names (Live Coverage)The Dow Jones Industrial Average rose alongside other major stock indexes Wednesday, recovering from a sell-off fueled by AI-trade and inflation worries. Caterpillar helped lift the Dow on the stock market today. . . Read More Dow Jones Futures: Techs Signal Strong Open Again. … Copyright ©2026 Investor's Business Daily, LLC. All rights reserved. 87990cbe856818d5eddac44c7b1cdeb8",
+      "summary_zh": ""
+    },
+    {
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T02:06:56+09:00",
+      "headline": "Tesla Seeks California’s Approval To Test Fully Driverless Robotaxis: Willing To Face Same ‘Public Scrutiny’ As Waymo, Says Analyst",
       "source": "TradingView",
-      "url": "https://www.tradingview.com/news/stocktwits:a69cbfdcf094b:0-tsmc-a-stronger-buy-after-ai-selloff-goldman-sachs-says-as-chip-stocks-rally-on-us-china-cooperation-hopes/",
+      "url": "https://www.tradingview.com/news/stocktwits:c1cf489fa094b:0-tesla-seeks-california-s-approval-to-test-fully-driverless-robotaxis-willing-to-face-same-public-scrutiny-as-waymo-says-analyst/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Goldman Sachs raised its price target on TSMC to NT$3,500 from NT$3,300 and its U. S. -listed shares target to $700 from $660 while keeping a buy rating, noting an attractive P/E ratio of 10.8 times based on 2028 estimated earnings. The bank estimates that advanced processes will drive a 20% compound annual growth rate in average wafer prices from 2025 to 2029 and projects capital expenditures to increase to $64 billion in 2026 and $123 billion by 2029. Additionally, chip stocks gained in overnight trading following a meeting between U. S. President Donald Trump and Chinese President Xi Jinping near Miami, where both sides agreed to cooperate in the semiconductor sector. TSMC is also reportedly considering a 10% price increase for mature-node manufacturing.",
-      "summary_zh": "高盛将台积电的目标价从NT$3,300上调至NT$3,500，美股目标价从$660上调至$700，并重申买入评级，指出基于2028年估计收益的市盈率仅为10.8倍。 该行估计，先进工艺将推动2025年至2029年平均晶圆价格实现20%的复合年增长率，并预计资本支出将在2026年增至$64 billion，到2029年进一步攀升至$123 billion。 此外，在美国总统唐纳德·特朗普与中国国家主席习近平在迈阿密附近举行会晤、双方同意在芯片领域进行合作之后，芯片股在盘后交易中上涨。 据报道，台积电还在考虑对成熟制程制造提价10%。"
+      "summary": "Tesla Seeks California’s Approval To Test Fully Driverless Robotaxis: Willing To Face Same ‘Public Scrutiny’ As Waymo, Says Analyst - Tesla presently holds only a permit for testing with a safety driver in California. - Approval would open a major new revenue opportunity while intensifying rivalry with established players such as Alphabet Inc’s Waymo and Amazon. com’s Zoox, which already operate in the state.",
+      "summary_zh": ""
     },
     {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T16:44:00+09:00",
-      "headline": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T01:43:10+09:00",
+      "headline": "US Stock Market Today: Nasdaq Rebounds as AI Chip Stocks Rally After Dow’s 786-Point Sell-Off",
+      "source": "Stocks Down Under",
+      "url": "https://stocksdownunder.com/us-stock-market-today-nasdaq-rebounds-ai-chip/",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Why Is the US Stock Market Recovering Today? US stocks traded mixed on Wednesday, December 16, as a rally in semiconductor shares helped the Nasdaq Composite and S&P 500 recover some ground following Tuesday’s sharp Wall Street sell-off. During late-morning trading, the Nasdaq Composite gained 0.07% to 23,122.93, while the S&P 500 rose 0.12% to 6,901.76. However, the Dow Jones Industrial Average remained under pressure, falling 34.88 points, or 0.07%, to 47,678.63.",
+      "summary_zh": ""
+    },
+    {
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T00:35:16+09:00",
+      "headline": "Nvidia leads Wall Street higher, even as most of the US stock market falls",
+      "source": "Idaho State Journal",
+      "url": "http://www.idahostatejournal.com/news/nvidia-leads-wall-street-higher-even-as-most-of-the-us-stock-market-falls/article_93a003bd-cb33-5a2e-93db-21e5c388da92.html",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Wall Street gained ground Wednesday, led by influential technology and computer chip stocks, recovering from earlier turbulent trading and a report showing weakened U. S. business growth. The S&P 500 added 0.6%, the Dow Jones Industrial Average rose 114 points or 0.2% to 1:30 p. m. Eastern time, and the Nasdaq composite climbed 0.8%. Micron Technology rallied 5.8% after expanding its partnership with Apple and developing in-house 5G modems. AI chip companies such as Advanced Micro Devices rose 6.5% and Broadcom gained 2.1% following reports that President Donald Trump told China's leader at the Group of 20 summit that the United States is willing to export more computing chips to China. Meanwhile, Nvidia pared its gain to 1.2% amid questions over export controls, airlines fell as Brent crude oil added 3.6% to $86.20 per barrel, and cryptocurrency stocks sank as bitcoin dropped below $43,000. S&P Global reported that U. S. business activity growth slipped to a nine-month low due to high inflation, tariff uncertainty, financial market swings, and higher interest rates. The 10-year Treasury yield rose to 4.89%, while international indexes fell across much of Europe and Asia, with France's CAC 40 dropping 1.4% and Hong Kong's Hang Seng losing 0.8%.",
+      "summary_zh": "华尔街股市在周三走高，受具有影响力的科技股和计算机芯片股引领，从早盘的动荡交易及美国企业增长疲软的报告中恢复。 标普500指数上涨0.6%，道琼斯工业平均指数在美东时间下午1点30分前上涨114点或0.2%，纳斯达克综合指数上涨0.8%。 美光科技大涨5.8%，此前该公司宣布扩大与苹果的合作并开发自研5G调制解调器。 由于有报道称中国领导人在二十国集团峰会上表示特朗普总统称美国愿意向中国出口更多计算芯片，人工智能芯片公司表现强劲，其中超威半导体上涨6.5%，博通上涨2.1%。 与此同时，英伟达在出口管制相关质疑中将涨幅收窄至1.2%；由于布伦特原油价格上涨3.6%至86.20美元，航空股下跌；加密货币相关股票因比特币跌破43000美元而下挫。 标普全球报告称，由于高通胀、关税不确定性、金融市场剧烈波动以及更高利率，美国商业活动增速降至九个月低点。 10年期美债收益率升至4.89%，而欧洲和亚洲大部分地区的股指下跌，法国CAC 40指数下跌1.4%，香港恒生指数下跌0.8%。"
+    },
+    {
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T00:19:35+09:00",
+      "headline": "Adobe upgraded, Salesforce downgraded: Wall Street's top analyst calls",
       "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-avgo-mu-amd-jump-074436172.html",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-chevron-upgraded-wall-streets-134235004.html",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Shares of Nvidia, Broadcom, Micron Technology, and Advanced Micro Devices climbed in overnight trading as Beijing reported that President Donald Trump was open to exporting more chips to China. The discussions followed a private dinner meeting between Trump and Chinese President Xi Jinping near Miami, where both sides agreed to cooperate in the semiconductor sector. However, partner George Chen of The Asia Group cautioned that the announcement sounded more like diplomatic language. Meanwhile, Broadcom replaced Nvidia as Bank of America's top semiconductor pick for 2027, and Nvidia recently faced additional complications after halting H200 shipments to China and experiencing a 25% tariff requirement following U. S. inspection mandates.",
-      "summary_zh": "随着北京方面报道称美国总统唐纳德·特朗普对向中国出口更多芯片持开放态度，英伟达、博通、美光科技和超威半导体的股价在盘后交易中上涨。 此前，特朗普与中国国家主席习近平在迈阿密附近举行了闭门晚宴，双方同意在半导体领域进行合作。 不过，亚洲集团合伙人乔治·陈警告称，这一声明听起来更像是外交语言。 与此同时，博通取代英伟达成为美国银行2027年首选的半导体股票，而英伟达在停止向中国发运H200芯片并在美国检查后面临25%关税要求之后，近期遭遇了更多的复杂情况。"
+      "summary": "Wall Street research firms issued key ratings changes and initiations for major companies. KeyBanc upgraded Adobe to Sector Weight from Underweight, citing valuation floors being reached, but downgraded Salesforce to Underweight with a $145 price target due to unimproved fundamentals. HSBC upgraded General Motors to Buy from Hold with a $105 price target. Barclays upgraded Caterpillar to Overweight with a $625 price target and upgraded Icon to Overweight with an unchanged $230 target. Piper Sandler upgraded Procter & Gamble to Overweight with a $194 target, while downgrading Hershey to Neutral with a $171 target and PepsiCo to Neutral with a $134 target due to softer sales outlooks and inflationary pressures. Morgan Stanley double downgraded General Dynamics to Underweight with a $400 target. Baird downgraded Nebius to Neutral with a $110 target citing data center execution risks. In initiations, Piper Sandler covered Anthropic with an Overweight rating and $170 target, noting revenue expanded 45 times in six quarters. Susquehanna initiated Cerebras Systems with a Positive rating and $150 target. Mizuho initiated AppLovin with an Outperform rating and $550 target, and Trade Desk with an Underperform rating and $12 target. Goldman Sachs reinstated coverage of Fox Corp with a Buy rating and $89 target, and Skydance with a Neutral rating and $7.50 target.",
+      "summary_zh": "华尔街研究机构对多家大公司发布了关键的评级调整和首次覆盖。 KeyBanc将Adobe从减持上调至行业权重，称其估值和预期正在触底，但以基本面未改善为由将Salesforce下调至减持，目标价为145美元。 汇丰银行将通用汽车从持有上调至买入，目标价105美元。 巴克莱银行将卡特彼勒上调至增持，目标价625美元，并将Icon上调至增持，目标价维持230美元。 派珀·桑德勒将宝洁上调至增持，目标价194美元，同时因销售前景趋软和通胀压力，将好时下调至中性，目标价171美元，并将百事可乐下调至中性，目标价134美元。 摩根士丹利将通用动力双重降级至减持，目标价400美元。 贝尔德将涅必斯下调至中性，目标价110美元，理由是数据中心执行风险增加。 在首次覆盖方面，派珀·桑德勒给予Anthropic增持评级和170美元目标价，指出其收入在六个季度内扩大了45倍。 萨斯奎哈纳给予Cerebras Systems正面评级和150美元目标价。 瑞穗给予AppLovin跑赢大盘评级和550美元目标价，并给予Trade Desk跑输大盘评级和12美元目标价。 高盛恢复对福克斯公司的覆盖，给予买入评级和89美元目标价，并恢复对Skydance的覆盖，给予中性评级和7.50美元目标价。"
     },
     {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T15:03:00+09:00",
-      "headline": "MSFT, GOOGL, CAT, MDLZ, BAC, SCHW: Analyst Says Wall Street Is Overlooking These 6 Discounted Blue-Chip Giants For 2027",
-      "source": "Yahoo Finance",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/msft-googl-cat-mdlz-bac-060327205.html",
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T00:17:00+09:00",
+      "headline": "Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/16/arms-next-growth-opportunity-could-change-its-2027-earnings-outlook/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Morningstar analyst Dave Sekera highlighted six discounted blue-chip stocks, including Microsoft, Alphabet, and Bank of America, on the Morning Filter podcast. Microsoft is trading at a 27% discount to Morningstar's fair value estimate, offering long-term balance against AI's operational impacts. Alphabet trades at a 40% discount, with Morningstar viewing threats to Google Search as overblown, supported by Google Cloud and in-house AI models, though ARK Invest's Cathie Wood warned that traditional search is under threat in the agentic age. Caterpillar is trading at a 30% discount after a 50% drop from its June peak, backed by infrastructure, mining, and power generation demand, while Mondelez International trades at a 16% discount with a 3.2% dividend yield.",
-      "summary_zh": "晨星分析师戴夫·塞克拉在Morning Filter播客中重点介绍了六只折价的蓝筹股，包括微软、字母表和美国银行。 微软目前的交易价格较晨星的公允价值估计折价27%，为应对人工智能的运营影响提供了长期平衡。 字母表则折价40%，晨星认为对谷歌搜索的威胁被夸大了，并得到谷歌云和内部AI模型的支持，不过ARK投资管理公司的凯茜·伍德警告称，传统搜索业务在代理时代正面临威胁。 卡特彼勒在自6月份高点下跌50%后以30%的折价交易，受到基础设施、采矿和发电需求的支撑，而亿滋国际则以16%的折价交易并提供3.2%的股息收益率。"
+      "summary": "Arm Holdings is expanding its traditional royalty-based business model by directly selling production silicon, specifically its first data center chip, the Arm AGI CPU, which CEO Rene Haas describes as turning one great business into two. Arm shares are up 36.35% year to date at $156.44. Wall Street analysts maintain an average one-year price target of $267.73 with 8 Strong Buy ratings, 21 Buy ratings, and 1 Sell, anticipating revenue to grow 37% from $6.11 billion in fiscal 2027 to $8.39 billion in fiscal 2028, with EPS estimates rising from $2.2633 to $3.0943. To reach a $300 stock price, Arm would require higher earnings or a valuation multiple increase. Key growth drivers include AGI CPU revenue reaching up to $2 billion across fiscal 2027 and 2028 with Meta Platforms as its chief customer, data center server share growth exceeding 50% in 2025, an expanded data center CPU opportunity estimated at $200 billion or more by 2030, and a 50% jump in license revenue to $773 million. Challenges include early AGI CPU gross margins in the 30% to 40% range, high memory prices impacting smartphone sales, and an unresolved lawsuit with Qualcomm. Management plans to update its AGI CPU outlook in the fiscal Q3 report.",
+      "summary_zh": "Arm控股正在通过直接销售生产硅片（即其首款数据中心芯片Arm AGI CPU）来扩展其传统的专利费商业模型，首席执行官勒内·哈斯将其描述为将一项伟大的业务变成两项。 Arm股价今年迄今上涨36.35%，报156.44美元。 华尔街分析师维持267.73美元的平均一年期目标价，拥有8个强力买入评级、21个买入评级和1个卖出评级，预计2027财年营收将从$6.11 billion增长37%至2028财年的83.9亿美元，每股收益预计从2.2633美元增至3.0943美元。 若要达到300美元的股价，Arm需要更高的盈利或估值倍数上升。 主要的增长驱动因素包括：在2027和2028财年期间，以Meta平台公司为主要客户的AGI CPU营收达到多达20亿美元；2025年数据中心服务器份额增长超过50%；到2030年，数据中心CPU市场机会扩大至估算2000亿美元或更多；以及许可收入跃升50%至7.73亿美元。 面临的挑战包括AGI CPU初期毛利率在30%至40%之间、高内存价格对智能手机销售的影响，以及与高通未解决的诉讼。 管理层计划在第三财季报告中更新其AGI CPU前景。"
     },
     {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T09:02:00+09:00",
-      "headline": "US MARKET CLOSE | Dow Plunges Nearly 800 Points, Nasdaq Falls Nearly 1%, Both Turn Negative for the Year; Nvidia Drops Over 3%",
-      "source": "TradingView",
-      "url": "https://www.tradingview.com/news/binance_news:834285bf3094b:0-us-market-close-dow-plunges-nearly-800-points-nasdaq-falls-nearly-1-both-turn-negative-for-the-year-nvidia-drops-over-3/",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "On Tuesday, US stock markets fell as the Dow Jones Industrial Average dropped 785 points or 1.6%, the S&P 500 lost 1.3%, and the Nasdaq declined 0.9%, turning both the Dow and Nasdaq negative for the year. Nvidia shares fell over 3%, extending losses to a more than 35% drop year-to-date. Conversely, Oracle shares rose 10% following strong earnings, revenue, and guidance, driven by its AI infrastructure expansion. Meanwhile, November producer price index data showed a 0.1% month-over-month decline, but core PPI rose 0.4%, exceeding expectations and fueling investor concerns over potential 2027 interest rate hikes by the Federal Reserve and ongoing tech volatility.",
-      "summary_zh": "周二美国股市下跌，道琼斯工业平均指数下跌785点或1.6%，标普500指数下跌1.3%，纳斯达克指数下跌0.9%，导致道指和纳指今年以来转为负增长。 英伟达股价下跌超过3%，今年以来的跌幅扩大至35%以上。 相比之下，甲骨文股价因强劲的财报、营收及业绩指引而上涨10%，该公司正加速推进人工智能基础设施建设。 与此同时，生产者价格指数数据显示11月环比下降0.1%，但核心PPI环比上升0.4%超出预期，加剧了投资者对美联储可能在2027年多次加息以及科技股持续波动的担忧。"
-    },
-    {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T08:10:54+09:00",
-      "headline": "US Stock Market today: S&P 500, Dow Jones, Nasdaq down despite Oracle's dream run. Is Doomsday coming at W",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/world/business/us-stock-market-today-sp-500-dow-jones-nasdaq-down-despite-oracles-dream-run-is-doomsday-coming-at-wall-street-numbers-will-shock-you/articleshow/136773875.cms",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "US major stock indices declined sharply on Tuesday, with the S&P 500 falling 91.12 points to 6,893.46, the Dow Jones dropping 786.04 points to 47,713.51, and the Nasdaq falling 202.32 points to close at 23,106.43. More than 80% of S&P 500 stocks closed lower amid broad selling. Oracle rose 9.9% after reporting earnings and announcing $42 billion in new contracts with Alphabet's Google and Meta. Cloudflare jumped 10.3% following an $8.6 billion deal with an unnamed AI company. Conversely, Nvidia fell 3.6%, losing half its market value since October, and Pfizer fell 4.9% after forecasting sales and profit declines exceeding 5% next year. Brokerages like J. P. Morgan and Jefferies recently lowered their S&P 500 targets, citing tighter financial conditions and AI investment uncertainties.",
-      "summary_zh": "周二美国主要股指大幅下跌，标普500指数下跌91.12点至6,893.46点，道琼斯指数下跌786.04点至47,713.51点，纳斯达克指数下跌202.32点收于23,106.43点。 在广泛抛售中，标普500指数中超过80%的股票收盘下跌。 甲骨文在发布财报并宣布与Alphabet旗下谷歌及Meta达成$42 billion的新合同后股价上涨9.9%。 Cloudflare因与一家未具名的人工智能公司达成$8.6 billion的交易而暴涨10.3%。 相反，英伟达下跌3.6%，自10月以来已失去一半市值；辉瑞在预测明年销售额和利润将下降5%以上后下跌4.9%。 摩根大通和杰富瑞等券商近期下调了标普500指数的目标位，理由是收紧的金融状况和人工智能投资的不确定性。"
-    },
-    {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T09:54:28+09:00",
-      "headline": "アドバンテスト エヌビディアの米輸出規制適合品、中国への輸出停止と伝わる",
-      "source": "日経CNBC online",
-      "url": "https://online.nikkei-cnbc.co.jp/vod/69673",
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T00:54:35+09:00",
+      "headline": "【テクニカル】日経平均株価テクニカル分析－底入れ期待を強める動きだが、短期指標の悪化は続く",
+      "source": "外為どっとコム",
+      "url": "https://www.gaitame.com/media/entry/2026/12/17/005311",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "Nikkei QUICK News reported that Advantest will suspend exports to China of Nvidia products that comply with US export controls. Meanwhile, SoftBank Group shares remained firm amid expectations of an early IPO by OpenAI, and Renesas Electronics is set to acquire Sharp's Kameyama Plant No. 2 for 85 billion yen. Nidec plans to disclose its financial results for the April-September period of fiscal 2026 on the 16th, while Park24 forecast a 32% decrease in net income for the fiscal year ending October 2027, noting that information leakage issues remain a burden.",
-      "summary_zh": "日经QUICK新闻报道称，爱德万测试将停止向中国出口符合美国出口管制规定的英伟达产品。 与此同时，软银集团股价在OpenAI早期首次公开募股的预期下保持坚挺，瑞萨电子将以850亿日元收购夏普龟山第二工厂。 电产计划于16日公布2026财年4至9月期的财务业绩，而パーク24预计截至2027年10月期的本期纯利润将下降32%，并指出信息泄露问题是一个沉重的负担。"
+      "summary": "日経平均株価は続落して始まった後、11月後半の安値水準を意識して下げ渋り、後場には急速に値を戻し、58000円台を維持して陽線を形成した。 9日RSIは35.3％から26.1％に低下し、下方に値幅を拡大させた。 短期指標の悪化は続いており、終値ベースでは横ばいに近い展開となった。 11月20日の安値である56436円を明確に下回った場合、3月31日の終値ベースの安値である51063円に向けて下落余地が拡大する可能性がある。 上値のめどとして5日移動平均線の58458円、心理的節目の59000円、10日移動平均線の59283円、60000円、12月10日高値の60446円、61000円が挙げられる。 下値のめどは57000円、11月20日安値の56436円、56000円、3月18日高値の55239円、55000円などが意識されている。",
+      "summary_zh": "日经平均股价在连续下跌后开盘，随后由于对11月下旬低点水平的意识而止跌回稳，午盘后急速反弹，维持在58000日元区间并形成阳线。 9日RSI从35.3%下降至26.1%，向下扩展了价格区间。 短期指标恶化仍在继续，收盘价表现接近持平。 如果明显跌破11月20日的低点56436日元，则向3月31日收盘低点51063日元下行的空间将扩大。 上方目标位包括5日均线58458日元、心理关口59000日元、10日均线59283日元、60000日元、12月10日高点60446日元以及61000日元。 下方目标位则关注57000日元、11月20日低点56436日元、56000日元、3月18日高点55239日元以及55000日元等。"
+    },
+    {
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T00:25:00+09:00",
+      "headline": "日経平均、一時1394円安から反発 ソフトバンクG7.2%高と米中半導体協力が支え",
+      "source": "BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/349a9435-eb91-48cf-aca7-3c53a02f5665",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "16日の東京株式市場で日経平均株価は小幅に続落し、前日比165円10銭安の5万8,033円11銭で引けた。 朝方は前日の米国株安を受け、取引開始直後に一時1,394円安の5万6,803円まで下落したが、午後に入りソフトバンクグループの急伸や米中首脳の半導体協力合意の報道を材料に買い戻しが入り、一時は5万8,375円まで戻す場面があった。 米国市場ではダウ平均が786ドル安の4万7,713ドルと5日続落し、エヌビディアが3.6%下落するなど主要3指数がそろって下落していた。 一方、テキサス州知事が台湾積体電路製造の同州への226億ドルの新拠点設立を発表し、州は2億6,100万ドル超の補助金を拠出するほか、新華社通信がトランプ大統領と習近平国家主席の半導体分野での協力合意を報じた。 これを受け東京エレクトロンやアドバンテストなどの半導体関連株に買い戻しが入り、ソフトバンクグループは7.2%高の3,766円と急伸した。 東証株価指数は0.99%安の3,748となり、プライム市場の値下がり銘柄数は全体の7割超を占め、売買代金は約7兆8,900億円となった。",
+      "summary_zh": "16日的东京股市中，日经平均股价小幅续跌，收盘比前一日下跌165日元10钱，报5万8,033日元11钱。 早盘受前一日美股下跌拖累，开盘后不久一度下挫1,394至5万6,803日元，但进入下午后，受软银集团急升以及美中首脑达成半导体合作协议报道的带动，出现买盘回补，盘中一度回升至5万8,375日元。 在美国市场，道指下跌786美元收于4万7,713美元，连续5日下跌，英伟达下跌3.6%，三大主要指数集体收跌。 另一方面，德克萨斯州州长宣布台积电将在该州巴索斯县投资226亿美元新建半导体制造基地，州政府将提供超过2.61亿美元的补贴，同时新华社报道称特朗普总统与习近平主席在会谈中达成半导体领域合作共识。 受此影响，东京电子和爱德万测试等半导体相关股票出现回购，软银集团急涨7.2%收于3,766日元。 东证股价指数下跌0.99%至3,748，プライム市场的下跌股票数量超过整体的7成，成交额约为7兆8,900亿日元。"
+    },
+    {
+      "date": "2026.12.16",
+      "published_at": "2026-12-16T22:55:00+09:00",
+      "headline": "米HSBC、GMを「買い」に格上げ 目標株価105ドルに引き上げ 自動車業界は今年も試練の年に",
+      "source": "BigGo ファイナンス",
+      "url": "https://finance.biggo.jp/news/938054ff-72c9-4fa0-8e48-83295d10a3b4",
+      "language": "Japanese",
+      "section": "日本株式市場 / Japan Market",
+      "summary": "米HSBCはゼネラル・モーターズ（GM）の投資判断を「ホールド」から「買い」に格上げし、目標株価を75ドルから105ドルに引き上げた。 アナリストのマイケル・ティンダル氏は、2026年は自動車メーカーにとって過酷な年になると述べたが、中国・欧州へのエクスポージャーの限定性、現金還元への意欲、ピックアップトラックの刷新などを理由にGMを最も安全な投資先として評価した。 また、米国によるメキシコ産自動車輸入関税の引き下げがGMのシェア拡大やコスト面で恩恵をもたらす可能性があると指摘している。 同行の判断は市場コンセンサスと一致しており、発表後GM株は1%上昇した。",
+      "summary_zh": "美国汇丰银行将通用汽车（GM）的投资评级从“持有”上调至“买入”，并将目标价从75美元上调至105美元。 分析师迈克尔·蒂因达尔表示2026年对汽车制造商而言将是艰难的一年，但基于对中国和欧洲敞口有限、现金回报意愿以及皮卡车型的更新，认为通用汽车是最安全的投资标的。 他还指出，美国降低墨西哥产汽车进口关税可能会支持通用汽车扩大份额并带来成本优势。 该行的决定与市场共识一致，消息公布后通用汽车股价上涨了1%板块。"
     },
     {
       "date": "2026.12.16",
@@ -111,96 +144,63 @@
       "url": "https://finance.yahoo.co.jp/news/detail/b59f5b214cee9f37a50a4ff983c7e3652c353c14",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "On December 16, several research institutions maintained their top investment ratings while raising target prices for multiple Japanese companies. Nomura raised Rengo's target price from 1790 to 1900 with a 'buy' rating. JPMorgan raised ratings and price targets for Nippon Oracle from 13000 to 13500 and Shimadzu from 4400 to 4900. Nikko increased targets for FUJI from 2700 to 6100 and Azbil from 1600 to 2000. Morgan Stanley raised Toyota Industries to 1350 from 1300. Tokai Tokyo raised Mitsubishi Corporation from 6600 to 7400, and Iwai Cosmo raised Kyoritsu Maintenance to an 'A' rating with a target price increase from 4200 to 5000.",
-      "summary_zh": "12月16日，多家研究机构对多家日本企业维持最高投资评级并上调了目标股价。 野村将联合发动的目标价从1790上调至1900并维持买入评级。 摩根大通将日本甲骨文的目标价从13000上调至13500，将岛津製作所的目标价从4400上调至4900。 日兴证券将富士的目标价从2700上调至6100，将山武的目标价从1600上调至2000。 摩根士丹利将丰田自动织机的目标价从1300上调至1350。 东海东京证券将三菱商事的目标价从6600上调至7400，岩井コスモ证券将共立维修的评级定为A并将其目标价从4200上调至5000。"
+      "summary": "12月16日に調査機関が投資判断を最上位で継続し、目標株価を引き上げた銘柄として、野村がレンゴーを1790から1900へ、JPモルガン証券が日本オラクルを13000から13500へ、日興がFUJITSUなどのFUJIを2700から6100へ、アズビルを1600から2000へ、モルガン・スタンレーが豊田合成を1300から1350へ、JPモルガン証券が島津製作所を4400から4900へ、東海東京が三菱商事を6600から7400へ、岩井コスモ証券が共立メンテナンスを4200から5000へそれぞれ引き上げた。",
+      "summary_zh": "在12月16日，多家研究机构对相关股票维持最高投资评级并上调了目标价。 其中，野村将连合（Rengo）的目标价从1790上调至1900；摩根大通证券将日本甲骨文（Nihon Oracle）从13000上调至13500；日兴证券将富士（FUJI）从2700上调至6100，并将山武（Azbil）从1600上调至2000；摩根士丹利将丰田合成（Toyoda Gosei）从13000日元上限上调至1350；摩根大通证券将岛津制作所从4400上调至4900；东海东京将三菱商事从6600上调至7400；岩井日星证券将共立维护从4200上调至5000。"
     },
     {
       "date": "2026.12.16",
-      "published_at": "2026-12-16T14:00:00+09:00",
-      "headline": "熱膨張率の測定精度が約2倍の熱機械分析装置　半導体後工程高機能材など向け",
-      "source": "MONOist 最新記事一覧",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/16/news068.html",
+      "published_at": "2026-12-16T09:54:28+09:00",
+      "headline": "アドバンテスト エヌビディアの米輸出規制適合品、中国への輸出停止と伝わる",
+      "source": "日経CNBC online",
+      "url": "https://online.nikkei-cnbc.co.jp/vod/69673",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "Hitachi High-Tech Analytical Science has launched the 'NEXTA TMAシリーズ' thermal mechanical analysis analyzer globally, achieving approximately double the thermal expansion rate measurement precision compared to conventional models. The device features automated temperature and humidity control, a redesigned sample stage, and a new heating furnace structure to reduce baseline drift and setup times. It also introduces a one-handed probe replacement system to minimize damage risks for quartz probes. Available in the 'TMA200' model measuring down to -170 degrees Celsius and the 'TMA300' extending up to 1500 degrees Celsius, the series supports multiple measurement modes for applications in semiconductor post-processing, aerospace, electric vehicles, and advanced materials.",
-      "summary_zh": "日立高新技术分析株式会社面向国内外推出了“NEXTA TMAシリーズ”热机械分析仪，其热膨张率的测量精度比传统机型提高了约2倍。 该设备具备温度和湿度控制自动化、重新设计的样品台以及新的加热炉结构，以减少测量前的预校准并缩短启动时间。 它还引入了单手更换探头系统，以最大限度地降低石英探头的损坏风险。 该系列包含测量温度下限至−170℃的“TMA200”以及测量范围扩展至1500℃上限的“TMA300”，支持多种测量模式，广泛应用于半导体后道工序、航空航天、电动汽车及先进材料开发等领域。"
+      "summary": "日経QUICKニュースによると、アドバンテストがエヌビディアの米輸出規制適合品の中国への輸出停止と伝わったほか、ソフトバンクグループはオープンAIの早期IPO観測で株価が堅調に推移した。 ルネサスエレクトロニクスはシャープの亀山第2工場を850億円で買収し、ニデックは26年4～9月期の決算短信を16日に開示、パーク24は27年10月期の今期純利益が32％減の見通しで情報流出問題が重荷となり、寄り付き後30分が経ったタイミングで個別銘柄の動きが確認された。",
+      "summary_zh": "根据日经QUICK新闻报道，据传爱德万测试已停止向中国出口英伟达的美国出口管制合规产品；软银集团则因OpenAI可能早期IPO的预期而股价走势坚挺。 瑞萨电子以850亿日元收购了夏普龟山第二工厂；尼得科于16日披露了26年4至9财年的财报短信；Park24预计27年10月期的本期净利润将下降32%，信息泄露问题成为重负。 开盘30分钟后，市场对相关个股的走势进行了确认。"
     },
     {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T10:30:00+09:00",
-      "headline": "BIMモデル作成時間を80％削減／2nm半導体「使える」へ",
-      "source": "MONOist 最新記事一覧",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/16/news063.html",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "MONOistは2026年12月16日に公開された新着記事の中で、複数の注目トピックを取り上げている。 JR東日本コンサルタンツは「Autodesk Rail Summit 2026」にて、BIMと自動化技術を用いた鉄道構造物の設計効率化を紹介し、高架橋4ブロックの事例でBIMモデル作成時間を約80％削減したと発表した。 連載「冴えない機械の救いかた」ではオーステナイト系ステンレス鋼の「SUS304」を取り上げ、材料特性や設計時の注意点を解説している。 また「SEMICON Japan 2026」関連では、2nmプロセス半導体の量産を目指すRapidusの講演、複数枚のガラスの間に樹脂を挟むことで応力を緩和するFICTのガラス多層配線板「G-ALCS」、ウエスタンデジタルの記録方式切り替え技術「TrackFlex」が紹介された。",
-      "summary_zh": "MONOist在2026年12月16日发布的新文章中介绍了多项热门话题。 JR东日本顾问公司在意大利罗马举行的“Autodesk Rail Summit 2026”上介绍利用BIM和自动化技术提高铁路结构设计效率，高架桥4个区块的案例显示BIM模型创建时间缩减了约80％。 连载专栏《不妙机械的拯救方法》探讨了奥氏体不锈钢“SUS304”的材料特性及设计注意事项。 此外，在“SEMICON Japan 2026”相关内容中，介绍了力争量产2nm制程半导体的Rapidus演讲、FICT通过在多张玻璃之间夹入树脂来缓解应力的玻璃多层布线板“G-ALCS”，以及西部数据的记录方式切换技术“TrackFlex”。"
-    },
-    {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T07:30:00+09:00",
-      "headline": "2nm半導体「作れる」から「使える」へ　最速製造目指すRapidusの次なる一手",
-      "source": "MONOist 最新記事一覧",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/16/news038.html",
-      "language": "Japanese",
-      "section": "日本株式市場 / Japan Market",
-      "summary": "2026年12月9〜11日に開催された「SEMICON Japan 2026」において、2nmプロセス半導体の量産を目指すRapidusの経営幹部が講演を行い、エコシステムの構築やAIを活用した製造システムについて紹介した。 代表取締役社長兼CEOの小池淳義氏は、2022年の設立からの歩みを振り返り、2027年暮れの量産開始に向けて全力を尽くしていると説明した。 また、最先端半導体の開発と量産を支えるグローバルエコシステム「Rapidus CORE」の拡充が発表され、新たにDesign Solution Associateの2社が追加されたほか、IP、EDA、Cloud、Chiplet Solutionの4カテゴリーが加わり、5カテゴリーで合計37社の企業群となった。 ビジネス開発部の梅木康介氏は、顧客が最先端プロセスを利用できる設計インフラを整える重要性を強調した。",
-      "summary_zh": "在2026年12月9日至11日举办的“SEMICON Japan 2026”上，力争量产2nm制程半导体的Rapidus高管发表演讲，介绍了生态系统的构建及利用AI的制造系统。 代表取締役社长兼CEO小池淳义回顾了自2022年成立以来的历程，并说明正全力以赴争取在2027年年底开始量产。 此外，发布了旨在支持尖端半导体开发与量产的全球生态系统“Rapidus CORE”的扩充，除了新增2家Design Solution Associate之外，还加入了IP、EDA、Cloud和Chiplet Solution这4个类别，涵盖5个类别共计37家企业。 业务本部业务开发部的梅木康介强调了为客户整备能够实际利用尖端制程的设配基础设施的重要性。"
-    },
-    {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T16:32:07+09:00",
-      "headline": "Bitcoin is falling again — but is crypto’s next risk bigger than rates and ETF outflows?",
-      "source": "Mitrade",
-      "url": "https://www.mitrade.com/au/insights/crypto/bitcoin/bitcoin-price-fall",
+      "date": "2026.12.17",
+      "published_at": "2026-12-17T02:17:30+09:00",
+      "headline": "Gold Price Forecast — XAU/USD ($3,651) $3,850 Upside Target on Fed Hike Bets and a 106 Dollar",
+      "source": "TradingNEWS",
+      "url": "https://www.tradingnews.com/news/gold-xau-usd-slides-to-3651-as-dollar-hits-106-reclaiming-3760-opens-3850-usd-target",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Bitcoin's sell-off has continued, with the cryptocurrency falling back toward $44,000 and losing more than 30% over the past month, trading approximately 65% below its October 2025 record of nearly $125,000. Ethereum has also suffered substantial losses, and US spot cryptocurrency ETFs are experiencing renewed withdrawals following earlier improvements in investment demand. Digital assets face pressure from higher interest rates, a strengthening US dollar, and weakness across technology shares. Furthermore, advances in artificial intelligence and quantum computing pose a fundamental threat by potentially compromising the cryptography that protects cryptocurrency ownership and transactions. Meanwhile, US spot Bitcoin ETFs recorded approximately $7.8 billion in net outflows over six consecutive weeks before attracting around $571 million, but subsequently saw another $290 million leave on December 14, including about $1.5 billion in withdrawals from BlackRock's flagship Bitcoin ETF during the first week of December. Strategy spent approximately $24 million acquiring Bitcoin while allocating $307 million to repurchasing preferred shares.",
-      "summary_zh": "比特币的抛售潮仍在持续，该加密货币跌回44,000美元附近，在过去一个月中跌幅超过30％，较2025年10月接近125,000美元的记录下跌了约65％。 以太坊也遭受了重大损失，美国现货加密货币ETF在投资需求短暂改善后再次出现资金外流。 数字资产面临着更高利率、走强的美元以及科技股疲软的压力。 此外，人工智能和量子计算的进步构成了根本性威胁，可能危及保护加密货币所有权和交易的密码学。 与此同时，美国现货比特币ETF在连续六周记录了约$7.8 billion的净流出后，曾吸引约$571 million资金，但在12月14日又流出$290 million，其中贝莱德的旗舰比特币ETF在12月第一周遭遇了约$1.5 billion的历史最大单周资金外流。 Strategy近期披露花费约$24 million增持比特币，同时分配$307 million用于回购优先股。"
+      "summary": "Spot gold fell 1.20% to $3,651.40, down $44.25 and 35% below January's $5,598 record, amid a firming dollar index at 106.25 and rising expectations of a Federal Reserve rate hike in January. Central banks bought 675 tonnes of gold from January to September, while China added 19.9 tonnes in November, providing an official-sector price floor near the $3,605.84 December 1 close. Silver fell further, while U. S. equities and crude oil also declined during Tuesday's session before overnight dollar strength erased earlier gains.",
+      "summary_zh": "现货黄金下跌1.20%至3651.40美元，下跌44.25美元，较1月创下的5598美元记录低35%。 美元指数走强至106.25，市场对美联储1月份加息的预期升温。 1月至9月期间，各国央行购买了675吨黄金，中国央行在11月增持了19.9吨，在12月1日收盘价3651.40美元附近构成了官方部门的价格支撑位。 白银跌幅更大，周二交易时段美国股市和原油价格也有所下跌，随后隔夜美元走强抹去了早前的涨幅。"
     },
     {
       "date": "2026.12.16",
-      "published_at": "2026-12-16T14:31:23+09:00",
-      "headline": "USD hits 20-month high, Japanese yen awaits boost ahead of interest rate meeting.",
-      "source": "Vietnam.vn",
-      "url": "https://www.vietnam.vn/en/usd-lap-dinh-20-thang-yen-nhat-cho-cu-hich-truoc-them-hop-lai-suat",
+      "published_at": "2026-12-16T23:46:18+09:00",
+      "headline": "Fed Rate Hike Bets Rise as Bitcoin Falls Below $44K",
+      "source": "Howl.Link",
+      "url": "https://t.co/ogEd0O5NB0",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "During the trading session on December 15th, the USD Index briefly surpassed 106 points, its highest level since March 2025, while the Japanese yen fell to 161.775 yen/USD by the end of the session, touching 162 yen/USD earlier. The yen depreciated ahead of the Bank of Japan's meeting on December 17-18 despite market certainty of a rate hike. The US Federal Reserve raised interest rates by 0.25 percentage points on December 9th, bringing the operating range to 4-4.25%, with new forecasts suggesting rates could reach 4.6% by the end of 2027. Karl Schamotta, chief strategist at Corpay, noted that interest rate differentials are skewed toward the USD. Reuters reported that investors are turning to the greenback to hedge against AI market uncertainties. Meanwhile, a Reuters survey of 70 economists showed all predicted the BOJ would raise interest rates by another 0.25 percentage points at its upcoming meeting, with 47 out of 65 respondents believing Japanese interest rates could reach 1.75% by the end of March 2027. Yusuke Koshiyama from the Mizuho Research Institute commented that the Japanese economy is expected to be quite resilient to higher interest rates in the short term.",
-      "summary_zh": "在12月15日的交易时段中，美元指数一度突破106点，创下2025年3月以来的最高水平，而日元兑美元汇率在盘中触及162日元/美元后，收盘回落至161.775日元/美元。 尽管市场确定日本央行将加息，但在12月17日至18日的会议之前日元依然贬值。 美国联邦储备委员会于12月9日将利率上调0.25个百分点，使运营区间达到4-4.25%，新的预测表明到2027年底利率可能达到4.6%。 Corpay首席策略师卡尔·沙莫塔指出，利率差明显倾向于美元。 路透社报道称，投资者正在转向美元以对冲AI市场的市况不确定性。 与此同时，路透社对70名经济学家进行的调查显示，所有人都预测日本央行将在即将召开的会议上再次加息0.25个百分点，65名受访者中有47人认为日本利率到2027年3月底可能达到1.75%。 瑞穗综合研究所高级经济学家越山裕亮评论称，预计日本经济在短期内对更高利率将具有相当强的韧性。"
+      "summary": "Goldman Sachs has brought forward its forecast for the Federal Reserve's final interest rate increase to January 2027 from March, following comments from New York Fed President John Williams. Meanwhile, the US dollar index climbed 0.25% to 106.09 on December 16 near a 21-month high, Bitcoin fell below $44,000, and China's benchmark 10-year government bond yield dropped below 1.5% for the first time. Jefferies remains constructive on US Treasuries but noted it could reduce exposure if the five-year yield falls below 4.60%.",
+      "summary_zh": "在高盛根据纽约联储主席约翰·威廉姆斯的言论调整预期后，高盛将美联储本轮货币紧缩周期中最后一次加息的预测时间从2027年3月提前至1月。 同时，12月16日美元指数上涨0.25%至106.09，逼近21个月高位；比特币跌破44,000美元；中国基准10年期国债收益率历史上首次跌破1.5%。 杰富瑞仍对美国国债持建设性态度，但表示如果五年期收益率跌破4.60%，可能会逐渐减少持仓。"
     },
     {
       "date": "2026.12.16",
-      "published_at": "2026-12-16T12:47:46+09:00",
-      "headline": "Gold steadies as traders weigh lower oil prices, potential Fed rate hikes",
-      "source": "Crypto Briefing",
-      "url": "https://cryptobriefing.com/gold-steadies-as-traders-weigh-lower-oil-prices-potential-fed-rate-hikes/",
+      "published_at": "2026-12-16T18:46:50+09:00",
+      "headline": "Japan’s yen continues slide, nearing low that triggered intervention",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Gold prices remained stable near $3,700 per ounce as market participants assessed declining oil prices against persistent inflation and the likelihood of further Federal Reserve rate hikes. Brent crude fell to around $83 and WTI to $76, marking four-month lows. U. S. producer price data indicated ongoing inflationary pressures in services despite reduced energy costs. The Federal Reserve recently raised its benchmark rate by 25 basis points to 4.00%–4.25%, increasing the opportunity cost of holding non-yielding assets like gold and leading to subdued expectations for higher price targets by the end of December 2026. Prediction markets reflect a low probability, around 0.4% across various sub-markets, of gold hitting $15,000 by the end of the year. Market participants are aligning their expectations with scenarios where gold prices remain under pressure due to potential monetary tightening and lower energy prices.",
-      "summary_zh": "随着市场参与者权衡油价下跌与持续通货膨胀以及美联储进一步加息的可能性，黄金价格保持稳定，现货金价徘徊在每盎司$3,700附近。 布伦特原油跌至$83左右，WTI原油跌至$76，创下四个月以来的低点。 美国生产者价格数据显示，尽管能源成本有所下降，但服务业仍存在持续的通货膨胀压力。 美联储近期将基准利率上调25个基点，达到4.00%–4.25%的区间，提高了持有黄金等无收益资产的机会成本，并导致市场对2026年12月底前达到更高价格目标的预期较为低迷。 预测市场显示，黄金在年底前触及$15,000的概率极低，各个子市场的概率约为0.4%。 市场参与者正将预期调整为由于潜在的货币紧缩和较低的能源价格而使金价持续承压的情景。"
+      "summary": "Japan's yen resumed its slump against the US dollar, falling below 162 per dollar on Wednesday, nearing the 40-year low that triggered a joint intervention earlier this year. The Federal Reserve hiked its benchmark rate to between 4 percent and 4.25 percent on December 9 and signaled further increases, maintaining pressure on the yen despite expectations that the Bank of Japan will raise its key rate to 1.5 percent. Oxford Economics lead Japan economist Norihiro Yamaguchi stated that foreign exchange intervention is likely to be less effective due to US dollar-side factors. Alpha Binwani Capital founder Ashwin Binwani noted that fiscal concerns under Prime Minister Sanae Takaichi and structural trade deficits add to the pressure. A depreciating yen raises import costs for domestic households while aiding exporters, and further depreciation could prompt authorities to sell US Treasury securities valued at more than $1 trillion.",
+      "summary_zh": "日本央行调整超低利率政策之际，日元对美元汇率持续下滑，周三跌破162日元兑$1 trillion，逼近今年曾引发罕见联合干预的40年低点。 美联储于12月9日将基准利率上调至4%至4.25%区间，并暗示未来还将进一步加息，这使得美日利差持续对日元施加下行压力，即便市场广泛预计日本央行将把关键利率从1.25%上调至1.5%。 牛津经济研究院日本首席经济学家山口范宏表示，日元疲软主要受美元一侧因素驱动，干预措施可能效果有限。 Alpha Binwani Capital创始人阿什温·宾瓦尼指出，在高岛政权下的财政担忧与结构性贸易赤字背景下，日元贬值推高了家庭进口成本，并可能促使日本当局出售价值超过$1万亿美元的美国国债以支撑汇率。"
     },
     {
       "date": "2026.12.16",
-      "published_at": "2026-12-16T12:40:24+09:00",
-      "headline": "Gold Price Analysis Today | Forex Gold Analysis | XAU/USD Analysis - December 16, 2026",
-      "source": "Mitrade",
-      "url": "https://www.mitrade.com/insights/commodity-analysis/gold/gold-tests-3700-oil-drop-ppi",
+      "published_at": "2026-12-16T17:38:24+09:00",
+      "headline": "Strategies for Offense and Defense in the New Global Interest Rate Hike Cycle",
+      "source": "ChainCatcher",
+      "url": "https://www.chaincatcher.com/en/article/2313393",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Spot gold traded around $3,698.11 on December 16, 2026, recovering to test $3,700 supported by crude oil falling to a 4-month low, steep U. S. stock losses, and dollar profit-taking. Stronger-than-expected core PPI rising 0.4% and the New York Empire State manufacturing index jumping to 15.9 limited gains and pushed gold back below $3,700. Markets assign over an 80% probability to a 0.25% Fed rate hike in January. On the 1-hour chart, gold traded in a symmetrical triangle with RSI near 50, facing resistance at $3,690-$3,700, with downside support targets at $3,625-$3,640, $3,565-$3,582, and $3,511-$3,528.",
-      "summary_zh": "2026年12月16日早间，现货黄金交易价格在$3,698.11附近，在原油跌至4个月低点、美股重挫及美元获利回吐的支撑下回升并测试$3,700。 然而，核心PPI环比上涨0.4%且超出预期，加上纽约州制造业指数跳升至15.9，限制了反弹并使金价回落至$3,700下方。 市场对美联储1月再次加息0.25%的概率预期超过80%。 在1小时图表上，现货黄金在对称三角形内波动，RSI指标交投于50附近，上方阻力位在$3,690至$3,700，若跌破则下行目标指向$3,625至$3,640、以及$3,565至$3,582和$3,511至$3,528区域。"
-    },
-    {
-      "date": "2026.12.16",
-      "published_at": "2026-12-16T08:36:13+09:00",
-      "headline": "Stock Market today, December 15, 2026: Dow Erases 2026 Gains as Oracle’s Rally Fails to Lift Wall Street, Gold at $3,695",
-      "source": "Eurasia Business News",
-      "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Wall Street fell for the second straight session on December 15, 2026, with the Dow Jones wiping out its 2026 gains. The S&P 500 dropped 2.4% for the week, and the Dow closed about 0.7% below its end-2025 level. Oracle reported an 80% cloud revenue jump and rallied, but Nvidia fell 3.56% to lead Dow components lower. European and Asian stocks closed lower amid risk aversion and ahead of central bank rate decisions. Brent crude settled down 1.9% at $83.17 a barrel and WTI settled down 1.9% at $76.08, hitting 4-month lows. Spot gold traded at $3,694.90 an ounce late in the session, down $7.80.",
-      "summary_zh": "2026年12月15日，华尔街股市连续第二个交易日下跌，道琼斯工业平均指数抹去了2026年全年的涨幅。 标普500指数本周下跌2.4%，道指收盘比2025年底水平低约0.7%。 甲骨文公布云收入飙升80%并带动股价上涨，但英伟达下跌3.56%并领跌30只道指成分股。 受避险情绪及央行利率决议前的观望影响，欧洲与亚洲股市均收跌。 布伦特原油收跌1.9%至每桶$83.17，WTI原油收跌1.9%至每桶$76.08，双双创下4个月新低。 现货黄金在盘末交易于每盎司$3,694.90，下跌$7.80。"
+      "summary": "HTX Research analyst Cloud outlines a global interest rate hike cycle characterized by a higher starting point, limited space, and a greater emphasis on staying higher for longer compared to 2022-2023. On December 9, 2026, the Federal Reserve unanimously approved a 25bp rate hike, raising the target range for the federal funds rate to 4.00%-4.25% with 12 votes. The dot plot indicates a median rate of 4.6% by the end of 2027. Major global central banks are tightening in sync, with the European Central Bank deposit rate at 2.50%, the Bank of Japan at 1.25% with plans to reach 1.5%, and the Bank of England at 4.00%. Despite an inverted interest rate differential between China and the U. S. of about 3.5 percentage points, the Renminbi appreciated by about 4.5% this year, and foreign capital net bought $6.7 billion in Chinese stocks in November, shifting real pressure to export growth sustainability, domestic policy space constrained by exchange rate stabilization, and profit squeezes.",
+      "summary_zh": "HTX Research研究员Cloud指出，本轮全球加息周期与2022至2023年相比，具有起点更高、空间有限以及更强调“长期维持高位”的特征。 2026年12月9日，美联储12票全票通过将联邦基金利率目标区间上调25个基点至4.00%-4.25%，点阵图显示2027年底利率中位数为4.6%。 全球主要央行同步收紧，其中欧洲央行存款利率为2.50%，日本央行利率为1.25%并计划升至1.5%，英国央行利率为4.00%。 尽管中美利差倒挂约3.5个百分点，但今年人民币升值约4.5%，且11月外资净买入中国股票$$6.7 billion，实际压力已转向出口增长可持续性、受汇率约束的国内政策空间以及利润挤压。"
     },
     {
       "date": "2026.12.16",
@@ -210,30 +210,19 @@
       "url": "https://www.tradingnews.com/news/usd-jpy-breaks-162-for-first-time-since-july-as-16300-usd-comes-into-range-before-the-boj",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "USD/JPY traded at 162.06 at 1:17 p. m. UTC on December 15, 2026, reaching 162.07 during the session for its first trade above 162 since July 30. Markets priced a 96.8% chance that the Bank of Japan will hike rates from 1.25% to 1.50% on December 18, following Japan's Tankan large-manufacturer index rising to +27, its highest since May 1991. Despite the expected BoJ hike, the yen continued to weaken because the Federal Reserve raised rates to 4.00%-4.25% on December 9 and projected two more hikes for 2027, maintaining a wide U. S. -Japan interest rate gap.",
-      "summary_zh": "2026年12月15日世界协调时下午1点17分，美元兑日元交投于162.06，盘中触及162.07，为7月30日以来首次突破162关口。 随着日本短观大型制造企业指数升至+27（创1991年5月以来最高），市场定价日本央行在12月18日将利率从1.25%上调至1.50%的概率达到96.8%。 尽管日本央行面临加息预期，但由于美联储已于12月9日将利率上调至4.00%至4.25%并预测2027年再加息两次，美日两国巨大的利差使得日元持续走弱。"
+      "summary": "USD/JPY traded at 162.06 during the session, marking its first trade above 162 since July 30. Markets price a 96.8% chance that the Bank of Japan will hike rates from 1.25% to 1.50% on December 18 in its third rate increase of 2026. Japan's Tankan large-manufacturer index rose to +27, its highest reading since May 1991. The yen continues to weaken despite the anticipated rate hike because the Federal Reserve raised rates to 4.00%-4.25% on December 9 and projected two more hikes for 2027, maintaining a wide U. S. -Japan rate gap. Traders are watching the 163.87 one-year high level where Japan intervened last July as the point where Tokyo is likely to step in again.",
+      "summary_zh": "美元兑日元汇率盘中触及162.06，为7月30日以来首次升破162关口。 市场定价显示，日本央行在12月18日将利率从1.25%上调至1.50%的概率为96.8%，这将是其2026年的第三次加息。 日本短观大型制造企业指数升至+27，创下1991年5月以来的最高水平。 尽管存在加息预期，但由于美联储在12月9日将利率上调至4.00%-4.25%并预计2027年再加息两次，美日利率差距依然巨大，导致日元持续走弱。 交易员正密切关注去年7月日本曾进行干预的一年高点163.87，认为这是东京可能再次出手干预的水平。"
     },
     {
       "date": "2026.12.16",
-      "published_at": "2026-12-16T02:14:50+09:00",
-      "headline": "Gold Price Forecast — XAU/USD ($3,703) $3,855 Upside Target on PPI and a 106 Dollar Index",
-      "source": "TradingNEWS",
-      "url": "https://www.tradingnews.com/news/gold-xau-usd-holds-3703-after-3654-low-as-3855-usd-target-hinges-on-november-ppi",
+      "published_at": "2026-12-16T14:31:23+09:00",
+      "headline": "USD hits 20-month high, Japanese yen awaits boost ahead of interest rate meeting.",
+      "source": "Vietnam.vn",
+      "url": "https://www.vietnam.vn/en/usd-lap-dinh-20-thang-yen-nhat-cho-cu-hich-truoc-them-hop-lai-suat",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Spot gold rose 1.04% to $3,703.00 an ounce, rebounding from an overnight low of $3,653.70 following heavy losses earlier in the week. The dollar index climbed above 106 for the first time since March 2025, and the 10-year U. S. Treasury yield stood at 4.859% following the Fed's rate hike to 4.00%-4.25% on December 9. China's central bank added 640,000 ounces in November, marking its 25th straight month of buying. Gold set an all-time intraday high of $5,595.46 on January 29, 2026, and fell to a low of $3,426 on November 25.",
-      "summary_zh": "现货黄金上涨1.04%至每盎司$3,703.00，从本周早些时候创下的$3,653.70夜盘低点反弹。 继美联储12月9日将利率上调至4.00%至4.25%之后，美元指数自2025年3月以来首次攀升至106上方，10年期美国国债收益率报4.859%。 中国央行在11月增持了64,000盎司黄金，连续第25个月增持。 黄金曾在2026年1月29日创下每盎司$5,595.46的历史盘中高点，随后在11月25日跌至$3,426的低位。"
-    },
-    {
-      "date": "2026.12.15",
-      "published_at": "2026-12-15T19:51:08+09:00",
-      "headline": "US PPI Inflation Data Today: Check Release Time in India and What It Means for Gold, Dollar and Stock Markets",
-      "source": "Kotak Neo",
-      "url": "https://www.kotakneo.com/news/global-markets/us-ppi-inflation-data-today-check-release-time-in-india-and-what-it-means-for-gold-dollar-and-stock-markets",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Economists expect U. S. annual producer inflation to ease to 5.9% in November 2026 from 6.5% in October, with monthly prices forecast to fall 0.2%. The data is scheduled for release on Tuesday, December 15, at 7 pm IST (8:30 am ET). This follows the U. S. Federal Reserve raising interest rates by 25 basis points to 4%-4.25% and November consumer prices falling 0.1% while annual consumer inflation remained at 3.7%. A strong inflation reading could push the dollar and Treasury yields higher, increasing the holding cost of non-yielding assets like gold and impacting equity markets.",
-      "summary_zh": "经济学家预计美国2026年11月年度生产者通胀率将从10月的6.5%放缓至5.9%，月度价格预计下降0.2%。 该数据定于12月15日星期二印度标准时间晚上7点（美国东部时间上午8点30分）发布。 此前，美联储刚将利率上调25个基点至4%至4.25%，且11月消费价格环比下降0.1%、年度消费通胀保持在3.7%。 强劲的通胀数据可能会推高美元和国债收益率，从而增加黄金等无收益资产的持有成本并对股票市场产生影响。"
+      "summary": "During the December 15 trading session, the USD Index surpassed 106 points for the highest level since March 2025, while the Japanese yen fell to 162 yen/USD. The Federal Reserve raised interest rates by 0.25 percentage points to 4-4.25% on December 9, with new forecasts suggesting rates could reach 4.6% by the end of 2027. Corpay chief strategist Karl Schamotta noted that interest rate differentials are clearly skewed toward the USD. Reuters noted that investors are turning to the greenback to hedge against risks if the artificial intelligence wave does not meet expectations. Mizuho Securities strategist Vishnu Varathan stated the USD is strong due to both the Fed's hawkish stance and market anxieties. A Reuters survey showed economists expect the Bank of Japan to raise rates by 0.25 percentage points to 1.5% at its December 17-18 meeting, though the gap with the US remains large.",
+      "summary_zh": "在12月15日的交易中，美元指数短暂突破106点，创下2025年3月以来的最高水平，同时日元兑美元跌至162日元。 美联储于12月9日将利率上调0.25个百分点至4-4.25%，最新预测显示到2027年底利率可能达到4.6%。 Corpay首席策略师卡尔·沙莫塔指出，利率差明显倾向于美元。 路透社指出，投资者正转向美元以对冲人工智能浪潮未达预期的风险。 瑞穗证券策略师毗湿奴·瓦拉坦表示，美元走强既源于美联储的鹰派立场，也源于市场焦虑情绪。 路透社调查显示，经济学家预计日本央行将在12月17至18日的会议上将利率上调0.25个百分点至1.5%，但与美国的差距依然较大。"
     }
   ]
 }
