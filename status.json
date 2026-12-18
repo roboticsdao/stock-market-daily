@@ -1,13 +1,13 @@
 {
   "state": "partial",
-  "checked_at": "2026-12-19T03:08:26.352961+09:00",
-  "latest_article_at": "2026-12-19T03:02:00+09:00",
-  "articles": 16,
+  "checked_at": "2026-12-19T03:40:17.909452+09:00",
+  "latest_article_at": "2026-12-19T03:33:29+09:00",
+  "articles": 21,
   "sections": {
-    "美国股市 / US Market": 7,
-    "日本株式市場 / Japan Market": 5,
-    "宏观经济与投资 / Macro & Investment": 4
+    "美国股市 / US Market": 8,
+    "日本株式市場 / Japan Market": 7,
+    "宏观经济与投资 / Macro & Investment": 6
   },
   "shortfalls": {},
-  "translations_missing": 11
+  "translations_missing": 15
 }
