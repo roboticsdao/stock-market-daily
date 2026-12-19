@@ -1,20 +1,31 @@
 {
   "kind": "market",
-  "updated_at": "2026-12-20T01:12:19.934378+09:00",
+  "updated_at": "2026-12-20T02:39:06.604256+09:00",
   "status": {
     "state": "ok",
-    "checked_at": "2026-12-20T01:12:19.934378+09:00",
-    "latest_article_at": "2026-12-19T23:52:10+09:00",
+    "checked_at": "2026-12-20T02:39:06.604256+09:00",
+    "latest_article_at": "2026-12-20T01:54:28+09:00",
     "articles": 20,
     "sections": {
-      "美国股市 / US Market": 7,
+      "美国股市 / US Market": 8,
       "日本株式市場 / Japan Market": 8,
-      "宏观经济与投资 / Macro & Investment": 5
+      "宏观经济与投资 / Macro & Investment": 4
     },
     "shortfalls": {},
     "translations_missing": 0
   },
   "articles": [
+    {
+      "date": "2026.12.20",
+      "published_at": "2026-12-20T01:29:55+09:00",
+      "headline": "Nvidia investment returns by 2027: Can Jensen Huang-led AI behemoth still deliver?",
+      "source": "The Economic Times",
+      "url": "https://m.economictimes.com/world/business/nvidia-investment-returns-by-2027-can-jensen-huang-led-ai-behemoth-still-deliver/articleshow/136881180.cms",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "Nvidia stock price has declined 35 per cent in 2026 following controversy surrounding CEO Jensen Huang and investigations, regulatory actions, and lawsuits. Despite these pressures, the company controls 78 per cent of the AI chip market based on IDC research cited by The Motely Fool, and its chips accounted for 63 per cent of computing power shipped in the April-June quarter according to Epoch AI, with Google second at 25 per cent. Nvidia previously reached USD 4 trillion and USD 5 trillion market values before recent volatility brought its valuation to about USD 3.4 trillion. In 2025, Nvidia accounted for 15.5 per cent of the S&P 500's total return and 7.8 per cent of its total value at the end of the year, retaining significant importance as the third-largest stock in the index after losing over 40 per cent of its value since an October record. Historical turnarounds include a 50 per cent collapse in 2022 followed by surges of 239 per cent in 2023, 171 per cent in 2024, and 39 per cent in 2025.",
+      "summary_zh": "受首席执行官黄仁勋相关争议、监管与会计调查以及诉讼影响，英伟达股价在2026年大幅下跌了35%。 尽管面临挑战，根据《Motely Fool》援引IDC研究机构的数据，这家人工智能巨头仍控制着78%的人工智能芯片市场；非营利研究机构Epoch AI的数据显示，英伟达芯片占4月至6月季度出货计算能力的63%，谷歌以25%远落后居第二位。 在人工智能热潮中，英伟达市值曾突破USD 4 trillion和USD 5 trillion，近期波动后估值回落至约USD 3.4 trillion。 该芯片公司在2025年单枪匹马贡献了标准普尔500指数总回报的15.5%，并在去年底占该指数总价值的7.8%；自10月创下纪录以来，其股价已下跌逾40%，目前仍是该指数中第三大股票。 历史数据显示，英伟达在经历低谷后曾实现反弹，例如2022年股价曾暴跌50%，随后在2023年飙升239%、2024年飙升171%、2025年飙升39%。"
+    },
     {
       "date": "2026.12.19",
       "published_at": "2026-12-19T23:52:00+09:00",
@@ -23,19 +34,19 @@
       "url": "https://247wallst.com/investing/2026/12/19/nvidias-biggest-china-rival-plans-to-double-its-ai-chip-shipments/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Huawei is targeting shipments of more than 2 million AI chips in 2027, double its 2026 level, according to three people familiar with the matter. Rotating chairman Eric Xu stated that Ascend AI chip shipments exceeded 1 million units in 2026. The 2027 target serves as planning guidance for suppliers, with actual deliveries subject to change. No customers, prices, or chip models have been disclosed. Memory supply constraints, particularly regarding HBM chips, could cap Huawei's goal, with Morgan Stanley estimating that China's own HBM3E supply can support about 800,000 AI accelerators in 2027. In the first half of 2026, Nvidia held 34 percent of China's data-center AI chip market and Huawei held 28 percent. Nvidia reported that customers in China and Hong Kong brought $11.05 billion in its October quarter, while its fourth-quarter outlook assumes no data center compute revenue from China after it stopped shipping its H200 chip to the region.",
-      "summary_zh": "根据三位知情人士透露，华为计划在2027年将人工智能芯片出货量目标定为超过200万枚，是2026年水平的两倍。 轮值董事长徐直军在员工论坛的信中表示，2026年昇腾人工智能芯片出货量超过100万枚。 2027年的目标是给供应商的规划指导，实际交付量可能会有所不同，且未披露具体的客户、价格或芯片型号。 内存供应瓶颈（尤其是高带宽内存）可能会限制华为的2027年目标，摩根士丹利估计中国本土的HBM3E供应量在2027年只能支持约80万个AI加速器。 在2026年上半年，英伟达占据中国数据中心AI芯片市场34%的份额，华为占28%。 英伟达报告称，中国和香港客户在10月财季为其带来$11.05 billion的收入，但由于已停止向中国运送H200芯片，其第四季度展望假设来自中国的数据中心计算收入为零。"
+      "summary": "Huawei has set a planning target to ship more than 2 million AI chips in 2027, double its 2026 level, as communicated to suppliers by rotating chairman Eric Xu, who stated that Ascend AI chip shipments exceeded 1 million units in 2026. This target faces potential constraints from memory supply; Morgan Stanley estimates that China's domestic HBM3e supply can support only about 800,000 AI accelerators in 2027, while memory maker CXMT achieved yields around 40% for HBM3e mass-produced in November, and SMIC reached yields above 40% on AI-chip dies of about 400 square millimeters. In the first half of 2026, Nvidia held 34% of China's data-center AI chip market and Huawei held 28%, with Nvidia shipping 678,000 accelerators down 44% year-over-year and Huawei shipping 572,000. Customers in China and Hong Kong generated $11.05 billion for Nvidia in its October quarter, up from $2.97 billion a year earlier, representing about 9.5% of total revenue. Nvidia closed Friday, Dec. 18, 2026 at $141.22, up 2.50%, after reporting third-quarter revenue rose 103.21% to $115.844 billion, with a market value of $3.389 trillion, though federal investigations into chips diverted to China pose material risk.",
+      "summary_zh": "华为轮值董事长徐直军在员工论坛信件中表示，2026年昇腾人工智能芯片出货量超过1 million units，而据三位知情人士透露，华为已向供应商设定了2027年出货超过2 million AI chips的目标，为2026年水平的两倍。 该目标可能受到内存供应的限制，摩根士丹利估计中国本土的HBM3e供应在2027年仅能支持约800,000个AI加速器；中国内存制造商长鑫存储于11月开始量产HBM3e芯片，良率约为40%，中芯国际在约400平方毫米的AI芯片晶粒上良率达到了40%以上。 2026年上半年，英伟达占据中国数据中心AI芯片市场34%的份额，华为占28%，英伟达在中国出货678,000个加速器，同比下降44%，华为出货572,000个。 在截至10月的季度中，中国大陆及香港客户为英伟达贡献了$11.05 billion的收入，高于上年同期的$2.97 billion，约占总收入的9.5%。 英伟达在2026年12月18日周五收盘报$141.22，上涨2.50%，此前公布第三季度收入增长103.21%至$115.844 billion，市值为$3.389 trillion，但联邦对分流至中国芯片的调查仍带来实质性风险。"
     },
     {
       "date": "2026.12.19",
-      "published_at": "2026-12-19T22:26:07+09:00",
+      "published_at": "2026-12-19T22:29:37+09:00",
       "headline": "MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test",
       "source": "Stocktwits",
       "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-memory-stocks-under-pressure-dan-ives/cNdIVf6RadR",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Memory stocks, including Micron Technology and SanDisk, faced pressure as Yorkville Ives partner Dan Ives warned they face a 'guilty until proven innocent' test in 2027 amid investor reassessment of AI infrastructure spending. During a Bloomberg interview, Micron shares declined over 6% and SanDisk closed 4% lower. Ives highlighted three major questions for the sector: whether hyperscalers continue increasing capital expenditure against an estimated $1.5 trillion AI infrastructure opportunity, how many planned data center projects actually materialize, and whether ecosystem financing keeps pace. He estimated that 10% to 20% of 800 to 1,000 planned data centers may fail to get built due to hurdles like power constraints, while broader international demand exposure could reach 15% to 20% through markets like Singapore, Hong Kong, and Malaysia. Ives expects hyperscaler capital expenditure to peak next year before a smoother expansion through 2028 and 2029, though the primary concern is the industry shifting from memory scarcity to abundance, putting pressure on high margins.",
-      "summary_zh": "由于投资者重新评估人工智能基础设施支出的增长步伐，包括美光科技和闪迪在内的存储股票面临压力。 Yorkville Ives合伙人丹·艾夫斯在接受彭博社采访时表示，他认为存储股票在2027年将面临“有罪推定直到证明无罪”的测试。 美光股价在周五常规交易中下跌超过6%，闪迪收盘下跌4%。 艾夫斯指出投资者对该行业的三个主要问题：超大规模企业是否继续在约$1.5 trillion的AI基础设施机遇中增加资本支出、有多少计划中的数据中心项目真正落地、以及生态系统融资能否跟上扩张步伐。 他估计，由于电力限制等障碍，800至1000个计划中的数据中心中有10%到20%可能永远不会建成。 艾夫斯预计超大规模企业的资本支出将于明年见顶，随后在2028年和2029年实现更平稳的扩张，但投资者的主要担忧是行业可能从内存短缺转向过剩，从而给高利润率带来压力。"
+      "summary": "Memory stocks, including Micron Technology Inc. and SanDisk, faced downward pressure as Yorkville Ives partner Dan Ives warned during a Bloomberg interview on Friday that the sector faces a 'guilty until proven innocent' test amid investor scrutiny over artificial intelligence infrastructure spending sustainability in 2027 and 2028. During the regular session, Micron shares declined more than 6%, while SanDisk shares closed 4% lower. Ives noted that 10% to 20% of roughly 800 to 1,000 planned data centers may never be built due to regulatory hurdles, power constraints, or local opposition, while broader exposure to China demand could reach 15% to 20% when accounting for purchases routed through Singapore, Hong Kong, and Malaysia, compared to official estimates of 5% to 6%. Assuming disappearing China demand and neocloud financing shortfalls, approximately 25% of overall demand could face uncertainty. Year-to-date, MU stock is up 183% and SNDK stock is up 211%, while the S&P 500 ETF is up 8% and the Invesco QQQ Trust is up 10% over the past 12 months.",
+      "summary_zh": "存储芯片股票（包括美光科技和闪迪）承受下行压力，Yorkville Ives合伙人丹·艾夫斯在周五的彭博社采访中警告称，由于投资者重新评估2027年和2028年人工智能基础设施支出的可持续性，该板块面临“有罪推定直到证明清白”的考验。 在周五的常规交易中，美光股价下跌超过6%，闪迪股价收盘下跌4%。 艾夫斯指出，由于监管障碍、电力限制或当地反对，大约800至1,000个计划中的数据中心有10%至20%可能永远无法建成；若算上通过新加坡、香港和马来西亚转运的采购，对中国需求的更广泛敞口可能达到15%至20%，而官方估计仅为5%至6%。 假设中国需求消失且新云提供商出现融资缺口，约25%的整体需求可能面临不确定性。 今年迄今，美光股票上涨了183%，闪迪股票上涨了211%，而标准普尔500ETF在过去12个月上涨了8%，景顺QQQ信托上涨了10%。"
     },
     {
       "date": "2026.12.19",
@@ -45,19 +56,8 @@
       "url": "https://simplywall.st/stocks/us/automobiles/nasdaq-rivn/rivian-automotive/news/tesla-stock-and-ev-battery-leaders-facing-new-us-china-trade",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "U. S. and China trade talks involving tariff truces and mineral waivers are impacting electric vehicle and clean technology stocks. Rivian Automotive generates about US$4.4b from Automotive and US$2.0b from Software and Services, with a market capitalization of US$17.3b, and is using the R2 launch to target a midsize SUV audience at a lower price point. Tesla generates about US$91.3b from Automotive and US$12.3b from Energy Generation and Storage, with a market capitalization of US$1.5t, and is experiencing slowing EV growth and losing market share in some regions while hybrid sales accelerate. Contemporary Amperex Technology generates about CN¥582.8b from batteries and battery systems, with a market capitalization of CN¥955.0b, supplying batteries and ESS for power grids and electric vehicles, serving as a benchmark for battery suppliers regarding critical minerals policy and real-world electrification projects.",
-      "summary_zh": "涉及关税休战和矿产豁免的美中贸易谈判正在影响电动汽车和清洁技术股票。 Rivian Automotive的汽车业务收入约为US$4.4b，软件和服务业务收入约为US$2.0b，市值为US$17.3b，该公司正通过推出R2以较低的入门价格进军中型SUV市场。 特斯拉的汽车业务收入约为US$91.3b，能源生成与存储业务收入约为US$12.3b，市值为US$1.5t，其正面临电动汽车增长放缓、在某些地区失去市场份额，同时混合动力汽车销售加速的局面。 宁德时代从电池及电池系统中产生约CN¥582.8b的收入，市值为CN¥955.0b，为全球汽车制造商和电网供应电池及储能系统，成为观察关键矿产政策如何影响现实世界电气化项目的风向标。"
-    },
-    {
-      "date": "2026.12.19",
-      "published_at": "2026-12-19T20:02:15+09:00",
-      "headline": "Nvidia Stock Has a $225 Analyst Target, 60% Above Its $140 Price",
-      "source": "PrimeXBT",
-      "url": "https://primexbt.com/news/nvidia-stock-has-a-225-analyst-target-60-above-its-140-price/",
-      "language": "English",
-      "section": "美国股市 / US Market",
-      "summary": "Nvidia stock is down 40% from its high, with a price around $140, while Wall Street Journal tracked analysts maintain a median target of $225 per share, implying 60% upside. The Motley Fool reported that the decline stems partly from investor doubts over the sustainability of AI infrastructure spending and uncertainty about CEO Jensen Huang's future. In the third quarter of fiscal 2027, Nvidia's revenue increased 103% to $116 billion and non-GAAP earnings rose 111% to $2.68 per diluted share, driven by the shipment of Vera Rubin systems, which deliver up to 10 times more AI inference output per watt than Grace Blackwell and integrate seven distinct chips. Huang estimated that Nvidia's revenue opportunity rose from $25 billion per gigawatt to $40 billion per gigawatt due to supplying a greater share of internal data center hardware. Nvidia faces competition from Advanced Micro Devices, Google, and Broadcom in AI accelerators, and its hardware accounts for 28% of announced frontier lab compute agreements according to JPMorgan Asset Management's Michael Cembalest, while trading at 17 times adjusted earnings.",
-      "summary_zh": "英伟达股价较最高点下跌了40%，价格约为$140，而《华尔街日报》追踪的分析师给出的每股中位目标价为$225，较当前价格有60%的上涨空间。 《 Motley Fool 》报道称，股价下跌部分原因是投资者怀疑人工智能基础设施支出的可持续性，以及对首席执行官黄仁勋未来去向的不确定性。 在2027财年第三季度，英伟达营收增长103%至$116 billion，非美国通用会计准则每股摊薄收益增长111%至$2.68，这主要得益于Vera Rubin系统的出货，该架构每瓦提供的AI推理产出比Grace Blackwell高出多达10倍，并整合了计算、网络和专用推理领域的七款不同芯片。 黄仁勋估计，由于提供了更大比例的数据中心内部硬件，英伟达的收入机会从每吉瓦$25 billion上升到$40 billion。 英伟达在AI加速器领域面临来自AMD、谷歌和博通的竞争，根据摩根大通资产管理公司迈克尔·肯巴莱斯特的数据，其硬件占已宣布的前沿实验室计算协议的28%，同时该股目前的交易价格为调整后收益的17倍。"
+      "summary": "U. S. and China trade talks involving electric vehicle and clean tech manufacturing have shifted towards critical mineral waivers and tariff truce extensions that impact critical materials flow. Rivian Automotive builds electric pickup trucks, SUVs, commercial delivery vans, and charging networks, generating about US$4.4b from Automotive and US$2.0b from Software and Services revenue segments, with a market cap of US$17.3b. Rivian is utilizing the R2 launch to target a midsize SUV audience at a lower entry price point than the R1 line, supported by preorder conversion and test drive volumes. Tesla designs and sells electric vehicles, battery, solar, and energy storage products, posting about US$91.3b from Automotive and US$12.3b from Energy Generation and Storage, with a market cap of US$1.5t, while experiencing slowing EV growth and market share losses in certain regions. Contemporary Amperex Technology supplies batteries and energy storage systems, generating about CN¥582.8b from batteries and battery systems with a market cap of CN¥955.0b, leading the sector across both electric vehicles and power grid energy storage applications.",
+      "summary_zh": "美国与中国之间涉及电动汽车和清洁技术制造的贸易谈判已转向关键矿物豁免和关税休战期延长，这影响着关键材料的流向。 Rivian Automotive制造电动皮卡、SUV、商用货车及充电网络，其汽车业务产生约US$4.4b的收入，软件与服务业务产生约US$2.0b的收入，市值为US$17.3b；Rivian正利用R2发布会以低于R1系列的入门价格进军中型SUV市场，并受到预订转化率和试驾量的支持。 特斯拉设计并销售电动汽车、电池、太阳能及储能产品，从汽车业务获得约US$91.3b的收入，从能源生成与储能获得约US$12.3b的收入，市值为US$1.5t，同时在某些地区面临电动汽车增长放缓和市场份额下降的问题。 宁德时代新能源科技股份有限公司供应电动汽车及电网大型储能系统的电池及相关材料，其电池及电池系统业务产生约CN¥582.8b的收入，市值为CN¥955.0b，在电动汽车和电网储能应用领域均处于行业领先地位。"
     },
     {
       "date": "2026.12.19",
@@ -67,8 +67,19 @@
       "url": "https://www.tekedia.com/hedge-funds-increase-bets-against-magnificent-seven-stocks-as-market-caution-grows/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "The number of hedge funds betting against Magnificent Seven stocks reached a new high for 2026 in November, according to Hazeltree's Crowding Report, reflecting institutional caution over valuations, earnings expectations, and AI boom sustainability. The Magnificent Seven includes Apple, Microsoft, Nvidia, Amazon, Alphabet, Meta Platforms, and Tesla. Six members of the group saw their highest number of short positions in 2026, with Tesla being the exception, while Apple and Meta experienced notable increases, Microsoft, Nvidia, and Alphabet saw moderate rises, and Amazon's increase was modest. For Nvidia, the ratio of long-position funds to short-position funds fell from 4.76 to 1 in January to 1.94 to 1 in November, with long participation down about 25 percent from January and short participation nearly doubling. Alphabet's ratio fell below parity to 0.91, and Apple remained below parity for four consecutive months. This repositioning followed questions over whether spending on data centers, chips, and computing infrastructure would generate returns quickly enough to justify costs, alongside concerns regarding financing, local development restrictions, and government oversight.",
-      "summary_zh": "根据Hazeltree的拥挤报告，11月份押注“七巨头”股票的对冲基金数量达到了2026年的新高，反映出机构投资者对估值、盈利预期以及人工智能热潮可持续性的谨慎态度。 “七巨头”包括苹果、微软、英伟达、亚马逊、字母表、Meta平台和特斯拉。 该集团中除特斯拉外的其余六个成员在2026年的空头头寸数量均创下新高，其中苹果和Meta的增幅尤为显著，微软、英伟达和字母表小幅上升，亚马逊的增幅温和。 对于英伟达而言，多头基金与空头基金的比例从1月的4.76比1降至11月的1.94比1，多头参与度比较高点下降约25%，空头参与度则近乎翻倍。 字母表的比例降至0.91的平价以下，苹果则连续四个月处于平价以下。 此次仓位调整是在投资者对数据中心、芯片和计算基础设施的支出能否足够快地产生回报以抵消成本产生疑问，以及面临融资、本地开发限制和政府监管担忧的背景下进行的。"
+      "summary": "The number of hedge funds betting against the Magnificent Seven stocks—Apple, Microsoft, Nvidia, Amazon, Alphabet, Meta Platforms, and Tesla—reached a new high for 2026 in November, according to Hazeltree’s November Crowding Report, reflecting institutional investor caution regarding valuations, earnings expectations, and artificial intelligence boom sustainability. Six members saw increases in short positions, led by notable rises in Apple and Meta, moderate rises in Microsoft, Nvidia, and Alphabet, and a modest increase in Amazon, with Tesla as the exception. Nvidia's ratio of long-to-short funds fell from 4.76 to 1 in January to 1.94 to 1 in November, with long participation down about 25 per cent from January and 30 per cent from its February peak while short participation nearly doubled. Alphabet’s ratio dropped below parity to 0.91, and Apple remained below parity for four consecutive months. This positioning reflects questions over whether data center, chip, and computing infrastructure spending will yield returns quickly enough, alongside financing concerns, local data-center restrictions, and government oversight, though long participation increased in Apple, Tesla, and Meta.",
+      "summary_zh": "根据Hazeltree的11月拥挤报告，在11月，押空“七巨头”股票（苹果、微软、英伟达、亚马逊、谷歌母公司Alphabet、Meta平台和特斯拉）的对冲基金数量达到了2026年的新高，反映出机构投资者对估值、盈利预期以及人工智能热潮可持续性的谨慎情绪。 除特斯拉外，其余六家公司的空头头寸持仓基金数量均有所增加，其中苹果和Meta增幅显著，微软、英伟达和Alphabet温和上升，亚马逊小幅增加。 英伟达的多空基金持仓比例从1月的4.76比1降至11月的1.94比1，多头参与度较1月下降约25%，较2月峰值下降30%，而空头参与度几乎翻倍。 Alphabet的该比例跌破平价至0.91，苹果则连续四个月低于平价。 尽管苹果、特斯拉和Meta的多头参与度有所增加，但整体仓位调整凸显了投资者对数据中心、芯片和计算基础设施支出能否足够快地产出回报以覆盖成本的疑问，以及对融资、地方数据中心限制和政府监管的担忧。"
+    },
+    {
+      "date": "2026.12.19",
+      "published_at": "2026-12-19T18:05:00+09:00",
+      "headline": "All Three Major U.S. Stock Indexes Rise; Nasdaq Gains 1.92%; Anthropic Market Cap Tops $2 Trillion; Memory Stocks Buck the Trend and Plunge",
+      "source": "BigGo Finance",
+      "url": "https://finance.biggo.com/news/35b59057-a2da-4d3b-a509-54aa44ab1137",
+      "language": "English",
+      "section": "美国股市 / US Market",
+      "summary": "On December 18, U. S. stock indexes closed higher, driven by technology shares. The Dow Jones Industrial Average rose 600.84 points, or 1.23%, to 49,574.63; the Nasdaq Composite gained 468.00 points, or 1.92%, to 24,888.18; and the S&P 500 added 104.73 points, or 1.46%, to 7,301.33. AI company Anthropic surged 12.78% to hit a record high with a market capitalization topping $2 trillion, driven by news of its addition to the Nasdaq-100 Index. Large-cap tech stocks advanced broadly, while memory stocks such as Micron Technology fell 6.22%. Federal Reserve monetary policy expectations and AI industry strength continued to influence the market.",
+      "summary_zh": "当地时间12月18日，美股三大指数集体收高，科技股领涨。 道指上涨600.84点，涨幅1.23%，收于49574.63点；纳指上涨468.00点，涨幅1.92%，收于24888.18点；标普500指数上涨104.73点，涨幅1.46%，收于7301.33点。 人工智能公司Anthropic股价大涨12.78%，市值突破$2 trillion，因其将在12月21日开盘前被纳入纳斯达克100指数。 大型科技股普遍走强，而美光科技等内存芯片股逆市下跌6.22%。 美联储货币政策预期与人工智能行业热度依然是影响科技股走势的两大主要线索。"
     },
     {
       "date": "2026.12.19",
@@ -78,41 +89,41 @@
       "url": "https://www.tradingview.com/news/coinpedia:b62d409fc094b:0-tesla-stock-jumps-nearly-5-as-robotaxi-plans-gain-momentum-can-tsla-cross-400/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "Tesla stock neared the $400 milestone following a price-target upgrade to $483 by Seaport Global analyst Ron Jewsikow, progress in California toward driverless testing permits, and EU approval for supervised Full Self-Driving. Seaport expects Tesla's robotaxi network to generate $2 billion to $4 billion in recurring revenue by the end of 2027. Tesla applied to the California DMV for permission to test without human safety drivers and secured EU approval for its supervised system, to be marketed as Tesla Assisted Driving at a €99 monthly subscription. Shares traded near $393 at Friday's close, recovering from losses after merger discussions with SpaceX ended on December 7. Tesla reported 1.74 million active FSD users at the end of the third quarter, up 67% year over year, while services and other revenue rose 33%.",
-      "summary_zh": "特斯拉股价接近400美元关口，受Seaport Global分析师罗恩·犹西科夫将目标价从475美元上调至483美元、加州无人驾驶测试申请取得进展以及欧盟批准监管版完全自动驾驶（FSD）的推动。 Seaport预计特斯拉的自动驾驶出租车业务将在2027年底前产生20亿美元至40亿美元的经常性收入。 特斯拉已向加州机动车辆管理局申请无需人类安全员的测试许可，并在欧洲获准推出按月订阅费99欧元的特斯拉辅助驾驶系统。 特斯拉股价在周五收盘时交投于393美元附近，收复了12月7日与SpaceX合并谈判破裂后的失地。 特斯拉第三季度末报告约有174万活跃FSD用户，同比增长67%，服务及其他收入增长33%。"
+      "summary": "Tesla shares approached $400 as Seaport Global analyst Ron Jewsikow raised his price target to $483 from $475 with a Buy rating. Seaport expects Tesla's robotaxi business to generate between $2 billion and $4 billion in recurring revenue by the end of 2027. Tesla has applied to California's DMV for a driverless testing permit, pending review after completing required supervised mileage. In Europe, EU member states voted to approve supervised Full Self-Driving for a monthly subscription of €99, with formal adoption expected in January. Tesla reported approximately 1.74 million active FSD users at the end of the third quarter.",
+      "summary_zh": "特斯拉股价逼近$400关口，华尔街分析师将目标价从$475上调至$483并维持买入评级。 Seaport预计特斯拉的无人驾驶出租车业务将在2027年底前产生$2 billion至$4 billion的经常性收入。 特斯拉已向加州机动车辆管理局申请无安全员测试许可，目前正在审议中。 在欧洲，欧盟成员国投票批准了监管监督下的全自动驾驶系统，预计1月正式通过，拟按每月€99提供订阅服务。 特斯拉第三季度末拥有约174万活跃FSD用户。"
     },
     {
       "date": "2026.12.19",
-      "published_at": "2026-12-19T13:13:14+09:00",
-      "headline": "Stocks jump more than 1%; yen briefly strengthens after BOJ hike",
-      "source": "The Economic Times",
-      "url": "https://m.economictimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
+      "published_at": "2026-12-19T07:13:01+09:00",
+      "headline": "Stock Market Today, Dec. 18: Stocks Surge Again as S&P 500 Reclaims 7,300. Can the Rally Continue?",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-stocks-surge-again-as-s-and-p-500-reclaims-7-300-can-the-rally-continue/",
       "language": "English",
       "section": "美国股市 / US Market",
-      "summary": "US stock indexes registered weekly gains, with the Nasdaq rising 7.7% over three days in its biggest three-day gain since April 2025. The Dow Jones Industrial Average rose 600.84 points, or 1.23%, to 49,574.63, the S&P 500 rose 104.73 points, or 1.46%, to 7,301.33, and the Nasdaq Composite rose 468.00 points, or 1.92%, to 24,888.18. Micron Technology shares fell 6.2% despite beating first-quarter earnings estimates due to US export controls, China weakness, and stricter data-center regulations. European shares rose over 1.1%, and French Prime Minister Sebastien Lecornu's government survived 14 no-confidence votes to pass the 2027 budget. The yen briefly strengthened after a Bank of Japan hike, reaching 160.75 per dollar before ending down 0.09% at 161.68. Brent crude rose following escalating attacks by Iran on Middle Eastern tankers, while US crude fell 26 cents to $81.25 a barrel and spot gold fell 1.05% to $3,656.01 an ounce.",
-      "summary_zh": "美国三大股指均录得周度涨幅，其中纳斯达克指数三日大涨7.7%，创下2025年4月以来最大三日涨幅。 道琼斯工业平均指数上涨600.84点，涨幅1.23%，报49574.63点；标普500指数上涨104.73点，涨幅1.46%，报7301.33点；纳斯达克综合指数上涨468.00点，涨幅1.92%，报24888.18点。 美光科技股价下跌6.2%，该公司尽管第一季度财报超出预期，但受到美国出口管制、中国市场疲软及更严格的数据中心法规的压力。 欧洲股市上涨超过1.1%，法国总理塞巴斯蒂安·勒科尔尼的政府在14次不信任投票中幸存并顺利通过2027年预算。 日本央行加息后日元一度走强，触及160.75日元兑1美元的高位，随后下跌0.09%报161.68日元。 受伊朗在中东对油轮袭击升级影响，布伦特原油上涨，美国原油下跌26美分收于每桶81.25美元，现货黄金下跌1.05%至每盎司3656.01美元。"
+      "summary": "The Nasdaq Composite climbed 1.92% to 24,888 on Friday, the S&P 500 gained 1.46% to 7,301, and the Dow Jones Industrial Average advanced 1.23% to 49,575, capping a three-day recovery. Consumer discretionary stocks performed strongly, while semiconductor shares lagged. Individual moves included Norwegian Cruise Line surging 6.96% following Carnival's earnings, CrowdStrike gaining 5.82%, Nike falling 6.65% due to weakness in China, and Micron Technology dropping 6.22% amid slowing memory demand concerns despite record earnings. Sustainability depends on economic conditions, corporate earnings, and Federal Reserve policy trajectory.",
+      "summary_zh": "周五纳斯达克综合指数上涨1.92%至24888点，标普500指数上涨1.46%至7301点，道琼斯工业平均指数上涨1.23%至49575点，完成了三天的反弹。 非必需消费品股表现强劲，半导体板块表现滞后。 个股方面，受嘉年华财报提振，挪威邮轮控股飙升6.96%；CrowdStrike上涨5.82%；耐克因中国市场持续疲软下跌6.65%；美光科技尽管公布了创纪录的财报，但由于对内存需求放缓的担忧，股价下跌6.22%。 行情的持续性取决于经济状况、企业财报以及美联储政策轨迹。"
     },
     {
-      "date": "2026.12.19",
-      "published_at": "2026-12-19T23:52:10+09:00",
-      "headline": "【ソフトバンク】有望株アルメンタがメキシコで快投連発…森下暢仁に〝安泰なし〟の先発争い（東スポWEB）のコメント一覧",
-      "source": "Yahoo!ニュース",
-      "url": "https://news.yahoo.co.jp/articles/a6967b471eac70c2f0c543363c9853ed2f4a473f/comments",
+      "date": "2026.12.20",
+      "published_at": "2026-12-20T01:54:28+09:00",
+      "headline": "任天堂株 クリスマスラリー期待で買い 100万円が80万円に",
+      "source": "ライブドアニュース",
+      "url": "https://news.livedoor.com/article/detail/33103627/",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "User comments on Yahoo! News discuss the performance and prospects of pitcher Almenta in Mexico. Commentators note that Almenta's primary challenge is control and express hope that he will regain the precision he showed in training camps prior to the World Baseball Classic to maximize the potential of his 159 km/h left-handed fastballs. Users also discuss the difficulty for pitchers like Sawamura and Otsu to secure opening-day roster spots, noting that a single pitch can determine an outcome, and express a desire for players to return in perfect, worry-free condition while welcoming reliable new pitching talent.",
-      "summary_zh": "雅虎日本新闻的用户评论讨论了投手阿尔门塔在墨西哥的表现与前景。 评论者指出阿尔门塔的课题在于控球，并希望他能找回世界棒球经典赛前训练营时精准进垒的感觉，以发挥其159公里左投的威力。 用户还讨论了泽村和大津等投手要在开幕战获得席位所面临的困难，指出投手的一球就能决定一切，并表达了希望选手能以完美无忧的状态回归、同时欢迎可靠新投手的加入的心情。"
+      "summary": "Nintendo's stock price movement in December showed gains in 2023 and 2024, but dropped by about 19.7% in December 2025, when opening at 13,200 yen and closing at 10,595 yen. A primary factor was concern over profit erosion from surging semiconductor memory costs driven by AI demand, despite the June 2025 launch of the Nintendo Switch 2. In its interim financial results announced on November 5, 2026, for the fiscal year ending March 2027, Nintendo reported net sales of 966 billion yen, down 12.1% year-on-year, and operating profit of 216.5 billion yen, up 49.1%. Future attention focuses on Christmas sales, memory costs, and exchange rates.",
+      "summary_zh": "任天堂股价在12月的表现呈现波动，2023年和2024年均告上涨，但2025年12月从始值1万3200日元跌至终值1万595日元，跌幅约19.7%。 股价下跌的原因之一是对人工智能需求推高半导体存储器价格并压制利润的担忧。 任天堂在2026年11月5日公布的2027年3月期中期财报显示，销售额同比下降12.1%至9660亿日元，营业利润同比增长49.1%至2165亿日元。 未来市场将继续关注圣诞商战、半导体存储器价格走势及汇率变动。"
     },
     {
-      "date": "2026.12.19",
-      "published_at": "2026-12-19T22:39:13+09:00",
+      "date": "2026.12.20",
+      "published_at": "2026-12-20T01:39:41+09:00",
       "headline": "来週（12/21～25）の日経平均株価の予想レンジは、5万8000～6万3000円！ クリスマス休暇で売買高が減る中、内需関連株や出遅れ感の強い銘柄などに注目",
       "source": "ダイヤモンド・オンライン",
       "url": "https://diamond.jp/zai/articles/-/1077127",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "The Nikkei average recovered the 60,000 threshold, ending the week at 60,482.35, up 2917.74 points (5.07%), despite dropping near 56,800 earlier in the week due to G20 discussions on AI risks and stronger US PPI core figures. The Bank of Japan decided to raise its policy rate to 1.50% on December 18. For the upcoming week (December 21-25), the expected range for the Nikkei is 58,000 to 63,000 yen amid thin trading due to the Christmas holiday and the US PCE price index release. Notable corporate events include earnings reports from Shimamura, J. Front Retailing, Takashimaya, and Nishimatsuya Chain, alongside IPOs for Unimec Foods and two other companies. Intelligent Wave topped the weekly gainers list following a 3623 yen per share TOB announcement by TISI, while Image One and Manabi Aid revised their fiscal net loss and operating profit forecasts upward.",
-      "summary_zh": "日经平均指数收复6万点大关，周末收于60482.35点，较上周末上涨2917.74点（5.07%），尽管本周一度因G20讨论AI风险及美国核心PPI超预期而跌至56800点附近。 日本银行于12月18日决定将政策利率上调至1.50%。 展望下周（12月21日至25日），由于圣诞假期交投清淡以及美国将公布PCE物价格指数，日经平均指数的预计区间为58000至63000日元。 重要的企业活动包括しまむら、J. フロント リテイリング、高岛屋和西松屋连锁的财报发布，以及Unimec Foods等3家公司的IPO。 在TISI宣布以每股3623元进行要约收购（TOB）后，Intelligent Wave位居本周涨幅榜首，而Image One和学びエイド则分别上调了净亏损和营业利润预期。"
+      "summary": "Japan's Nikkei Average experienced volatility before rebounding late in the week, closing at 6,0482.35 yen on December 18, up 5.07% from the previous week and reclaiming the 60,000 level for the first time in 8 sessions. The Bank of Japan raised its policy rate to 1.50% on December 18 with limited market impact. For the upcoming week of December 21-25, the estimated Nikkei range is 58,000 to 63,000 yen, with trading expected to thin due to Christmas holidays and U. S. markets closing on December 25. Key events include the release of U. S. PCE price index data and domestic retail earnings from Shimamura, J. Front Retailing, Takashimaya, and Nishimatsuya Chain.",
+      "summary_zh": "日经平均指数在本周经历震荡后于后半周反弹，12月18日收盘报6万482.35点，较上周末上涨5.07%，8个交易日以来首次收复6万元大关。 日本银行于12月18日决定将政策利率上调至1.50%，市场影响有限。 预计下周（12月21日至25日）日经平均指数波动区间为5万8000至6万3000日元，由于海外圣诞假期及25日欧美市场休市，整体交投预计清淡。 重点事件包括美国PCE物价指数发布以及しまむら、J. フロント リテイリング、高岛屋、西松屋连锁等零售企业财报。"
     },
     {
       "date": "2026.12.19",
@@ -122,30 +133,30 @@
       "url": "https://topics.smt.docomo.ne.jp/article/merkmalbiz/business/merkmalbiz-127018?page=3",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "Toyota is executing a $3.6 billion investment in Texas and shifting production from Mexico to the United States as part of a strategy to strengthen regional and competitive production systems in response to changing trade and tariff policies, regional logistics efficiency, and US market demand. The production shift involves capital investment, workforce training, and supply chain adjustments, though the Baha California plant is not slated for closure. Toyota expects total tariff impacts of approximately 1.1 trillion yen for the current period and aims to mitigate costs through supplier cooperation, reviewing procurement and logistics routes to ship certain parts directly to Mexico without routing through the US, and increasing local production in the US.",
-      "summary_zh": "丰田汽车正向德克萨斯州进行36亿美元的投资，并将部分生产从墨西哥转移至美国，此举旨在应对贸易与关税政策的变化、区域物流效率以及美国市场需求，从而强化区域内具竞争力的生产体制。 生产转移涉及设备投资、人才培养和供应链调整，但巴哈加利福尼亚工厂并未决定关闭。 丰田在财报说明中透露，本期关税影响额约为1万1000亿元，公司正通过与供应商合作、重新评估采购和物流路线（将不需经由美国的零部件直接运往墨西哥）以及增加美国本土本地生产来减少关税带来的负担。"
+      "summary": "トヨタは米国内での増産、関税政策の変化、北米域内の物流効率や米国市場の需要を見据え、地域に根差した競争力のある生産体制を強化するため投資を行っている。 メキシコから米国への生産移管は、貿易政策の先行きが見通しにくい中での工場の配置変更の事例である。 一方、米国に生産を集めても全問題が解決するわけではなく、バハカリフォルニア工場の閉鎖が決まったわけではないため、移管先の生産能力だけでなく移管元の稼働率や雇用、部品メーカー、物流網への影響も考慮する必要がある。 生産の移管には設備投資や人材育成、部品供給網の調整がともなうため短期間で完了せず、移管にかかる費用や現場への負担も考慮しなければならない。 関税の影響は部品メーカーやサプライヤーにも及び、トヨタは決算説明でサプライヤーとの協議や調達部品の見直し、関税の還付手続きを進めていると明らかにした。 米国を経由する必要のない部品のメキシコへの直接輸送や、米国内での現地生産を増やして関税が発生する取引を減らす考えである。 今期の関税影響額は約1兆1000億円を見込むが、サプライヤーとの協力や調達・物流の見直しを通じて負担の軽減を目指している。",
+      "summary_zh": "丰田出于增加美国国内产量、应对关税政策变化、提高北美区域内物流效率以及满足美国市场需求的考虑，旨在强化立足于当地且具竞争力的生产体制而进行投资。 在贸易政策前景不明朗的情况下，从墨西哥向美国转移生产是汽车制造商不得不更改工厂布局的案例。 然而，将生产集中在美国并不能解决所有问题，巴哈加利福尼亚工厂并未决定关闭，在塔科马的生产转移后采取何种体制仍需观察。 工厂角色的重新分配不仅需要考虑移管后的产能，还要顾及移管前的开工率、就业、零部件制造商及物流网的影响。 由于生产转移伴随着设备投资、人才培养和零部件供应链的调整，因此无法在短时间内完成。 在有望减轻关税负担的同时，也必须考虑到转移所需的费用及对现场造成的负担。 关税的影响不仅波及整车制造商，还扩展至零部件制造商和供应商。 丰田在财报说明中透露，正在与供应商进行协商、重新评估采购零部件以及推进关税退税手续。 对于不需要经由美国的零部件，丰田正寻找直接运往墨西哥的物流路线，并计划增加在美国国内的本地生产，从而减少产生关税的交易本身。 丰田预计本期的关税影响额约为1兆1000亿日元，但旨在通过与供应商的合作以及重新评估采购与物流来减轻负担。"
     },
     {
       "date": "2026.12.19",
-      "published_at": "2026-12-19T19:40:06+09:00",
-      "headline": "【任天堂株】去年「100万円分」を“クリスマスラリー”に期待し買ったら「80万円」に下落！ 2023年「6917円→7359円」2024年「8900円→9264円」に高騰したのになぜ？ 2026年の注目ポイント",
-      "source": "ファイナンシャルフィールド",
-      "url": "https://financial-field.com/assets/entry-533590",
+      "published_at": "2026-12-19T15:00:00+09:00",
+      "headline": "ソフトバンクとの優勝争いに敗れた日本ハム 谷繁氏「最初のつまずきというのがずっと尾を引いた」",
+      "source": "ライブドアニュース",
+      "url": "https://news.livedoor.com/article/detail/33102041/",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "任天堂の12月の株価は、2023年と2024年に上昇したものの、2025年は半導体メモリー価格の高騰による収益悪化への懸念などから約20％下落した。 2026年11月発表の2027年3月期中間決算では売上高が前年同期比12.1％減の9660億円となった一方、営業利益は同49.1％増の2165億円を記録している。",
-      "summary_zh": "任天堂的12月股价在2023年和2024年均出现上涨，但在2025年由于对半导体存储器价格暴涨导致收益恶化的担忧等原因，下跌了约20%。 在2026年11月公布的2027年3月财年中期财报中，销售额同比减少12.1%至9660亿日元，而营业利润则同比增长49.1%至2165亿日元。"
+      "summary": "16日に放送された『プロ野球ニュース年末大反省会SP』に出演した谷繁元信氏は、ソフトバンクとの優勝争いに敗れた日本ハムについて言及した。 谷繁氏は「最初のつまずきというのがずっと尾を引いたなと」と述べ、今年日本ハムはソフトバンクに勝たないと優勝はできないと考えていた一方、ソフトバンク側も日本ハムを何とか叩こうと戦略や選手の特徴などを全て調べ上げていたと指摘した。 その調べ上げられた内容を日本ハムがちょっと上回ることができなかったことが敗因であるとの見解を示した。",
+      "summary_zh": "在16日播出的《职业棒球新闻年末大反省会SP》节目中出演的谷繁元信，提及了在与软银的冠军争夺中落败的日本火腿队。 谷繁指出：“最初的绊脚石一直拖了后腿。 ”他表示，今年日本火腿队认为若不战胜软银便无法夺冠，而反过来软银也为了彻底击败日本火腿，对其实施了包括战略及球员特征在内的全方位彻底调研。 他指出日本火腿未能稍微超越对方的这种调研是导致落败的原因。"
     },
     {
       "date": "2026.12.19",
-      "published_at": "2026-12-19T09:43:38+09:00",
-      "headline": "日経平均寄与度ランキング（大引け）〜日経平均は4日続伸、ソフトバンクGやTDKが2銘柄で約161円分押し上げ",
+      "published_at": "2026-12-19T13:11:44+09:00",
+      "headline": "「株式」ADR日本株ランキング〜全般売り優勢、シカゴは大阪日中比55円安の58835円",
       "source": "ｄメニューニュース",
-      "url": "https://topics.smt.docomo.ne.jp/article/fisco/business/fisco-0009350020261201053?page=3",
+      "url": "https://topics.smt.docomo.ne.jp/article/fisco/business/fisco-0009350020261119022?page=3",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "株価指数の値下がり上位銘柄として、アドバンテストが28060円（前日比-120円、寄与度-25.89）、ソニーGが4329円（前日比-133円、寄与度-22.42）、ファーストリテが84640円（前日比-260円、寄与度-21.04）などが挙げられている。",
-      "summary_zh": "在股价指数跌幅居前的个股中，爱德万测试报28060日元（较前一日下跌120日元，贡献度-25.89），索尼集团报4329日元（较前一日下跌133日元，贡献度-22.42），迅销报84640日元（较前一日下跌260日元，贡献度-21.04）等均位列其中。"
+      "summary": "株式市場において全般売り優勢となる中、シカゴ市場のADR日本株ランキングでは、大阪日中比55円安の58835円となった。 主な銘柄のADR価格や前日比の変動としては、ソニーグループ、アドバンテスト、関西電力、イオン、三菱電機、ソフトバンクグループ、信越化学工業、三井物産、オリックス、住友商事、リクルートホールディングスなどの値動きが示されている。",
+      "summary_zh": "在股市整体呈现卖方优势的背景下，芝加哥市场的ADR日本股票排行榜显示，其较大阪日中比下跌55日元至58835日元。 主要股票的ADR价格及较前一日的变动涵盖了索尼集团、爱德万测试、关西电力、永旺、三菱电机、软银集团、信越化学工业、三井物产、欧力士、住友商事、瑞科控股等公司的行情走势。"
     },
     {
       "date": "2026.12.19",
@@ -155,8 +166,8 @@
       "url": "https://finance.yahoo.co.jp/news/detail/c74e31d499ea521e0a12230a601afe23aab862ae",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "12月14日から18日の期間に、調査機関が投資判断を最上位で継続し、目標株価を引き上げた銘柄として、タイミー（モルガン・強気、1800→2200）、明治HD（モルガン・強気、5000→5400）、東レ（モルガン・強気、1700→1900）、花王（野村・買い、4150→4700）などが挙げられている。",
-      "summary_zh": "在12月14日至18日期间，研究机构维持最高投资评级并上调目标价的个股包括TIMEE（摩根士丹利、强力，1800→2200）、明治控股（摩根士丹利、强力，5000→5400）、东丽（摩根士丹利、强力，1700→1900）、花王（野村、买入，4150→4700）等。"
+      "summary": "12月14日から18日の期間に、調査機関が投資判断を最上位で継続し、かつ目標株価を引き上げた銘柄がまとめられた。 対象となった銘柄と調査機関および目標株価の変更は、タイミーがモルガンで1800から2200へ、森永乳業がモルガンで1500から1580へ、明治ホールディングスがモルガンで5000から5400へ、円谷フィールズホールディングスが東海東京で3070から3140へ、キッコーマンがＵＢＳで2000から2200へ、帝国繊維が東海東京で3600から3900へ、東レがモルガンで1700から1900へ、レンゴーが野村で1790から1900へ、ＵＢＥがみずほで4000から4300へ、花王がモルガンで4050から4900へ、東海東京で4450から4700へ、野村で4150から4700へ引き上げられたほか、ノースサンド、ラインヤフー、日本オラクル、資生堂、長谷川香料、エニーカラー、インフロニア・ホールディングス、浜ゴム、東洋炭素、Ｍ＆Ａキャピタルパートナーズ、ＦＵＪＩ、ストライク、平田機工、メイコー、アズビル、かんぽ生命、ホンダなどが含まれている。",
+      "summary_zh": "汇总了在12月14日至18日期间，调查机构维持最高投资评级并同时调高目标股价的股票。 对象股票、调查机构及目标股价的调整包括：Timee经摩根士丹利从1800上调至2200，森永乳业经摩根士丹利从1500上调至1580，明治控股经摩根士丹利从5000上调至5400，圆谷Fields控股经东海东京从3070上调至3140，龟甲万经瑞银从2000上调至2200，帝国纤维经东海东京从3600上调至3900，东丽经摩根士丹利从1700上调至1900，联合容器经野村从1790上调至1900，宇部经瑞穗从4000上调至4300，花王分别经摩根士丹利从4050上调至4900、经东海东京从4450上调至4700、经野村从4150上调至4700，此外还包含NorthSand、LINE Yahoo、日本甲骨文、资生堂、长谷川香料、ANYCOLOR、INFRONEER控股、横滨橡胶、东洋碳素、M&A Capitol Partners、FUJI、Strike、平田机工、梅科、阿自倍尔、简保生命、本田等企业。"
     },
     {
       "date": "2026.12.19",
@@ -166,19 +177,19 @@
       "url": "https://toyokeizai.net/articles/-/967880?display=b",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "2026年の日経平均株価は、6月下旬に7万2366円の過去最高値をつけた後、11月には5万6000円台まで急落し、高値から20％下落して弱気相場入りとなった。 年間を通じては20％の上昇率を記録している。",
-      "summary_zh": "日经平均股价在2026年6月下旬创下72366日元的历史最高纪录后，于11月急跌至56000日元区间，较最高点下跌20%并进入弱势市场。 全年整体则录得20%的涨幅。"
+      "summary": "歴史的な乱高下相場となった2026年がまもなく終わりを迎えようとする中、来る27年の日本株の動向が注目されている。 26年はアップダウンの激しい相場であり、5万円で始まった日経平均株価は半年で40％超上昇し、6月下旬に7万2366円の過去最高値を終値ベースでつけた。 その後は相場格言の「午尻下がり」の展開となり、11月には5万6000円台まで急落し、高値から20％下落して弱気相場入りとなった。 11月や12月の相場を見ると暗い印象になるが、日経平均6万円という水準は年間上昇率でみれば20％であり、インデックス運用としては上出来と言える。 この11月と12月の下げ相場の中に、27年を占うヒントが隠されている。",
+      "summary_zh": "在经历了历史性剧烈波动行情的2026年即将结束之际，即将来临的2027年日本股市动向备受关注。 2026年是涨跌剧烈的行情，以5万日元开盘的日经平均指数在半年内上涨超过40%，并于6月下旬创下7万2366日元的收盘价历史最高纪录。 此后走势完全符合股市俗语“午年尾跌”的展开，11月急跌至5万6000日元区间，从高点下跌20%并进入弱势市场。 若观察11月和12月的行情或许会给人留下阴暗的印象，但日经平均指数6万日元的水平若从年涨幅来看则为20%，作为指数投资可以说表现相当出色。 正是这11月和12月的下跌行情之中，隐藏着预示2027年走势的线索。"
     },
     {
       "date": "2026.12.19",
-      "published_at": "2026-12-19T10:49:33+09:00",
-      "headline": "ソニーグループ（6758）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
+      "published_at": "2026-12-19T18:09:25+09:00",
+      "headline": "任天堂（7974）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
       "source": "LIMO | くらしとお金の経済メディア",
-      "url": "https://finance.limo.media/stocks/6758/financials",
+      "url": "https://finance.limo.media/stocks/7974/financials",
       "language": "Japanese",
       "section": "日本株式市場 / Japan Market",
-      "summary": "ソニーグループの東証プライムにおける前日終値は4084円で、28円（0.69%）の上昇となっている。 本情報は、金融庁EDINETに提出された有価証券報告書等の公開データを基に作成されている。",
-      "summary_zh": "索尼集团在东京证券交易所主板的前一日收盘价为4084日元，上涨了28日元（0.69%）。 本信息基于向日本财务省EDINET提交的证券报告书等公开数据制作。"
+      "summary": "証券コード7974東証プライムの任天堂について、前日終値9,000円、前日比+441（+5.15%）などの株価データや、財務・キャッシュフロー等の数値が記載されている。 データは金融庁EDINETに提出された有価証券報告書等の公開データを基にEDINET DBが構造化したものであり、カボシア株式会社が提供する独立したサードパーティサービスである。 特定の有価証券の売買を推奨するものではなく、投資判断は自己責任で行うよう注意喚起されている。",
+      "summary_zh": "日本任天堂（股票代码7974，东证Prime）前一日收盘价为9,000日元，上涨441日元（+5.15%），并列出了财务及现金流等相关数值。 相关数据基于金融厅EDINET提交的有价证券报告书等公开数据，由EDINET DB提取并结构化处理。 该数据库由Kaboshia株式会社提供，属于独立的第三方服务，不构成对特定有价证券交易的推荐或劝诱，投资决策需自行承担责任。"
     },
     {
       "date": "2026.12.19",
@@ -188,8 +199,8 @@
       "url": "https://www.actionforex.com/action-insight/market-overview/weekly-report/664689-stocks-and-yields-bounce-dollar-climbs-gold-and-bitcoin-sit-out-what-will-january-bring/",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Wall Street experienced a sharp reversal, with the S&P 500 jumping around 5.9% over three sessions to close the week up 3.33% at 7,301.33. Nasdaq surged 5.51% to 24,888.18, and the Dow rose 1.19% to 49,574.63, driven by semiconductor strength and oversold conditions. Meanwhile, Treasury yields moved higher, with the US 10-year yield rising 8.8bps to finish at 4.985%, the 2-year yield up 6.1bps to 4.822%, and the 30-year yield increasing 9.5bps to 5.375%, while OIS priced in about 21bps of Federal Reserve tightening for January.",
-      "summary_zh": "华尔街经历急剧反转，标普500指数在三个交易日内跳涨约5.9%，全周上涨3.33%收于7,301.33点。 纳斯达克指数大涨5.51%至24,888.18点，道琼斯指数上涨1.19%至49,574.63点，主要受半导体板块走强及超卖状况推动。 与此同时，国债收益率走高，美国10年期国债收益率上升8.8个基点收于4.985%，2年期收益率上升6.1个基点至4.822%，30年期收益率上升9.5个基点至5.375%，而隔夜指数互换（OIS）定价美联储1月份将收紧约21个基点。"
+      "summary": "Wall Street recovered sharply over the final three sessions of the week, with the S&P 500 jumping around 5.9% from Tuesday's close and finishing up 3.33% at 7,301.33. The Nasdaq surged 5.51% to 24,888.18, and the Dow rose 1.19% to 49,574.63, driven by semiconductor stocks and oversold conditions. Meanwhile, the US 10-year yield rebounded from the 4.8% support zone to finish at 4.985%, and the Dollar Index climbed to 106.441. OIS still prices around 21bps of Fed tightening in January.",
+      "summary_zh": "华尔街在当周最后三个交易日强劲反弹，标普500指数自周二收盘起跃升约5.9%，全周上涨3.33%至7,301.33点。 纳斯达克指数大涨5.51%至24,888.18点，道琼斯指数上涨1.19%至49,574.63点，主要受半导体股票和超卖状况推动。 与此同时，美国10年期国债收益率从4.8%的支撑区反弹至4.985%，美元指数攀升至106.441。 OIS利率衍生品价格仍计入美联储在1月收紧约21个基点的预期。"
     },
     {
       "date": "2026.12.19",
@@ -199,8 +210,8 @@
       "url": "https://www.niftytrader.in/markets/global-markets-today-dec-19-nasdaq-nifty/",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Global markets concluded the week with US equities extending their recovery, as the Nasdaq jumped 1.92%, the S&P 500 gained 1.46%, and the Dow advanced 1.23% on December 18. Despite Wall Street's weekly gains, India's Nifty 50 fell 0.8% and the Sensex lost 1.1%. Micron Technology reported record fiscal first-quarter 2027 revenue of $63.61 billion and GAAP net income of $47.21 billion, but its shares dropped 6.2% due to US export restrictions, softer Chinese demand, and tighter data-centre regulations. Central banks acted as major triggers, with the Bank of Japan raising its benchmark policy rate from 1.25% to 1.5% in a 7-2 vote, the European Central Bank increasing its deposit facility rate by 25 basis points to 2.75%, and the Bank of England holding rates at 4%. Additionally, Brent crude traded around $89 a barrel, up about 5.1% for the week.",
-      "summary_zh": "全球市场以美股延续反弹收官，12月18日纳斯达克指数上涨1.92%，标普500指数上涨1.46%，道琼斯工业平均指数上涨1.23%。 尽管华尔街录得周度涨幅，但印度的Nifty 50指数下跌0.8%，Sensex指数下跌1.1%。 美光科技公布2027财年第一季度创纪录的营收63.61亿美元（此处按原文notation保留$63.61 billion）以及47.21亿美元（$47.21 billion）的GAAP净利润，但由于美国出口限制、中国需求疲软以及更严格的数据中心监管，其股价下跌6.2%。 央行决策成为主要催化剂，日本央行以7比2的投票结果将基准政策利率从1.25%上调至1.5%，欧洲央行将存款机制利率上调25个基点至2.75%，英国央行则维持4%的利率不变。 此外，布伦特原油交投于每桶89美元附近，周涨幅约5.1%。"
+      "summary": "Global markets ended the week with Wall Street recovering as the Nasdaq gained 5.51%, the S&P 500 advanced 3.33%, and the Dow rose 1.19%. Micron Technology reported record fiscal first-quarter 2027 revenue of $63.61 billion and GAAP net income of $47.21 billion, but its shares fell 6.2% due to US export restrictions, softer Chinese demand, and tighter data-centre regulations. Meanwhile, the Bank of Japan raised its benchmark rate to 1.5%, the ECB hiked its deposit facility rate by 25 basis points to 2.75%, and Brent crude traded around $89 a barrel.",
+      "summary_zh": "全球市场以华尔街的复苏结束本周，纳斯达克指数上涨5.51%，标普500指数上涨3.33%，道琼斯指数上涨1.19%。 美光科技公布2027财年第一季度创纪录的营收达$63.61 billion，GAAP净利润达到$47.21 billion，但由于美国出口限制、中国需求放宽及更严格的数据中心监管，其股价下跌6.2%。 同时，日本央行将基准利率上调至1.5%，欧洲央行将存款机制利率上调25个基点至2.75%，布伦特原油交易价格在每桶$89左右。"
     },
     {
       "date": "2026.12.19",
@@ -210,8 +221,8 @@
       "url": "https://m.economictimes.com/markets/us-stocks/news/stocks-jump-more-than-1-yen-briefly-strengthens-after-boj-hike/articleshow/136868463.cms",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "US stock indexes registered gains for the week, with the Dow rising 1.23% to 49,574.63, the S&P 500 up 1.46% to 7,301.33, and the Nasdaq gaining 1.92% to 24,888.18. Energy led sector gains on the S&P 500 with a 2.4% rise on Friday, while Micron Technology shares fell 6.2% despite beating first-quarter earnings estimates. In Europe, the STOXX 600 closed 1.1% higher at 643.73 points as financial and telecom stocks lifted the market, and French Prime Minister Sebastien Lecornu's government survived 14 no-confidence votes to pass the 2027 budget. The Japanese yen climbed to 160.75 per dollar before trading down 0.09% at 161.68 following the Bank of Japan's rate hike, and the euro fell 0.48% to $1.067. US Treasury yields edged higher, with the 2-year yield at 4.815% and the 10-year note yield at 4.979%. Meanwhile, US crude settled at $81.25 a barrel and Brent rose to $90.02, while spot gold fell 1.05% to $3,656.01 an ounce.",
-      "summary_zh": "美国三大股指本周均录得涨幅，道指上涨1.23%至49,574.63点，标普500指数上涨1.46%至7,301.33点，纳斯达克综合指数上涨1.92%至24,888.18点。 周五标普500指数中能源板块以2.4%的涨幅领跑，美光科技尽管第一季度财报超预期，但股价仍下跌6.2%。 在欧洲，受金融和电信股提振，泛欧斯托克600指数收盘上涨1.1%至643.73点，法国总理塞巴斯蒂安·勒科尔尼的政府挺过了14次不信任投票，从而通过了2027年预算案。 在日本央行加息后，日元一度攀升至兑160.75美元的高点，随后下跌0.09%报161.68，欧元兑美元下跌0.48%至$1.067。 美国国债收益率微升，2年期美债收益率报4.815%，10年期美债收益率报4.979%。 同时，美国原油结算价报每桶$81.25，布伦特原油升至$90.02，现货黄金下跌1.05%至每盎司$3,656.01。"
+      "summary": "US stock indexes registered gains for the week, with the Nasdaq rising 7.7% over three days and the STOXX 600 closing 1.1% higher at 643.73 points. Micron Technology shares fell 6.2% despite beating first-quarter earnings estimates. The Dow Jones Industrial Average rose 600.84 points, or 1.23%, to 49,574.63, the S&P 500 rose 104.73 points, or 1.46%, to 7,301.33, and the Nasdaq Composite rose 468.00 points, or 1.92%, to 24,888.18. The Bank of Japan signaled more tightening after the yen briefly strengthened, while spot gold fell 1.05% to $3,656.01 an ounce and Brent crude rose to $90.02 a barrel.",
+      "summary_zh": "美国股票指数本周录得上涨，纳斯达克指数三天内上涨7.7%，泛欧STOXX 600指数收高1.1%至643.73点。 美光科技尽管第一季度业绩超预期，但股价仍下跌6.2%。 道琼斯工业平均指数上涨600.84点，涨幅1.23%，报49,574.63点；标普500指数上涨104.73点，涨幅1.46%，报7,301.33点；纳斯达克综合指数上涨468.00点，涨幅1.92%，报24,888.18点。 日本央行在日元短暂走强后暗示将进一步收紧政策，现货黄金下跌1.05%至每盎司$3,656.01，布伦特原油上涨至每桶$90.02。"
     },
     {
       "date": "2026.12.19",
@@ -221,19 +232,8 @@
       "url": "https://m.economictimes.com/world/money/us-10-year-yields-are-5-08-vs-japans-2-81-the-rate-gap-behind-the-weak-yen-and-what-happens-to-your-investments-if-it-narrows/articleshow/136850886.cms",
       "language": "English",
       "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "The yield gap between US and Japanese 10-year bonds remains at 2.27 percentage points, with US Treasuries offering 5.08% against Japan’s 2.81%, serving as a key factor behind the weak yen. The Bank of Japan's December 17-18 meeting is widely expected to raise its policy rate from 1.25% to 1.5% following previous hikes in June and September. Additional economic data showed ocean freight transportation prices increasing 120.4% year-over-year in October, Japan's corporate goods price index rising 7.1% year-over-year in October, and third-quarter GDP falling 0.1% on an annualized basis. The Japanese government also proposed reducing the consumption tax on food from 8% to 1% for two years starting in April 2027.",
-      "summary_zh": "美国和日本10年期国债之间的收益率差距保持在2.27个百分点，美国国债收益率提供5.08%，而日本为2.81%，这是日元疲软的关键因素。 日本央行在6月和9月之前加息之后，预计在12月17日至18日的会议上将政策利率从1.25%上调至1.5%。 其他经济数据显示，10月份远洋运输价格同比上涨120.4%，10月份日本企业商品价格指数同比上涨7.1%，第三季度国内生产总值按年率计算下降0.1%。 日本政府还提议自2027年4月起将食品消费税从8%降至1%，为期两年。"
-    },
-    {
-      "date": "2026.12.19",
-      "published_at": "2026-12-19T02:15:27+09:00",
-      "headline": "Gold Price Forecast — XAU/USD ($3,652) $3,890 Upside Target on 4.97% Yields and 321-Tonne Central Bank Buying",
-      "source": "TradingNEWS",
-      "url": "https://www.tradingnews.com/news/gold-price-forecast-xau-usd-slips-to-3652-as-10-year-nears-5-3760-reclaim-opens-3890-usd-target",
-      "language": "English",
-      "section": "宏观经济与投资 / Macro & Investment",
-      "summary": "Gold fell 1.04% to $3,652.12 an ounce on Friday, December 18, after February futures jumped $95.80 to settle at $3,734.60 on Thursday. Central banks purchased 321 tonnes of gold in the third quarter, representing a 42% year-over-year increase, while China extended its buying streak to 25 months. Meanwhile, the 10-year Treasury yield climbed to 4.97%, and the dollar index stood at 106.11. For the year 2026, gold experienced a 34.7% drawdown from its record close of $5,589.38 on January 28 down to $3,652.12, putting the metal on track for its largest annual decline since 2013.",
-      "summary_zh": "12月18日周五，黄金下跌1.04%至每盎司$3,652.12，此前2月期货合约在周四跳涨$95.80，结算价报$3,734.60。 中央银行在第三季度购买了321吨黄金，同比增长42%，同时中国将其连续购金纪录延长至25个月。 与此同时，10年期国债收益率攀升至4.97%，美元指数报106.11。 就2026年而言，黄金从1月28日创纪录收盘价$5,589.38下跌至$3,652.12，回调幅度达34.7%，使该金属有望迎来2013年以来最大年度跌幅。"
+      "summary": "The yield gap between US Treasuries at 5.08% and Japan's 10-year bonds at 2.81% remains a key factor behind the weak yen. The Bank of Japan's December 17-18 meeting was widely expected to raise its policy rate from 1.25% to 1.5%. USD/JPY reached the 160 level. Inflation pressures were reflected in October's corporate goods price index rising 7.1% year over year and ocean freight transportation prices increasing 120.4% year over year. Teikoku Databank counted 4,144 planned food price increases for January through April 2027.",
+      "summary_zh": "美国国债收益率5.08%与日本10年期国债收益率2.81%之间的利差，仍然是日元疲软的关键因素。 市场广泛预计日本央行在12月17日至18日的会议上将政策利率从1.25%上调至1.5%。 美元兑日元汇率曾触及160关口。 通胀压力体现在10月份企业商品价格指数同比上涨7.1%，海洋货运价格同比上涨120.4%。 帝国数据银行统计显示，2027年1月至4月期间计划提价的食品数量达到4,144起。"
     }
   ]
 }
