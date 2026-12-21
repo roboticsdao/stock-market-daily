@@ -1,7 +1,7 @@
 {
-  "state": "partial",
-  "checked_at": "2026-12-22T05:32:08.275630+09:00",
-  "latest_article_at": "2026-12-22T05:02:00+09:00",
+  "state": "ok",
+  "checked_at": "2026-12-22T06:40:54.582593+09:00",
+  "latest_article_at": "2026-12-22T06:35:54+09:00",
   "articles": 23,
   "sections": {
     "美国股市 / US Market": 8,
@@ -9,5 +9,5 @@
     "宏观经济与投资 / Macro & Investment": 8
   },
   "shortfalls": {},
-  "translations_missing": 10
+  "translations_missing": 0
 }
