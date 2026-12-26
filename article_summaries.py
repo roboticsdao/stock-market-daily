@@ -93,7 +93,7 @@ def _download_article(item):
         direct_url = decoded.get("decoded_url", "")
     if not direct_url:
         return None
-    request = urllib.request.Request(direct_url, headers={"User-Agent": "Mozilla/5.0 RoboticsDAO-News/1.0"})
+    request = urllib.request.Request(direct_url, headers={"User-Agent": "Mozilla/5.0 Roboticy-News/1.0"})
     with urllib.request.urlopen(request, timeout=15) as response:
         downloaded = response.read(2_000_001)
     if len(downloaded) > 2_000_000:
